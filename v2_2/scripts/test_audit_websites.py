@@ -16,11 +16,11 @@ REGISTRY = "registry.example.org"
 PY_DIGEST = "sha256:" + "a" * 64
 NODE_DIGEST = "sha256:" + "b" * 64
 NGINX_DIGEST = "sha256:" + "c" * 64
-OVERLEAF_DIGEST = "sha256:" + "d" * 64
+CADDY_DIGEST = "sha256:" + "d" * 64
 PY_REF = f"{REGISTRY}/osworld-web/python-base@{PY_DIGEST}"
 NODE_REF = f"{REGISTRY}/osworld-web/node-base@{NODE_DIGEST}"
 NGINX_REF = f"{REGISTRY}/osworld-web/nginx-base@{NGINX_DIGEST}"
-OVERLEAF_REF = f"{REGISTRY}/osworld-web/overleaf-tex-base@{OVERLEAF_DIGEST}"
+CADDY_REF = f"{REGISTRY}/osworld-web/caddy@{CADDY_DIGEST}"
 
 LOCK_DATA = {
     "schema_version": 1,
@@ -31,7 +31,7 @@ LOCK_DATA = {
         {"name": "nginx-base", "repository": "osworld-web/nginx-base", "tag": "v1", "digest": NGINX_DIGEST},
     ],
     "mirrors": [
-        {"name": "overleaf-tex-base", "repository": "osworld-web/overleaf-tex-base", "tag": "v1", "digest": OVERLEAF_DIGEST},
+        {"name": "caddy", "repository": "osworld-web/caddy", "tag": "v1", "digest": CADDY_DIGEST},
     ],
 }
 
@@ -74,8 +74,8 @@ class AuditWebsitesTest(unittest.TestCase):
             self.write("base/mirrors/node-base/.dockerignore", "*.log\n")
             self.write("base/mirrors/nginx-base/Dockerfile", "FROM docker.io/library/nginx:1.27-alpine\n")
             self.write("base/mirrors/nginx-base/.dockerignore", "*.log\n")
-            self.write("base/overleaf-tex-base/Dockerfile", "FROM sharelatex/sharelatex:6.3.2\n")
-            self.write("base/overleaf-tex-base/.dockerignore", "*.log\n")
+            self.write("base/mirrors/caddy/Dockerfile", "FROM docker.io/library/caddy:2.10.2-alpine\n")
+            self.write("base/mirrors/caddy/.dockerignore", "*.log\n")
 
     def init_git(self) -> None:
         subprocess.run(["git", "-C", str(self.root), "init", "-q"], check=True)
@@ -124,7 +124,7 @@ CMD ["nginx", "-g", "daemon off;"]
     def test_local_mirror_must_be_declared_and_use_the_builder_tag(self) -> None:
         self.write_lock()
         self.write("demo_web/.dockerignore", "__pycache__\n")
-        for ref, ok in [("overleaf-tex-base:dev", True), ("overleaf-tex-base:latest", False),
+        for ref, ok in [("caddy:dev", True), ("caddy:latest", False),
                         ("unknown:dev", False), ("python-base:dev", False)]:
             with self.subTest(ref=ref):
                 recipe = CLEAN_PY_DOCKERFILE.replace(PY_REF, "osworld-web-local/" + ref)
@@ -229,19 +229,14 @@ CMD ["nginx", "-g", "daemon off;"]
         _, errors4 = aw.audit(self.root, ["nobody_web/Dockerfile"], scan_all=False)
         self.assertEqual(errors4, [])
 
-        # Exempt bases nginx-base and overleaf-tex-base pass without USER
+        # Exempt base nginx-base passes without USER
         self.write(
             "static_web/Dockerfile",
             f'FROM {NGINX_REF}\nHEALTHCHECK CMD ["wget", "-q", "-O", "/dev/null", "http://127.0.0.1:80/_osworld/healthz"]\n',
         )
         self.write("static_web/.dockerignore", "*.log\n")
-        self.write(
-            "overleaf_web/Dockerfile",
-            f'FROM {OVERLEAF_REF}\nHEALTHCHECK CMD ["curl", "-fsS", "http://127.0.0.1:80/_osworld/healthz"]\n',
-        )
-        self.write("overleaf_web/.dockerignore", "*.log\n")
         _, errors5 = aw.audit(
-            self.root, ["static_web/Dockerfile", "overleaf_web/Dockerfile"], scan_all=False
+            self.root, ["static_web/Dockerfile"], scan_all=False
         )
         self.assertEqual(errors5, [])
 
@@ -341,7 +336,7 @@ HEALTHCHECK CMD ["python", "-c", "print('/_osworld/healthz')"]
         _, errors = aw.audit(self.root, [], scan_all=True)
         joined = "\n".join(errors)
         self.assertIn("missing recipe", joined)
-        self.assertIn("overleaf-tex-base", joined)
+        self.assertIn("caddy", joined)
 
         dup_lock = {
             "schema_version": 1,

@@ -61,7 +61,6 @@ travelhub_web/
 │   └── lib/                 # Server utilities (state store, file store, cookies)
 ├── uploads/                 # Uploaded file storage
 ├── docs/                    # API/State/Testing docs
-├── constitution.md          # Core principles and constraints
 └── package.json             # Dependencies and scripts
 ```
 

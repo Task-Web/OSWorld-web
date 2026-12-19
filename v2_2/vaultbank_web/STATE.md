@@ -274,8 +274,8 @@ Used by deposit accounts and credit cards. The `amount` sign can vary; rely on
     "mobile_deposits": [],
     "user_profile": {},
     "examples": {
-      "huggingface_file": {
-        "url": "https://huggingface.co/datasets/adlsdztony/osworld-v2/blob/main/email_031.tar.gz",
+      "external_archive": {
+        "url": "https://example.com/files/sample-archive.tar.gz",
         "note": "Optional reference link"
       }
     },

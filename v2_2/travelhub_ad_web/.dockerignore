@@ -6,7 +6,5 @@ docs
 references
 public/reference-assets
 README.md
-CLAUDE.md
-constitution.md
 docker-compose.yml
 web-compose.yml

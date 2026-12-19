@@ -1,6 +1,6 @@
 # Self-Hosted Font Provenance
 
-Binary font files (`.woff2`/`.ttf`) are distributed in the pinned HF release (`assets.json`) and served locally under `/vendor/fonts/`.
+Binary font files (`.woff2`/`.ttf`) are distributed in the pinned task asset release and served locally under `/vendor/fonts/`.
 Evaluation browsers never contact external font hosts.
 
 ## Google Fonts (OFL)

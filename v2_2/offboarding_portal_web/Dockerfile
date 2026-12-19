@@ -9,7 +9,7 @@ WORKDIR /app
 COPY requirements.txt ./
 RUN uv pip install --system --no-cache -r requirements.txt
 
-COPY --chown=app:app __init__.py http_ui.py gateway.py server.py pages.py assets.json ui-sources.json ./offboarding_portal_web/
+COPY --chown=app:app __init__.py http_ui.py gateway.py server.py pages.py ui-sources.json ./offboarding_portal_web/
 COPY --chown=app:app static ./offboarding_portal_web/static
 
 ENV PYTHONUNBUFFERED=1 \

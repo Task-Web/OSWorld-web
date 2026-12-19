@@ -43,8 +43,8 @@ docker image inspect osworld-web-local/mailhub-backend:dev
 The first command lists each component, its directory and its direct base
 dependencies. The builder builds shared dependencies once per invocation.
 Choose a different local tag with `--tag NAME`. Direct Dockerfile builds
-can require private GHCR access. Use the builder for Overleaf and the
-localized wedding frontend so their build-only parents are available.
+can require private GHCR access. Use the builder for the localized wedding
+frontend so its build-only parent is available.
 
 | What you need | Where to look |
 | --- | --- |

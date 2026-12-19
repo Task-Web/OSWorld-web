@@ -11,10 +11,8 @@ The runner supplies the shared services through separate images (`osworld-web/ma
 
 ## Optional assets
 
-[The asset manifest](assets.json) identifies the two runtime archives under
-`011/` in the gated dataset `xlangai/osworld_v2_2_assets_gated`. Use the
-listed revision and verify the byte counts and SHA-256 values before mounting
-the assets. The standalone preview uses bundled fallbacks.
+The task runner supplies the optional fonts and branding images at runtime.
+The standalone preview uses bundled fallbacks.
 
 ## Python API contract
 
@@ -38,8 +36,8 @@ app = create_app(
 ```
 
 - `engine` provides the scenario's authenticated state, files, and business actions.
-- `asset_root/web` and `asset_root/document_assets` hold the optional pinned HF
-  binary assets (`assets.json`). When mounted, HF fonts and branding images take
+- `asset_root/web` and `asset_root/document_assets` hold the optional pinned
+  binary assets supplied by the task runner. When mounted, fonts and branding images take
   precedence; when absent (standalone container preview), clean bundled fallback
   branding assets are served and missing binary font stylesheets are omitted so
   offline browsers incur zero HTTP 404s.

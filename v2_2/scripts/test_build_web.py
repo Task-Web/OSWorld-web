@@ -43,10 +43,10 @@ class BuildWebTests(unittest.TestCase):
                                     self.assertTrue((context / source).exists(), source)
 
     def test_nested_and_shared_bases(self):
-        builds = web.plan(["workplace-products", "researchdesk", "ads-manager"], "test")
+        builds = web.plan(["workplace-products", "instagram", "ads-manager"], "test")
         self.assertEqual(list(builds), [
             "python-base", "workplace-python-base", "workplace-products",
-            "nginx-base", "researchdesk", "ads-manager",
+            "nginx-base", "instagram", "ads-manager",
         ])
         self.assertIn("FROM osworld-web-local/python-base:test", builds["workplace-python-base"][1])
         self.assertIn("ARG NGINX_BASE_IMAGE=osworld-web-local/nginx-base:test", builds["ads-manager"][1])
@@ -59,9 +59,8 @@ class BuildWebTests(unittest.TestCase):
             item = release["images"][base["name"]]
             self.assertEqual(base["digest"], item["digest"])
             self.assertEqual(base["config_id"], item["config_id"])
-        builds = web.plan(["overleaf", "libre-wedding-planner-hkd-frontend"], "trial")
-        for site, dep in [("overleaf", "overleaf-tex-base"),
-                          ("libre-wedding-planner-hkd-frontend", "libre-wedding-planner-frontend")]:
+        builds = web.plan(["libre-wedding-planner-hkd-frontend"], "trial")
+        for site, dep in [("libre-wedding-planner-hkd-frontend", "libre-wedding-planner-frontend")]:
             self.assertEqual(builds[site][0], [dep])
             self.assertIn(f"osworld-web-local/{dep}:trial", builds[site][1])
 

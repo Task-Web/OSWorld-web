@@ -49,8 +49,8 @@ Resetting state via `DELETE /state` also deletes the stored files for that user.
   },
   "data": {
     "examples": {
-      "huggingface_file": {
-        "url": "https://huggingface.co/datasets/adlsdztony/osworld-v2/blob/main/email_031.tar.gz",
+      "external_archive": {
+        "url": "https://example.com/files/sample-archive.tar.gz",
         "note": "Initial example file reference (no verification)."
       }
     },

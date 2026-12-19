@@ -28,7 +28,7 @@ INFRA_TOP_DIRS = {
 FORBIDDEN_TOP_DIRS = {"shared", "tasks"}
 FORBIDDEN_TOP_RE = re.compile(r"^task_?\d+_\d+")
 FORBIDDEN_SUBDIRS = {"research", "evaluator", "reference-assets"}
-ROOT_PID1_BASES = {"nginx-base", "overleaf-tex-base"}
+ROOT_PID1_BASES = {"nginx-base"}
 SHARED_SITES = {
     "mailhub_web",
     "teamchat_web",
