@@ -1,0 +1,58 @@
+{
+  "concerts": [
+    {
+      "id": "bruno-mars-dec30",
+      "artistId": "bruno-mars",
+      "artistName": "Bruno Mars",
+      "eventName": "Bruno Mars Las Vegas",
+      "category": "pop",
+      "venueId": "dolby-live",
+      "venueName": "Dolby Live",
+      "city": "Las Vegas",
+      "state": "NV",
+      "date": "2025-12-30",
+      "relativeDay": 15,
+      "time": "21:00",
+      "imageUrl": "/images/concert-bruno-mars.svg",
+      "featured": true,
+      "rating": 4.7,
+      "nearYou": true
+    },
+    {
+      "id": "bruno-mars-dec31",
+      "artistId": "bruno-mars",
+      "artistName": "Bruno Mars",
+      "eventName": "Bruno Mars Las Vegas",
+      "category": "pop",
+      "venueId": "dolby-live",
+      "venueName": "Dolby Live",
+      "city": "Las Vegas",
+      "state": "NV",
+      "date": "2025-12-31",
+      "relativeDay": 16,
+      "time": "20:00",
+      "imageUrl": "/images/concert-bruno-mars.svg",
+      "featured": false,
+      "rating": 4.7,
+      "nearYou": true
+    },
+    {
+      "id": "wizard-of-oz",
+      "artistId": "wizard-of-oz",
+      "artistName": "The Wizard of Oz",
+      "eventName": "The Wizard of Oz at Sphere",
+      "category": "theater",
+      "venueId": "sphere",
+      "venueName": "Sphere",
+      "city": "Las Vegas",
+      "state": "NV",
+      "date": "2025-11-15",
+      "relativeDay": 0,
+      "time": "19:30",
+      "imageUrl": "/images/concert-wizard-of-oz.svg",
+      "featured": true,
+      "rating": 4.9,
+      "nearYou": false
+    }
+  ]
+}

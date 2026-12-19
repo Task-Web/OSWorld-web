@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "registry": "ghcr.io/xlang-ai",
+  "images": [
+    {
+      "name": "python-base",
+      "repository": "osworld-web/python-base",
+      "tag": "v1",
+      "digest": "sha256:c8fc6b65eb170c4119fece0357eec4c74883b8f0a7039eb93f1f2e12850733e3",
+      "config_id": "sha256:05c53b2c46bac46ba751878595ca3033ca1b073fb352cceca83e103b39bd4d9e",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 67202958,
+      "layer_count": 5,
+      "diff_ids": [
+        "sha256:606229031e76a82c486df00d2565c45a89bb848a4df0fb315d9c4c47b3682530",
+        "sha256:72848163ac6321aa287995de02fb1e92c4e0ebe0e614914a12032aee5cd7788c",
+        "sha256:1883e6af60b2a609c53a242bb4a3f8e9ebe1712093e5f204824b6b7b2c506fba",
+        "sha256:084d83421e337facb6bb8c3089fbf43b92b89646a7ce31a2ee98f3193c89b739",
+        "sha256:be7d07273fd98437dfa9add4b2762e7464000f254d301e3d680eb8a368da4073"
+      ],
+      "canonical_tags": [
+        "osworld-web/python-base:v1"
+      ]
+    },
+    {
+      "name": "node-base",
+      "repository": "osworld-web/node-base",
+      "tag": "v1",
+      "digest": "sha256:766daa9a7f3d20cf1c0c2d91ee81ed47d4798ca0d33f5c9f6f9c7831a06f531f",
+      "config_id": "sha256:98e6ef9c5dee87d59cef96a25b0f01181723ebe990154dec2025f3ddcddb4f5f",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 79868475,
+      "layer_count": 5,
+      "diff_ids": [
+        "sha256:606229031e76a82c486df00d2565c45a89bb848a4df0fb315d9c4c47b3682530",
+        "sha256:8f1ffe0922351af296205bb913d3c7e7a5026e3ef1544a86c3dfead5a2c718bf",
+        "sha256:f9d033038087595b1135e991f321c5e3df568e8d564de9b919d24d8dc1a1551d",
+        "sha256:7188c0df13412cf7f417235d4f1d9451997e32c56dc06c11e49eccb423757160",
+        "sha256:816aa737dfe5a742f211b6ebb4feb55b4718e1bb878f27f4ffd82c1d6e4aabc9"
+      ],
+      "canonical_tags": [
+        "osworld-web/node-base:v1"
+      ]
+    },
+    {
+      "name": "nginx-base",
+      "repository": "osworld-web/nginx-base",
+      "tag": "v1",
+      "digest": "sha256:abffa868deebaf564902926ffed06a6ab18b66e63a42c681901dc5389dcf63e1",
+      "config_id": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 20960631,
+      "layer_count": 8,
+      "diff_ids": [
+        "sha256:08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350",
+        "sha256:d71eae0084c1aa823dd8fb2ecf8604d5c0f4911226c042bb1f8297e819f4b192",
+        "sha256:c56f134d380585340a68d0db2f2c170641a1c0ff72ccf2438cf2f693df756a85",
+        "sha256:e244aa659f612a80c40dd8645812301e3def6b15ec67b9e486ed2201172b51d1",
+        "sha256:b8d7d1d2263425d6044e059b2810017d062d659b9b755241f3747eda77726250",
+        "sha256:811a4dbbf4a5309e4390cf655c12db92e1a4304fb9d9731f83e7b02e95a617c6",
+        "sha256:947e805a4ac71f68e6703550c0b36c2aa2e554c4fa670ca2da6a25c6d7dccb66",
+        "sha256:0d853d50b128aa460b47e7121849463a14b18d4fd976caf5014744aae24d28aa"
+      ],
+      "canonical_tags": [
+        "nginx:1.27-alpine",
+        "osworld-web/nginx-base:v1"
+      ]
+    },
+    {
+      "name": "postgres",
+      "repository": "osworld-web/postgres",
+      "tag": "v1",
+      "digest": "sha256:46c937429c57e3820a9d42e180a0f90c4d1600ecdb112eb79a51f0f73a2c582c",
+      "config_id": "sha256:aab18c983342019900e3a4a617c63432fd5e34449323ab04187a8e8c1ee3dbad",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 109489630,
+      "layer_count": 11,
+      "diff_ids": [
+        "sha256:256f393e029fa2063d8c93720da36a74a032bed3355a2bc3e313ad12f8bde9d1",
+        "sha256:47d48422f7bf8eac7b9a3472952469de30d690b29a994c556cb2d6702c6baed1",
+        "sha256:9eca6bba8e05364025864849df1e490fcc6f352c88d997ceac46b75c2c0a2cec",
+        "sha256:af7a260ab74bcadd55fc4e0c704bd513648ef068d7826261ec8a67fe50d060a1",
+        "sha256:60a1a473e929b58df1a7570054a098e9e6a02de2e48420964eabc71cffba7431",
+        "sha256:cf0045e704ac2623186ec258ff166389ea8a1b04f217149d907d01b903edb2b1",
+        "sha256:eae272e2abe3f34c92a2ba0a964f0a33d24105aba9ed8b130b27f9fc5b78dff9",
+        "sha256:1baf06c8effd359397bb979d9f6cb8ee9ed2f98e53f688f4ea75776a51b25d73",
+        "sha256:d0a68766ef0a6427b31040e2596b11faec388d1b8620f51cc021c47751359fd9",
+        "sha256:0250640dcc1b5241a0c1b2fa7841f1b0bac70a2374335371767017c2fe76d916",
+        "sha256:230cd6f6c78721e06750e91977e29dfee5ae31e2dba1a31d1420f8b6664cb855"
+      ],
+      "canonical_tags": [
+        "postgres:16.10-alpine",
+        "osworld-web/postgres:v1"
+      ]
+    },
+    {
+      "name": "onlyoffice",
+      "repository": "osworld-web/onlyoffice",
+      "tag": "v1",
+      "digest": "sha256:2360a33d8dec46d0a6d07eba0e3ecefcef7a177dc2656958e7e3c2c916d47604",
+      "config_id": "sha256:305202d36f8d9c944ca07c296a51f70aafc478e3bac190bb65957b46221e8797",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 1909023915,
+      "layer_count": 9,
+      "diff_ids": [
+        "sha256:e8bce0aabd687e9ee90e0bada33884f40b277196f72aac9934357472863a80ae",
+        "sha256:56fa5f0ab9e0ed8c476345469b13783878a739f7445490f2aed228d11cada12c",
+        "sha256:6b4ac9a2dfd320f2be068b0dade60ec2365c10badb01f2a4f5490865cae8ffcc",
+        "sha256:4c724954506fdef9541e8fb7360035eca537bda9d256339ab94e550e91adbd86",
+        "sha256:a21a4e101ad10d12cf7d46650da112fef48516543ab8986e44f8bcfd59c82a1e",
+        "sha256:637c45c306edf33194dc3fbe798a25e6fdfb03faf5f650486522a5046a78a649",
+        "sha256:d7099deafbdb676b199d54859c93ecfcdcce4e4026522f6992e805aaf7274ae1",
+        "sha256:1b5891d478e8aace98b319c31e8407314dde421c28f399fd0bba352c9ca5f9fc",
+        "sha256:be6ef79eddecbcd3262c46f229a1b906e9bf5868205c4600ca8a88237a90565c"
+      ],
+      "canonical_tags": [
+        "onlyoffice/documentserver:9.2.1",
+        "osworld-web/onlyoffice:v1"
+      ]
+    },
+    {
+      "name": "moodle-base",
+      "repository": "osworld-web/moodle-base",
+      "tag": "v1",
+      "digest": "sha256:6c94eb9ddd50a1257eb8d485af5b85e82ca55809cc9f0bd5c14efb8e3c77d5b9",
+      "config_id": "sha256:164c0c4bd6eeaf09c3e687743d64c287527c23f45010e90887e93555c87f3470",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 949853124,
+      "layer_count": 10,
+      "diff_ids": [
+        "sha256:bec87777bc2fb2edcdf9af11df1531469e7df911309c1413082b18fcb8610278",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:b5fcf074ee8ef8b2c8f2054523e941f7c2193e58910df68b991f8c51999acfa2",
+        "sha256:4fa9ad334055811451a59ed42778720a67215c995967a4763d17c4f7e4766519",
+        "sha256:171a3b0605c3a08a550bf00e18f5758e981e6a694b4b7329ace046907050b202",
+        "sha256:a3fd98ea87e1891b1d7d0ace3f8a0bfed7ab5316f2dc106bee24d4807f9eed63",
+        "sha256:273f1442dd83a8b344a19a15e925401f018a92aaf2b83a2c8044b606d96fe284",
+        "sha256:712db25d2a4d6a665924d4269f559a745595bd3d3495a9ed9be681a2e7cbebef",
+        "sha256:89994346b96053b193f51533f9c55be01b976c1223a377bea0c61acde80bedde",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "canonical_tags": [
+        "osworld-web/moodle-base:v1"
+      ]
+    },
+    {
+      "name": "workplace-python-base",
+      "repository": "osworld-web/workplace-python-base",
+      "tag": "v1",
+      "digest": "sha256:0d20c56c2ebe2802e7a832c39781a2f10d7a5500912e9c48542774dd05dd44c5",
+      "config_id": "sha256:0f96173ede374015267407e7d9b51d47b261988e0d050f56bd4bcc2f322dad7b",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 96154480,
+      "layer_count": 10,
+      "diff_ids": [
+        "sha256:606229031e76a82c486df00d2565c45a89bb848a4df0fb315d9c4c47b3682530",
+        "sha256:72848163ac6321aa287995de02fb1e92c4e0ebe0e614914a12032aee5cd7788c",
+        "sha256:1883e6af60b2a609c53a242bb4a3f8e9ebe1712093e5f204824b6b7b2c506fba",
+        "sha256:084d83421e337facb6bb8c3089fbf43b92b89646a7ce31a2ee98f3193c89b739",
+        "sha256:be7d07273fd98437dfa9add4b2762e7464000f254d301e3d680eb8a368da4073",
+        "sha256:903bf3792fa45333f1d079cd927cd66d2cf0e91700712fae99be3097a59d6377",
+        "sha256:6837a43788b6ad1cb24d10bdc488ca42a5d43f8df4ca797746a92fc9967281e2",
+        "sha256:8d0a97dcddaf2cf9157067f7b404c2fce1681a9cfa96c71d0d539db9336e11a2",
+        "sha256:4eeb50dd1c63deb9139e81595493ade4182260bbc5b3bc0e6561cbb0129c6f85",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "canonical_tags": [
+        "osworld-web/workplace-python-base:v1"
+      ]
+    },
+    {
+      "name": "playwright-base",
+      "repository": "osworld-web/playwright-base",
+      "tag": "v1",
+      "digest": "sha256:f884c6b44b07a610b655597edea6aa08725036a0ee8ece6f74fe2d096092fe9e",
+      "config_id": "sha256:21d863e7d944b0a38349209a394b24cf2358c17b2c1a32bcec9c99849d8930f2",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 1037842470,
+      "layer_count": 7,
+      "diff_ids": [
+        "sha256:cd9664b1462ea111a41bdadf65ce077582cdc77e28683a4f6996dd03afcc56f5",
+        "sha256:c92cd4ea8eacd488389233f35b8f90c16adbee19115607f85f63a7e697893e0c",
+        "sha256:7718d6ab6914bf24393f81725375cf74facb879751fb067a41120870e78250b5",
+        "sha256:770461c166e320fcf8da480cc7424a02a57a6119a7fa4678075647048fe79227",
+        "sha256:1cae10e1055994f1c300deddbd36d2427637a9d89fa421bf3695467e80715314",
+        "sha256:20455b1667ddaeb7d762cad5bf184e0ffbd83fc8dac8cdf67543764119e80035",
+        "sha256:26205040abd206e84357c65d1aef8a223ecd459a6744348d0ea73e063c1e3e3f"
+      ],
+      "canonical_tags": [
+        "osworld-web/playwright-base:v1"
+      ]
+    }
+  ],
+  "mirrors": [
+    {
+      "name": "caddy",
+      "repository": "osworld-web/caddy",
+      "tag": "v1",
+      "digest": "sha256:1b14ebac9a1be955d0002f1cef0e2623d29018be55b2f090d65cb79b5dc1d8ec",
+      "config_id": "sha256:aac61abc4024c323602ccb9ee38bd68b147601f518626b2a055e06944e01c510",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 22502233,
+      "layer_count": 5,
+      "diff_ids": [
+        "sha256:cce92674e98722970ab3fdce76a2566f54db535beeb24f0b4397f070ab5f6987",
+        "sha256:140bf5211f1c52d6180d8e58e95c0010edc7237fc6744510a3c95fcd0955b1e0",
+        "sha256:f7ceed6effbebf7ab30f32d1d14fdb8790c01a08e4585239620caa9204fc35bd",
+        "sha256:0c3ed47d1e80ab755e312649e1777a324e85401671d88025b804c3a6c8685d35",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "canonical_tags": [
+        "caddy:2.10.2-alpine",
+        "osworld-web/caddy:v1"
+      ]
+    },
+    {
+      "name": "overleaf-tex-base",
+      "repository": "osworld-web/overleaf-tex-base",
+      "tag": "v1",
+      "digest": "sha256:1ed8e29c8f8fb9004ba5ad6cbb50814ca0bf33b00f93b26e2addc6295e27f377",
+      "config_id": "sha256:d33d8b75182195414557c5af735856afcd460105d4614fce28e2a0c2d8268c03",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 3413989899,
+      "layer_count": 55,
+      "diff_ids": [
+        "sha256:b9a65b3c65ab22d490085bd0bf5490e2409da8748b406870f2463bdc41cd6795",
+        "sha256:8057e870c087608cc98f38526108ef19f26d89c56ef151a31cdb92d47c902716",
+        "sha256:a67337e905589c8a8e3fe4829f5c842150e8eb63a4b3435e4b7292fbf4754ad7",
+        "sha256:7f6d6a3263dc57007ff87d0c08a26a0453e58b6438b15817e40bfbd17fd0a57f",
+        "sha256:765b76f642fdb027f7d073d71dc78bb9d44892ea391dc709cc9ac872f12c06f2",
+        "sha256:24011001ee885a96b2aaf4982739ca1ff8f2d7293ad24d1165f8bffad6b7ba7a",
+        "sha256:3aedbeab7d119b1389e96c094f96b194ecaf6f54be67b434b83b67e9641034d0",
+        "sha256:65e0d0b1807af09d4efafab06404f6638119ad8491dbd77204163159201105ed",
+        "sha256:3b9a1984cc402fbcf5a8dcbfc106e85c4401bc5be2e45d0e2f8958c4ffea2478",
+        "sha256:8a801a6ae301143a9f51b2d50c362d4b30692401d7bda2309beffea81815558e",
+        "sha256:c20241a15d62f2f27f679a6b74790c95ca57d83d48599a1d1353cf4951111438",
+        "sha256:5ba1207692a5973303d27aa54e4b168501bbe08282598234af5d87707ed8debb",
+        "sha256:67022f6f86313f7e01671edf92273986eccd0bc1bd1c61d7b2c2a2add7312c92",
+        "sha256:01edbb37c1f468644a777c4db40c2fd0fcaef0087a678d432232699a2914303e",
+        "sha256:df10daae597d6b193801a30f6ae4ccfcf05844a4be88a0bbb7a6c0c2ade65079",
+        "sha256:d697bc9b15b6bc8ecea27d49fbcdc8c4876a772ab25f4a359bce81c388fcef7f",
+        "sha256:36a650b170b446ca5e8503513ec600192c133b476b618225e753a1ae8386b8fd",
+        "sha256:13a27234af1d8d578401893c68be2245ad88c612b7ced1cee221718358af1823",
+        "sha256:98cb636992ac8259c569dafee433a670501799c646172e9dafc79336555e69ba",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:7f4b8c72a98231f0d8f2f0770b0d3b965e208cea46ac1099051ba1d6bc41027d",
+        "sha256:56726bcd51fa3fbc005414bd4c215cf53186c5dbb7103178c079d49060f0ee40",
+        "sha256:37c7566e6b046c6a0735b4e9a0d42d4df66f6b60f67390aaf361d96eac9347e3",
+        "sha256:e57589dc4bf0cca444e0c5fe6e61d8c52489a961e511c355f7948f85d02a773b",
+        "sha256:027c5fc6edd4cd9c50f40ceebbde3e83110616bcc83142aefd7a3b5711117cfe",
+        "sha256:a42bdfeeb0f70fd4e66e9c155920748af5de785824ce606e99b7ab608fedc83b",
+        "sha256:e52c550f2120a0bfad974186269242c009972db50382e8c17259a55957a7d20d",
+        "sha256:8d6cbdd5b98cdcfd0f34b155c072b47cbfcdd1f4b843f6354719ab3f710446ea",
+        "sha256:141832d48e7935cc635c45ef10b62fa941289ce08970fffad49f044f1334ba16",
+        "sha256:16f9e23be9bcc47d885e71ca576c667e2d15e868e7f33e7eddc378119c11d559",
+        "sha256:0f4828bc31efd1b720ba6bddfaabf9afb9d4ad573a3ceb7c24f38eba191fca37",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:d7f4bfec5d7bad5b9b9b45103765de9b17af83b8fe127f40a142c4d07835ab83",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:15b0c5f980775ce743b52f7216b9a01654f6633b2079116b8f227d52b3323f6c",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:ff9fcca440a5775fafb1d973bc7cff59a2fa8682b0cd0064050d99e7a4eca91b",
+        "sha256:402aeb78932bde90e6370ae5785ce4d5c0a4f896285fc5cd19ab361cd56cf216",
+        "sha256:ac506ba792c714a3c35c93fafa521da63357f4388b2b70f416e600517cf7818a",
+        "sha256:574b24084bd8c1ede2c8f7d39bc5c3ff62deb2c607feedd1075190171dcb4afc",
+        "sha256:02f28d738099db9bb648bd49057a4d7293c6d229d8ed96bdb7cc2a90fc8f3f80",
+        "sha256:e0554530a5280b0d6c903cce7c58185026862cef5dc8a99f6d12ad141ea907a4",
+        "sha256:fb3d04ff1028da79c0596fd17e7c029dfeb5714eea4eab5cbf82faba569a8f79",
+        "sha256:c4e81f70c9fd507460cdd584bb2ff67fe517e87ce949d4edf3202778efd41a33",
+        "sha256:af4efe109d0458ecd746a9986bd0efc314158cd740f844cb516541c80350254d",
+        "sha256:44c639dbdd66c5f8280b4bb6db532e382e2da714240a9007e28d83a7e2341294",
+        "sha256:782db9bb3c4d7594fd0e597a01bd4b485780136135464681f08c7a6129ebe0fc",
+        "sha256:c492e8a7a665a79c47cd0545b5f4510a130d17944b370a1e8421bff147490a9c",
+        "sha256:a4d0806d3bb770194f5a94f985b7f7d632a76882d9ebd937027a2f40423ab5dd",
+        "sha256:a4f27170cc899bb9494b5f9978641dd7be35eac235c308ee5d0661dea4739903",
+        "sha256:3ccc614fcfbca4a40c1fe9cb100370b7e1e420d6b9fddd25aa7ad57790652e50",
+        "sha256:a855f7efb418c3540c84b3595d30e2358f5b7ddc3c7472c312782a24be1843af",
+        "sha256:9492960af95d50c4e51801ef56736d201ce85ce73b856cd49e3c95bf2cdbedcd",
+        "sha256:d60c050d6f45b9277c6eaf30aeec6feb6d0b418fd1e8e1713c6682507bac7674",
+        "sha256:113845cd2a3bf65419489a336221b954cff25dbeb0df35a2074f609ac0097d4c"
+      ],
+      "canonical_tags": [
+        "osworld-web/overleaf-tex-base:v1"
+      ]
+    },
+    {
+      "name": "libre-wedding-planner-frontend",
+      "repository": "osworld-web/libre-wedding-planner-frontend",
+      "tag": "v1",
+      "digest": "sha256:cc43fc8473ecd4316fdd76f289cdd85135387355bf7b437048e2df5871b2c446",
+      "config_id": "sha256:481cd45c4a2d1c7f25f729305a9cc229e58bc168029f934631d18771f8a2ce2d",
+      "platform": "linux/amd64",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "compressed_bytes": 81236535,
+      "layer_count": 12,
+      "diff_ids": [
+        "sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711",
+        "sha256:7c732ed82ebdb575d2af70ebb84786b7421107ae929359e8e180c636040cbe88",
+        "sha256:6f3bd0caa7c25469ef663d37b3d333f7cda0b2887c78a1653af1f7bc6babef2d",
+        "sha256:a3b40bc0bbc6fc169200dd4069eac2195573e96112b64ad82c795d6ef3636719",
+        "sha256:0de647f0496fb38a8420b05981b21ebabe747a885d4aee570f9485e648b03cd6",
+        "sha256:eaea2633da84250ba364e6c1d10e93bda024b521dc1aaa46e20093841dd65fa7",
+        "sha256:002ccf11ba58c0cdd343a7960f6cbfa545e3a01e2854f3e51452ef3b3d9df752",
+        "sha256:8fbef387f8a271430160fded7af905dac2fa58c94d60845e6152b37f3d88b04a",
+        "sha256:a80f7cd9af1dfa8cbba9d60105b3269dc42be35a757f99f975c985893b8f1c69",
+        "sha256:3519030a5e629d49ab5677f974fa57d6e581ff7706a15a874a46794a4b3277dc",
+        "sha256:3dead4af7a225291273a2d36939860964041850515dc66f13c0535fc68d98f66",
+        "sha256:2e7c7fdfbf6cae821edfdfb078963d9388b2ce816177c80018446421631156e5"
+      ],
+      "canonical_tags": [
+        "osworld-web/libre-wedding-planner-frontend:v1"
+      ]
+    }
+  ]
+}

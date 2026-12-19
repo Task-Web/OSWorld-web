@@ -1,0 +1,7 @@
+{
+  "name": "aster-claims-browser-assets",
+  "private": true,
+  "dependencies": {
+    "pdfjs-dist": "6.4.299"
+  }
+}

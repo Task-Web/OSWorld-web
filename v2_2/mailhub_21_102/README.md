@@ -1,0 +1,1 @@
+MailHub from Task-Web/mailhub_web 6ea8fb2e8071a53a2d23c39bd206e848957f0f67. Serve mounted avatars at /app/avatars. Initialize per-user mail via loopback PUT /api/state. Frontend uses same-origin API and local font fallbacks. Demo inbox and remote proxy disabled.

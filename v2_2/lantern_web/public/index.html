@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lantern · Avery & Jordan</title>
+    <link rel="stylesheet" href="/typography.css" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body data-page="plan">
+    <a class="skip-link" href="#content">Skip to workspace</a>
+    <header class="masthead">
+      <a class="brand" href="/">Lantern<span>Weddings & celebrations</span></a>
+      <div class="project-breadcrumb">
+        <span>Planning journal</span>
+        <p>
+          Avery & Jordan <i>/</i>
+          <span id="page-label">Working decisions</span>
+        </p>
+      </div>
+      <a class="native-header" id="native-link" target="_blank" rel="noopener"
+        >Guest list & seating ↗</a
+      >
+      <div id="clock" role="timer">Connecting</div>
+    </header>
+    <aside>
+      <div class="project">
+        <div>
+          <strong>Avery & Jordan</strong>
+          <p>18 November 2028<br />Hong Kong</p>
+        </div>
+      </div>
+      <nav aria-label="Project navigation">
+        <div class="nav-group">
+          <p class="nav-label">The brief</p>
+          <p><a id="mailhub-link" target="_blank" rel="noopener">MailHub ↗</a></p>
+          <p><a id="teamchat-link" target="_blank" rel="noopener">TeamChat ↗</a></p>
+          <p><a id="news-link" target="_blank" rel="noopener">District News ↗</a></p>
+          <button data-tab="plan">
+            <span>Working decisions</span><b aria-hidden="true">↗</b>
+          </button>
+        </div>
+        <div class="nav-group">
+          <p class="nav-label">Arrangements</p>
+          <button data-tab="suppliers">
+            <span>Supplier conversations</span><b aria-hidden="true">↗</b>
+          </button>
+          <button data-tab="portraits"><span>Portrait correspondence</span><b aria-hidden="true">↗</b></button>
+          <button data-tab="stationery"><span>Print studio</span><b aria-hidden="true">↗</b></button>
+          <button data-tab="production">
+            <span>Production office</span><b aria-hidden="true">↗</b>
+          </button>
+          <button data-tab="appointments">
+            <span>Visits & appointments</span><b aria-hidden="true">↗</b>
+          </button>
+          <button data-tab="facilities">
+            <span>Facility reservations</span><b aria-hidden="true">↗</b>
+          </button>
+          <button data-tab="logistics">
+            <span>Deliveries & production</span><b aria-hidden="true">↗</b>
+          </button>
+          <button data-tab="gallery"><span>Gallery & changeovers</span><b aria-hidden="true">↗</b></button>
+          <button data-tab="floor">
+            <span>Room & seating</span><b aria-hidden="true">↗</b>
+          </button>
+        </div>
+        <div class="nav-group">
+          <p class="nav-label">Final details</p>
+          <button data-tab="kitchen">
+            <span>Kitchen allocations</span><b aria-hidden="true">↗</b>
+          </button>
+          <button data-tab="sheets">
+            <span>Production sheets</span><b aria-hidden="true">↗</b>
+          </button>
+          <button data-tab="handover">
+            <span>Coordinator pack</span><b aria-hidden="true">↗</b>
+          </button>
+        </div>
+      </nav>
+      <section id="production-status" aria-label="Production status" hidden>
+        <span id="production-count" role="status"></span>
+        <span id="production-deadline" role="timer"></span>
+        <button id="production-status-open">Production office</button>
+      </section>
+    </aside>
+    <div class="workspace">
+      <section class="wedding-banner" aria-label="Wedding project">
+        <div class="wedding-intro">
+          <span class="kicker">THE WEDDING OF</span>
+          <h1>Avery <em>&</em> Jordan</h1>
+          <p>18 November 2028 <span>·</span> Hong Kong</p>
+          <div class="wedding-signature">
+            A beautiful day, thoughtfully brought together.
+          </div>
+        </div>
+        <div class="wedding-photos">
+          <img
+            class="reception-photo"
+            src="/assets/reception.jpg"
+            width="1400"
+            height="933"
+            alt="Wedding inspiration: a candlelit reception with blush flowers"
+            fetchpriority="high"
+          /><img
+            class="bouquet-photo"
+            src="/assets/bouquet.jpg"
+            width="700"
+            height="467"
+            alt="Wedding inspiration: ivory roses and white flowers"
+          /><span class="inspiration-label">CELEBRATION INSPIRATION</span>
+        </div>
+      </section>
+      <main>
+        <div id="notice" role="status" aria-live="polite"></div>
+        <section id="content" tabindex="-1"></section>
+      </main>
+      <footer class="workspace-footer">
+        <span>Lantern planning studio · All bookings are simulated</span
+        ><span>Considered details. Shared celebrations.</span>
+      </footer>
+    </div>
+    <dialog id="dialog">
+      <form id="dialog-form">
+        <h2 id="dialog-title"></h2>
+        <div id="dialog-body"></div>
+        <p id="dialog-error" role="alert"></p>
+        <footer>
+          <button type="button" id="dialog-cancel">Cancel</button
+          ><button class="primary" id="dialog-submit">Continue</button>
+        </footer>
+      </form>
+    </dialog>
+    <script src="/typography.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

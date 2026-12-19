@@ -1,0 +1,11 @@
+services:
+  xiaohongshu_web:
+    build:
+      context: .
+    environment:
+      EVENTIX_ORIGIN: "${CADDY_SCHEME-http://}eventix.${HOST_SUFFIX:-localhost}"
+    expose: ["80"]
+    networks: [web]
+    labels:
+      caddy: "${CADDY_SCHEME-http://}xiaohongshu.${HOST_SUFFIX:-localhost}"
+      caddy.reverse_proxy: "{{upstreams 80}}"

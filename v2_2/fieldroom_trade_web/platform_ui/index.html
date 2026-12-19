@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trading workspace</title>
+<link rel="stylesheet" href="/market.css">
+<link rel="stylesheet" href="/b2b.css">
+<link rel="stylesheet" href="/retail.css">
+<link rel="stylesheet" href="/ops.css">
+<link rel="stylesheet" href="/workspace.css">
+<body>
+<header class="top"><div class="brand" id="brand"></div><div class="session"><span id="clock"></span><span class="account">AM</span></div></header>
+<div class="layout"><aside><div id="side"></div><nav aria-label="Trading applications" id="apps"></nav></aside><main id="content"></main></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<dialog id="dialog"><form><h2 id="form-title"></h2><div id="fields"></div><p id="form-error" role="alert"></p><footer><button type="button" id="cancel">Cancel</button><button type="submit" class="primary">Confirm</button></footer></form></dialog>
+<script type="module" src="/market.js"></script>
+</body>
+</html>

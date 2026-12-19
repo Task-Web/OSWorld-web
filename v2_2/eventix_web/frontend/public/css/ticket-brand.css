@@ -1,0 +1,18 @@
+/* Brand identity shared by the seat shop, seating guide and ticket wallet. */
+body { --brand:#a43b22; --brand-dark:#281d19; --brand-soft:#fff0e8; --brand-line:#e8cdc0; }
+body[data-brand="ticketmaster"] { --brand:#026cdf; --brand-dark:#061e45; --brand-soft:#eaf3ff; --brand-line:#c4d9f3; }
+body { background:#f7f5f2; color:#20242c; }
+body[data-brand="ticketmaster"] { background:#f3f6fb; }
+header { background:var(--brand-dark); border-bottom:4px solid var(--brand); }
+#brand { font-size:30px; font-weight:800; letter-spacing:-1.5px; text-transform:lowercase; }
+body[data-brand="ticketmaster"] #brand { font-style:italic; letter-spacing:-1px; }
+header a { color:white; text-decoration:none; }
+nav a { font-size:14px; font-weight:600; padding:8px 0; }
+nav a[aria-current="page"] { border-bottom:2px solid white; }
+a { color:var(--brand); }
+.notice { background:var(--brand-soft); border-color:var(--brand); }
+.seat.selected, #reserve, button.primary { background:var(--brand); color:white; }
+.seat.aisle { border-bottom-color:var(--brand); }
+.checkout { background:var(--brand-dark); }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline:3px solid var(--brand); outline-offset:3px; }
+@media(max-width:650px) { header { align-items:flex-start; gap:16px; flex-direction:column; padding:18px 22px; } nav { flex-wrap:wrap; gap:18px; } h1 { font-size:30px; } }

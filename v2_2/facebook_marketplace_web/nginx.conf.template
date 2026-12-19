@@ -1,0 +1,8 @@
+server {
+ listen 80;
+ root /usr/share/nginx/html;
+ location / { try_files $uri $uri/ /index.html; }
+ location = /health { default_type application/json; return 200 '{"status":"ok"}'; }
+ location = /mock-config { default_type application/json; return 200 '{"platform":"facebook","eventixOrigin":"${EVENTIX_ORIGIN}"}'; }
+ location /api/marketplace/ { proxy_pass http://eventix_web_backend:8000; proxy_set_header Cookie $http_cookie; }
+}

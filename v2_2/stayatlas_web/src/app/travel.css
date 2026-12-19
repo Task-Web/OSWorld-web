@@ -1,0 +1,366 @@
+.travel-page {
+  background: #fff;
+  min-height: 100vh;
+  color: #17243b;
+  font:
+    15px/1.5 Arial,
+    sans-serif;
+}
+.travel-width {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.travel-header {
+  background: #003b95;
+  color: white;
+  padding: 18px max(24px, calc((100% - 1100px) / 2)) 16px;
+}
+.travel-header > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.travel-brand {
+  font-size: 28px;
+  font-weight: 800;
+  color: white;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+.travel-brand span {
+  font-weight: 400;
+}
+.travel-header nav {
+  display: flex;
+  gap: 8px;
+  margin-top: 18px;
+  align-items: center;
+}
+.travel-header nav a,
+.travel-header nav button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 24px;
+  color: white;
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid transparent;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.travel-header nav a:hover,
+.travel-header nav button:hover,
+.travel-header nav .selected {
+  border-color: white;
+  background: #ffffff17;
+}
+.travel-hero {
+  background: #003b95;
+  color: white;
+  padding: 8px 0 36px;
+}
+.travel-hero h1 {
+  font-size: 36px;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+.travel-hero small {
+  letter-spacing: 2px;
+  color: #badbff;
+}
+.travel-search {
+  display: flex;
+  gap: 4px;
+  background: #ffb700;
+  padding: 4px;
+  border-radius: 6px;
+  margin-top: -50px;
+  position: relative;
+  align-items: stretch;
+  box-shadow: 0 4px 15px #102a4312;
+}
+.travel-search label {
+  flex: 1;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+.travel-page label {
+  display: block;
+}
+.travel-page input:not([type="checkbox"]):not([type="radio"]),
+.travel-page select {
+  display: block;
+  background: white;
+  color: #17243b;
+  width: 100%;
+  padding: 9px 8px;
+  border: 1px solid #c6d0da;
+  border-radius: 5px;
+  font: inherit;
+  margin: 5px 0;
+}
+.travel-search select,
+.travel-search input {
+  border: 0 !important;
+}
+.travel-page button {
+  font: inherit;
+  padding: 9px 14px;
+  border: 1px solid #bccbdd;
+  border-radius: 5px;
+  background: white;
+  color: #075ba8;
+  cursor: pointer;
+  margin: 4px;
+}
+.travel-page button.primary {
+  background: #006ce4;
+  border-color: #006ce4;
+  color: white;
+  font-weight: 600;
+}
+.travel-page button.primary:hover {
+  background: #0057b8;
+  border-color: #0057b8;
+}
+.travel-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.travel-columns {
+  display: grid;
+  grid-template-columns: 255px minmax(0, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+.travel-columns aside {
+  border: 1px solid #d9e0e9;
+  border-radius: 8px;
+  background: white;
+  padding: 18px;
+  height: fit-content;
+}
+.travel-columns aside label {
+  margin: 14px 0;
+}
+.travel-columns aside select {
+  padding-right: 24px;
+}
+.travel-columns aside details {
+  border-top: 1px solid #d9e0e9;
+  padding-top: 12px;
+}
+.travel-columns aside summary {
+  color: #075ba8;
+  font-weight: 600;
+}
+.travel-columns aside details p {
+  margin: 8px 0 0;
+}
+.travel-card {
+  background: white;
+  border: 1px solid #d9e0e9;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 4px #102a4306;
+}
+.travel-card h3 {
+  margin: 8px 0;
+  font-size: 22px;
+}
+.travel-card p {
+  margin: 8px 0;
+}
+.travel-carrier,
+.flight-times,
+.vehicle-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.carrier-badge {
+  min-width: 28px;
+  text-align: center;
+  padding: 4px;
+  border-radius: 4px;
+  background: #ebf3ff;
+  color: var(--navy);
+  font-weight: 700;
+}
+.route-line {
+  display: inline-flex;
+  align-items: center;
+  color: var(--navy);
+}
+.route-line::before,
+.route-line::after {
+  content: "";
+  width: 14px;
+  border-top: 1px solid #9aacc2;
+}
+.route-line svg {
+  transform: rotate(45deg);
+}
+.vehicle-heading svg {
+  color: var(--navy);
+}
+.travel-flight-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.travel-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 160px;
+  justify-content: center;
+}
+.travel-price strong {
+  font-size: 27px;
+}
+.travel-price small {
+  color: #516176;
+}
+.travel-muted {
+  color: #657389;
+}
+.travel-page .text-button {
+  border: 0;
+  padding-left: 0;
+  margin-left: 0;
+}
+.travel-details {
+  border-top: 1px solid #d9e0e9;
+  padding-top: 12px;
+}
+.travel-error,
+.travel-notice {
+  padding: 16px;
+  border-radius: 7px;
+  margin-bottom: 20px;
+}
+.travel-error {
+  background: #fff1ef;
+  color: #8b2217;
+}
+.travel-notice {
+  background: #e5f4eb;
+  color: #1a603b;
+}
+.travel-empty {
+  max-width: 720px;
+  padding: 28px;
+}
+.travel-empty h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  color: #17243b;
+}
+.travel-empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+.travel-link-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-radius: 5px;
+  background: #006ce4;
+  border: 1px solid #006ce4;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.travel-link-btn:hover {
+  background: #0057b8;
+  border-color: #0057b8;
+}
+.travel-form-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.travel-form-row label {
+  flex: 1;
+  min-width: 125px;
+}
+.travel-page fieldset {
+  border: 1px solid #d9e0e9;
+  border-radius: 7px;
+  margin: 20px 0;
+  padding: 16px;
+}
+.travel-fares {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.travel-fares label {
+  padding: 14px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+}
+.travel-fares label.chosen {
+  border: 2px solid #0868c4;
+  background: #f0f7ff;
+}
+.travel-fares b {
+  text-transform: capitalize;
+  margin-left: 8px;
+}
+.travel-line {
+  display: flex !important;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+.travel-overlay {
+  position: fixed;
+  inset: 0;
+  background: #0e233c88;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.travel-overlay .travel-card {
+  max-width: 650px;
+  width: 100%;
+  max-height: 85vh;
+  overflow: auto;
+}
+.travel-page input[type="checkbox"],
+.travel-page input[type="radio"] {
+  margin-right: 8px;
+}
+@media (max-width: 800px) {
+  .travel-columns {
+    grid-template-columns: 1fr;
+  }
+  .travel-search {
+    flex-wrap: wrap;
+  }
+  .travel-fares {
+    grid-template-columns: 1fr;
+  }
+  .travel-flight-row {
+    flex-wrap: wrap;
+  }
+  .travel-hero h1 {
+    font-size: 28px;
+  }
+  .travel-header nav {
+    flex-wrap: wrap;
+  }
+}

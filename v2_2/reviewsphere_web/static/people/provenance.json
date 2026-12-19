@@ -1,0 +1,39 @@
+{
+  "tool": "built-in imagegen",
+  "generated_on": "2026-10-31",
+  "fictional_people": true,
+  "source_images": [],
+  "edits": "None. Original generated PNGs copied into the website assets.",
+  "images": [
+    {
+      "file": "alex-morgan.png",
+      "sha256": "8d8f387216f2422b8014df7bd8c7e0b91b186e09fc40e158d5aeea44fdb82ee6",
+      "bytes": 2112842,
+      "prompt": "Use case: photorealistic-natural. Asset type: square profile portrait for a fictional university research group's chat app. Subject: Alex Morgan, a fictional early-30s researcher with short dark brown curly hair, light olive skin, subtle stubble, dark green casual overshirt over a cream T-shirt. Composition: one person, tight head-and-shoulders, centered, face occupies roughly 60% of frame; square crop suitable for a tiny avatar. Natural, slightly informal university staff-directory photograph, soft daylight, realistic skin, warm muted off-white university-office background softly out of focus. Calm friendly expression looking into camera. No text, no logos, no border, no multiple portraits, no other people, no real person's likeness. Consistent professional candid photography, not a glossy stock headshot."
+    },
+    {
+      "file": "wei-chen.png",
+      "sha256": "41af626d56dce8604d9defa485ee16bd55646b6fe969410c6ac499875160897b",
+      "bytes": 2146371,
+      "prompt": "Use case: photorealistic-natural. Asset type: square profile portrait for a fictional university research group's chat app. Subject: Wei Chen, a fictional 50-year-old East Asian male professor with short salt-and-pepper hair, thin rectangular black glasses, clean shaven, navy cardigan over a light blue open-collar shirt; reserved warm smile. Composition: one person, tight head-and-shoulders, centered, face occupies roughly 60% of frame; square crop suitable for a tiny avatar. Natural, slightly informal university staff-directory photograph, soft daylight, realistic skin, warm muted off-white university-office background softly out of focus. Looking into camera. No text, no logos, no border, no multiple portraits, no other people, no real person's likeness. Consistent professional candid photography, not a glossy stock headshot."
+    },
+    {
+      "file": "maya-singh.png",
+      "sha256": "4eee477bea2a28d31341991940777103d6f26107c2a439a512f5e8453294c860",
+      "bytes": 2394231,
+      "prompt": "Use case: photorealistic-natural. Asset type: square profile portrait for a fictional university research group's chat app. Subject: Maya Singh, a fictional 28-year-old South Asian female PhD student with medium brown skin, dark wavy shoulder-length hair, small round glasses, rust-colored casual knit top; attentive and friendly expression. Composition: one person, tight head-and-shoulders, centered, face occupies roughly 60% of frame; square crop suitable for a tiny avatar. Natural, slightly informal university staff-directory photograph, soft daylight, realistic skin, warm muted off-white university-office background softly out of focus. Looking into camera. No text, no logos, no border, no multiple portraits, no other people, no real person's likeness. Consistent professional candid photography, not a glossy stock headshot."
+    },
+    {
+      "file": "leo-park.png",
+      "sha256": "cc0e09141d3af55aa38d13440adade36dc58dd230eb0581b443ecacce58e00c6",
+      "bytes": 2230630,
+      "prompt": "Use case: photorealistic-natural. Asset type: square profile portrait for a fictional university research group's chat app. Subject: Leo Park, a fictional 27-year-old East Asian male PhD student with straight black hair falling loosely across his forehead, clean shaven, pale blue casual crewneck sweater; relaxed slight smile. Composition: one person, tight head-and-shoulders, centered, face occupies roughly 60% of frame; square crop suitable for a tiny avatar. Natural, slightly informal university staff-directory photograph, soft daylight, realistic skin, warm muted off-white university-office background softly out of focus. Looking into camera. No text, no logos, no border, no multiple portraits, no other people, no real person's likeness. Consistent professional candid photography, not a glossy stock headshot."
+    },
+    {
+      "file": "nora-alvarez.png",
+      "sha256": "d8b43ec892c458b6b8f004751f6adceddd9920629d9c1425c0754cd7fc36cc2c",
+      "bytes": 2081516,
+      "prompt": "Use case: photorealistic-natural. Asset type: square profile portrait for a fictional university research group's chat app. Subject: Nora Alvarez, a fictional 29-year-old Latina female PhD student with tan skin, dark brown shoulder-length curly hair tucked behind one ear, olive green casual shirt; confident natural smile. Composition: one person, tight head-and-shoulders, centered, face occupies roughly 60% of frame; square crop suitable for a tiny avatar. Natural, slightly informal university staff-directory photograph, soft daylight, realistic skin, warm muted off-white university-office background softly out of focus. Looking into camera. No text, no logos, no border, no multiple portraits, no other people, no real person's likeness. Consistent professional candid photography, not a glossy stock headshot."
+    }
+  ]
+}

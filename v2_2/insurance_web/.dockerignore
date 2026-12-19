@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+tests
+README.md
+CHARACTERS.md
+node_modules
+.git
+.gitignore
+Dockerfile
+.dockerignore

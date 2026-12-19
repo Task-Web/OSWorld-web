@@ -1,0 +1,35 @@
+// Standalone render regression; no private seed, browser, or npm package required.
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const frontend = path.join(__dirname, '../frontend');
+const asset = {id:'image',kind:'image',filename:'example.png',title:'Example image',url:'/uploads/example.png',width:1080,height:1350,bytes:100,source_group:'example'};
+const videoAsset = {id:'video',kind:'video',filename:'example.mp4',title:'Example cut',url:'/uploads/example.mp4',width:1920,height:1080,duration:42,fps:30,bytes:200,source_group:'example'};
+const version = {id:'version',number:1,asset_id:'image',asset_ids:['image'],filename:'example.png',destination:'Image',caption:'Example release copy',status:'Draft',created_at:'2031-01-01T10:00:00Z'};
+const videoVersion = {id:'video-version',number:2,asset_id:'video',asset_ids:['video'],filename:'example.mp4',destination:'Video',caption:'Cut two',status:'Draft',created_at:'2031-01-01T10:30:00Z'};
+const project = {id:'project',name:'Example project',client:'Example client',versions:[version,videoVersion],comments:[{id:'comment',version_id:'version',author:'Example Reviewer',body:'A real dated comment',at:'2031-01-01T11:00:00Z'}],files:[],folders:[],history:[],shares:[],destinations:['Image','Video'],reviewer_id:'peer'};
+const state = {revision:0,clock:{now:'2031-01-01T12:00:00Z'},assets:[asset,videoAsset],contacts:[{id:'peer',name:'Example Reviewer'}],review_projects:[project,{...project,id:'archive',archived:true,versions:[{...version,id:'archived-version'}]}]};
+const config = {site:'frame',apps:{frame:'http://localhost'},workspace_name:'Example studio',review_collection_names:{example:'Example files'},review_delivery_destinations:['Image'],review_delivery_recipients:[{id:'peer',name:'Example Reviewer'}]};
+const nodes = new Map(['#app','#overlay','#toast'].map(key=>[key,{innerHTML:'',textContent:'',style:{}}]));
+const document = {querySelector:selector=>nodes.get(selector),addEventListener:()=>{},body:{},activeElement:{tagName:'BODY'}};
+const context = vm.createContext({document,fetch:async url=>({ok:true,status:200,headers:{get:()=>null},json:async()=>structuredClone(url==='/api/state'?state:config)}),location:{pathname:'/',search:''},URLSearchParams,FormData,console,setInterval:()=>0,setTimeout,clearTimeout,navigator:{}});
+vm.runInContext(fs.readFileSync(path.join(frontend,'frame.js'),'utf8')+'\n'+fs.readFileSync(path.join(frontend,'app.js'),'utf8'),context);
+setImmediate(()=>{
+ const layoutCss = fs.readFileSync(path.join(frontend,'layout.css'),'utf8');
+ const mobileBlock = layoutCss.match(/@media\s*\(max-width:\s*750px\)\s*\{([\s\S]*?)\n\}/);
+ assert(mobileBlock && /\.frame-sidebar\s*\{\s*display:\s*none\s*;?\s*\}/.test(mobileBlock[1]),'sidebar hiding must be scoped to mobile media query');
+ const outsideMedia = layoutCss.replace(/@media[^{]+\{[\s\S]*?\n\}/g,'');
+ assert(!/\.frame-sidebar\s*\{\s*display:\s*none/.test(outsideMedia),'sidebar must not be hidden at desktop widths');
+ assert(nodes.get('#app').innerHTML.includes('Example studio'));
+ assert(!nodes.get('#app').innerHTML.includes('loading="lazy"'),'card thumbnails should not defer decoding with loading="lazy"');
+ vm.runInContext("frameProject='project';frameVersion='version';render();",context);
+ assert(nodes.get('#app').innerHTML.includes('A real dated comment'));
+ vm.runInContext("frameProject='project';frameVersion='video-version';render();",context);
+ const stageHtml = nodes.get('#app').innerHTML;
+ assert(stageHtml.includes('id="review-video"'));
+ assert(!/<video[^>]*id="review-video"[^>]*\bcontrols\b/.test(stageHtml),'custom viewer transport replaces native video controls');
+ vm.runInContext("frameProject='archive';frameVersion='archived-version';render();",context);
+ assert(nodes.get('#app').innerHTML.includes('example.png'));
+ console.log('Review library, desktop layout query, single video transport, dated comments, and archived version rendered');
+});

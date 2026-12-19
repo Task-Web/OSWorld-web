@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My orders | Eventix</title><link rel="stylesheet" href="css/common.css"><link rel="stylesheet" href="css/confirmation.css"></head><body>
+<nav class="main-nav"><a href="index.html" class="logo">eventix</a><div class="nav-links"><a id="returnToSale">Continue selecting tickets</a></div></nav>
+<main style="max-width:1000px;margin:32px auto;padding:24px"><h1>My orders</h1><p>A payment timeout does not prove failure. Check your checkout identifier before retrying.</p><label>Checkout identifier <input id="checkoutQuery" style="padding:10px;width:400px;max-width:100%"></label><button id="checkStatus" style="padding:10px">Check status</button><p id="orderStatus" role="status"></p><div id="ordersList"></div></main>
+<script src="js/common.js"></script><script src="js/timed-sale.js"></script><script>
+document.addEventListener('DOMContentLoaded',async()=>{
+ const query=document.getElementById('checkoutQuery');query.value=getURLParams().requestId||'';
+ async function refresh(){try{const state=await refreshTimedSale();document.getElementById('returnToSale').href='seats.html?concertId='+encodeURIComponent(state.concertId);const list=document.getElementById('ordersList');list.replaceChildren();
+ for(const order of state.orders){const box=document.createElement('section');box.className='confirmed-order';box.style.cssText='border:1px solid #ddd;border-radius:8px;padding:20px;margin-top:16px;';const heading=document.createElement('h2');heading.textContent=order.eventName+' · Confirmed';const text=document.createElement('p');text.style.whiteSpace='pre-wrap';text.textContent=`Order ${order.id}\n${order.seats.join(', ')}\nPurchased by: ${state.account?.name || "Signed-in buyer"}\nTotal $${order.cost.toFixed(2)}\nSource: ${order.source || "primary"}\nCheckout identifier: ${order.request_id}`;const link=document.createElement('a');link.href=timedConfirmationUrl(order);link.textContent='View confirmation';box.append(heading,text,link);list.append(box);}
+ const found=state.orders.find(o=>o.request_id===query.value.trim());document.getElementById('orderStatus').textContent=query.value.trim()?(found?`CONFIRMED: ${found.id}. This order is already paid; do not submit payment again.`:'No confirmed order with this checkout identifier.'):`${state.orders.length} confirmed order(s).`;
+ }catch(error){timedSaleNotice(error.message)}}
+ document.getElementById('checkStatus').onclick=refresh;await refresh();
+});
+</script></body></html>

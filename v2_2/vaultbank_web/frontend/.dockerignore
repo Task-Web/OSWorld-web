@@ -1,0 +1,6 @@
+node_modules
+dist
+.git
+README.md
+src/__tests__
+*.test.*

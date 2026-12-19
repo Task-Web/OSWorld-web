@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-labelledby="title">
+  <title id="title">Interfacing Linux</title>
+  <rect width="900" height="120" fill="none"/>
+  <g fill="#f4a000" font-family="Arial Black, Impact, sans-serif" font-size="58" font-weight="900">
+    <text x="0" y="78" letter-spacing="2">INTERFACING</text>
+    <text x="470" y="78" letter-spacing="2">LINUX</text>
+  </g>
+  <g fill="none" stroke="#f4a000" stroke-width="8">
+    <path d="M6 31h305v56H6zM477 31h263v56H477z"/>
+    <path d="M38 31v56M72 31v56M106 31v56M548 31v56M586 31v56M624 31v56"/>
+  </g>
+</svg>

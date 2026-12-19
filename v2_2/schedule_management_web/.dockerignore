@@ -1,0 +1,8 @@
+.git
+.gitignore
+__pycache__
+*.py[cod]
+.pytest_cache
+README.md
+Dockerfile
+.dockerignore

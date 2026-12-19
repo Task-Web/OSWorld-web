@@ -1,8 +1,39 @@
 # OSWorld Web
 
-A collection of self-hosted web applications orchestrated with Docker Compose and routed through a Caddy reverse proxy. Each app runs as an isolated container on port 3000 and is accessible via its own domain (e.g. `careerlink.localhost`). The domain suffix is configurable via the `HOST_SUFFIX` environment variable.
+Choose the version used by your benchmark. Both versions live in this repository.
 
-## Architecture
+| Version | Start here | How it runs |
+| --- | --- | --- |
+| [V2.2](v2_2/README.md) | Work in `v2_2/` | Build individual components or pull a dated set of Docker images. The task runner supplies the scenario and starts the services. |
+| [V2.1](#v21) | Work in the repository root | Initialize the Git submodules and start the sites with Docker Compose and Caddy. |
+
+## V2.2
+
+A regular clone includes the V2.2 source. Use Python 3.12+ to list the
+build targets and inspect the release without signing in or starting Docker.
+
+```sh
+git clone https://github.com/Task-Web/OSWorld-web.git
+cd OSWorld-web/v2_2
+python3 scripts/build_web.py --list
+python3 scripts/web_images.py list --all
+```
+
+To build one site with Docker Buildx, run the following in the same directory.
+
+```sh
+python3 scripts/build_web.py ads-manager
+```
+
+The preview images on GHCR require package read access. Four builds also
+use gated site snapshots. See the [build guide](v2_2/README.md) for inputs
+and the [deployment guide](v2_2/docs/web-images.md) for offline transfers.
+
+## V2.1
+
+V2.1 uses Docker Compose to start the applications and Caddy to route requests. Each app runs as an isolated container on port 3000 and is accessible via its own domain (e.g. `careerlink.localhost`). The domain suffix is configurable via the `HOST_SUFFIX` environment variable.
+
+### Architecture
 
 ```
 Client
@@ -20,7 +51,7 @@ Caddy (reverse proxy, ports 80/443)
 - **Apps**: Each submodule is an independent web app with its own `web-compose.yml`.
 - **Networking**: All services share a `web` Docker network.
 
-## Included Applications
+### Included Applications
 
 The `basesite` submodule is kept as a reference/template and is intentionally excluded from the generated `docker-compose.yml`.
 
@@ -49,9 +80,9 @@ The `basesite` submodule is kept as a reference/template and is intentionally ex
 | visaapplication | `visaapplication_web` | Visa application |
 | wandb | `wandb_web` | Experiment tracking |
 
-## Prerequisites
+### Prerequisites
 
-### Docker
+#### Docker
 
 Install [Docker Engine](https://docs.docker.com/engine/install/) along with the Compose plugin. Verify with:
 
@@ -59,7 +90,7 @@ Install [Docker Engine](https://docs.docker.com/engine/install/) along with the 
 docker compose version
 ```
 
-### SSH Key for Submodules
+#### SSH Key for Submodules
 
 Submodules use SSH URLs (`git@github.com:Task-Web/...`). Make sure your SSH key is configured for GitHub:
 
@@ -67,10 +98,11 @@ Submodules use SSH URLs (`git@github.com:Task-Web/...`). Make sure your SSH key 
 ssh -T git@github.com
 ```
 
-## Quick Start
+### Quick Start
 
 ```bash
-# Clone with all submodules
+# For an existing clone, run git submodule update --init --recursive instead.
+# For a new clone with all submodules
 git clone --recurse-submodules git@github.com:Task-Web/OSWorld-web.git
 cd OSWorld-web
 
@@ -80,7 +112,7 @@ docker compose up -d
 
 Each app will be available at `http://<appname>.${HOST_SUFFIX}` by default (`HOST_SUFFIX=localhost`, `CADDY_SCHEME=http://`).
 
-### Wildcard DNS with nip.io
+#### Wildcard DNS with nip.io
 
 If you do not have a domain name, you can use a wildcard DNS service like [nip.io](https://nip.io/) and point the hostname at either a public IP or a private IP:
 
@@ -96,7 +128,7 @@ This gives you addresses like `http://mailhub.13.234.12.3.nip.io` or `http://mai
 
 `nip.io` can map both public and private IPs, but its documentation notes that some DNS resolvers, forwarders, and routers block private-address lookups because of DNS rebinding protection. If that happens on your network, use local DNS or `hosts` entries instead.
 
-### Custom Domain Suffix
+#### Custom Domain Suffix
 
 If you have your own domain, you can point a wildcard DNS record (`*.example.com`) at your server's IP address and set `HOST_SUFFIX=example.com` to access apps at `http://<appname>.example.com`.
 
@@ -114,7 +146,7 @@ docker compose up -d
 
 Apps will then be reachable at `https://<appname>.example.com`.
 
-## Managing the Compose File
+### Managing the Compose File
 
 The `docker-compose.yml` is generated from `docker-compose.main.yml` (Caddy base) plus each runtime app's `web-compose.yml`. The generator intentionally skips `basesite/web-compose.yml`.
 

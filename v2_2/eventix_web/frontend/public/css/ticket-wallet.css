@@ -1,0 +1,27 @@
+
+.wallet { max-width:1080px; }
+.wallet-heading { display:flex; justify-content:space-between; align-items:center; gap:28px; margin-bottom:28px; }
+.wallet-heading p { margin:8px 0; }
+.account-picker { flex-direction:column; align-items:flex-start; font-size:13px; color:#546071; flex-shrink:0; }
+.account-picker select { background:white; color:#20242c; min-width:180px; }
+.wallet-panel { background:white; border:1px solid #e0e3e7; border-radius:12px; padding:28px; margin-bottom:24px; }
+.wallet-panel h2 { font-size:24px; margin:0 0 8px; }
+.wallet-section-heading { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+.wallet-section-heading p { margin:0; }
+.wallet-section-heading button { font-size:14px; border-color:var(--brand); color:var(--brand); }
+.wallet-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+#agreement { align-items:flex-start; margin-top:24px; }
+#agreement input { width:18px; height:18px; accent-color:var(--brand); flex-shrink:0; margin-top:4px; }
+.order { display:grid; grid-template-columns:6px 1fr; border:1px solid var(--brand-line); border-radius:10px; overflow:hidden; margin:20px 0; }
+.order::before { content:''; background:var(--brand); }
+.order-content { padding:20px 24px; }
+.order h3 { margin:10px 0; font-size:21px; }
+.order p, #quote p { margin:7px 0; overflow-wrap:anywhere; }
+.order-status { display:inline-block; color:#176647; background:#e6f6ee; padding:4px 9px; font-size:12px; font-weight:700; border-radius:4px; }
+.order-reference { border-top:1px dashed var(--brand-line); padding-top:12px; margin-top:16px!important; font-size:13px; color:#536071; }
+.payment-progress { color:#38536f; font-size:14px; min-height:1.5em; }
+.balance { border-top:1px solid #e6e9ed; padding-top:18px; color:#536071; font-size:14px; }
+.wallet-help { font-size:14px; color:#596576; }
+.wallet-empty { text-align:center; padding:36px 20px; color:#536071; }
+.wallet-empty strong { display:block; font-size:20px; color:#273347; margin-bottom:8px; }
+@media(max-width:650px) { .wallet-heading,.wallet-section-heading { flex-direction:column; align-items:stretch; } .wallet-panel { padding:20px; } .account-picker { align-items:stretch; } .order-content { padding:16px; } }

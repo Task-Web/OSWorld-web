@@ -1,0 +1,47 @@
+/* Self-hosted licensed fonts; deliberately distinct product typography. */
+html { font-synthesis: none; -webkit-font-smoothing: antialiased; }
+body[data-task-site="orgdrive"] { font-family: "Segoe UI", Selawik, sans-serif; font-size:14px; line-height:1.45; }
+body[data-task-site="orgdrive"] .cloud-top .brand {font-weight:600; letter-spacing:0;}
+body[data-task-site="orgdrive"] .cloud-heading h1 {font-family:"Segoe UI",Selawik,sans-serif; font-size:24px;font-weight:600;letter-spacing:-.3px;}
+body[data-task-site="orgdrive"] .cloud-table td {font-size:14px;}
+body[data-task-site="orgdrive"] .cloud-table th {font-size:12px;font-weight:600;}
+body[data-task-site="orgdrive"] .nav-item {font-size:14px;}
+body[data-task-site="personalvault"] {font-family:Roboto,sans-serif;font-size:14px;color:#1f1f1f;}
+body[data-task-site="personalvault"] .header__brand,
+body[data-task-site="personalvault"] .cloud-heading h1,
+body[data-task-site="personalvault"] .sidebar__option,
+body[data-task-site="personalvault"] .sidebar__new,
+body[data-task-site="personalvault"] .folder-card,
+body[data-task-site="personalvault"] .drive-filters,
+body[data-task-site="personalvault"] .dialog h2 {font-family:"Google Sans",Roboto,sans-serif;}
+body[data-task-site="personalvault"] .cloud-heading h1 {font-size:24px;font-weight:400;letter-spacing:0;}
+body[data-task-site="personalvault"] .header__brand {font-size:26px;letter-spacing:0;font-weight:400;}
+body[data-task-site="personalvault"] .cloud-table td {font-family:Roboto,sans-serif;font-size:14px;}
+body[data-task-site="personalvault"] .cloud-table th {font-family:"Google Sans",Roboto,sans-serif;font-size:14px;font-weight:500;}
+body[data-task-site="mailhub"] {font-family:"Google Sans",Roboto,sans-serif;}
+body[data-task-site="mailhub"] .font-sans {font-family:"Google Sans",Roboto,sans-serif;}
+body[data-task-site="formcraft"] {font-family:"IBM Plex Sans",sans-serif;}
+body[data-task-site="vaultbank"] {font-family:Inter,sans-serif;--chakra-fonts-body:Inter,sans-serif;--chakra-fonts-heading:Inter,sans-serif;}
+body[data-task-site="exit"] {font-family:Poppins,sans-serif;font-size:14px;line-height:1.65;}
+body[data-task-site="exit"] .u-brand strong,
+body[data-task-site="exit"] .u-brand span,
+body[data-task-site="exit"] .u-pagehead h1,
+body[data-task-site="exit"] .u-hero h2,
+body[data-task-site="exit"] .u-hero .date strong,
+body[data-task-site="exit"] .u-balance,
+body[data-task-site="exit"] .notice-item .day {font-family:"Source Serif 4",serif;font-optical-sizing:auto;font-weight:400;}
+body[data-task-site="exit"] .u-nav button {font-size:13px;font-weight:500;letter-spacing:.01em;}
+body[data-task-site="exit"] .u-card h3 {font-family:Poppins,sans-serif;font-size:19px;font-weight:600;letter-spacing:-.3px;}
+body[data-task-site="educredit"] {font-family:Inter,sans-serif;font-size:14px;font-weight:400;letter-spacing:-.01em;line-height:1.5;}
+body[data-task-site="educredit"] .p-brand {font-family:Inter,sans-serif;letter-spacing:-1.4px;font-weight:500;}
+body[data-task-site="educredit"] .p-display,
+body[data-task-site="educredit"] .p-auth h2,
+body[data-task-site="educredit"] .education-workflow h1,
+body[data-task-site="educredit"] .p-verify-header h2,
+body[data-task-site="educredit"] .p-success h2,
+body[data-task-site="educredit"] .p-plan .price {font-family:"Source Serif 4",serif;font-optical-sizing:auto;font-weight:400;}
+body[data-task-site="educredit"] .p-display {letter-spacing:-.045em;line-height:1.04;}
+body[data-task-site="educredit"] .p-auth h2 {font-size:26px;line-height:1.18;letter-spacing:-.5px;}
+body[data-task-site="educredit"] .p-description {font-size:16px;line-height:1.7;letter-spacing:-.01em;}
+body[data-task-site] button,body[data-task-site] input,body[data-task-site] select,body[data-task-site] textarea {font-family:inherit;}
+body[data-task-site="personalvault"] .sidebar__new,body[data-task-site="personalvault"] .sidebar__option {font-family:"Google Sans",Roboto,sans-serif;}

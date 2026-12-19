@@ -1,0 +1,17 @@
+{
+  "repo_id": "xlangai/osworld_v2_2_assets_gated",
+  "repo_type": "dataset",
+  "private": true,
+  "revision": "e98fd463a7f4c6ec9a2f2ca23c70c6f810193bae",
+  "path_prefix": "011",
+  "files": {
+    "site-assets.tar.gz": {
+      "bytes": 1867968,
+      "sha256": "43e0c7411acf543b28a1aaa9b05b7d0569fc3c24b3cdd1922cdfe9fb896f51fc"
+    },
+    "rendering-assets.tar.gz": {
+      "bytes": 3557942,
+      "sha256": "4ad9a7fcfad42a840d331e64c6d442e4175d818a49ab513d89db75fb59227443"
+    }
+  }
+}

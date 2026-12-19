@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/courseaudit/db" VERSION="20261028" COMMENT="Committed native workflow event evidence">
+<TABLES><TABLE NAME="local_courseaudit_event" COMMENT="Append-only native mutation evidence, ACK metadata separate">
+<FIELDS><FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/><FIELD NAME="eventuuid" TYPE="char" LENGTH="64" NOTNULL="true"/><FIELD NAME="eventname" TYPE="char" LENGTH="255" NOTNULL="true"/><FIELD NAME="courseid" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/><FIELD NAME="actorid" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/><FIELD NAME="objectid" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/><FIELD NAME="snapshot" TYPE="text" NOTNULL="true"/><FIELD NAME="payload" TYPE="text" NOTNULL="false"/><FIELD NAME="callbackstatus" TYPE="char" LENGTH="32" NOTNULL="true" DEFAULT="pending"/><FIELD NAME="callbackreply" TYPE="text" NOTNULL="false"/></FIELDS>
+<KEYS><KEY NAME="primary" TYPE="primary" FIELDS="id"/></KEYS><INDEXES><INDEX NAME="uuid_unique" UNIQUE="true" FIELDS="eventuuid"/></INDEXES>
+</TABLE></TABLES></XMLDB>

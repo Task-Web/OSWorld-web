@@ -1,0 +1,12 @@
+.u-nav a{padding:0 2px;display:flex;align-items:center;color:#f8e9eb;white-space:nowrap;border-bottom:3px solid transparent;font-size:13px;font-weight:500;letter-spacing:.01em}
+.u-nav a.active{border-bottom-color:#dfbd7a;font-weight:600;color:#fff}
+.u-header .u-brand{color:inherit}
+.cloud-top a.brand{color:inherit}
+.service-account{position:relative}
+.service-account summary{display:flex;align-items:center;gap:14px;cursor:pointer;list-style:none}
+.service-account summary::-webkit-details-marker{display:none}
+.service-account summary p{margin:0;text-align:right;font-size:13px}
+.service-account .popover{position:absolute;top:calc(100% + 16px);right:0;min-width:260px;z-index:20}
+.cloud-top .service-account .popover{color:#242424}
+.cloud-top .service-account summary p{font-size:12px}
+#service-error{position:fixed;right:24px;bottom:24px;padding:16px;background:#fff;border:1px solid var(--border);z-index:30}

@@ -1,0 +1,586 @@
+{
+  "version": 1,
+  "prepareSeconds": 300,
+  "windowSeconds": 180,
+  "holdSeconds": 120,
+  "seed": 0,
+  "totalBudget": 920,
+  "concert": {
+    "id": "bruno-mars-dec30",
+    "artistId": "bruno-mars",
+    "artistName": "Bruno Mars",
+    "eventName": "Bruno Mars Las Vegas",
+    "category": "pop",
+    "venueId": "dolby-live",
+    "venueName": "Dolby Live",
+    "city": "Las Vegas",
+    "state": "NV",
+    "date": "2028-11-21",
+    "relativeDay": 15,
+    "time": "19:30",
+    "imageUrl": "",
+    "featured": true,
+    "rating": 4.7,
+    "nearYou": true
+  },
+  "groups": {
+    "alex": {
+      "name": "Alex + Sam",
+      "regions": [
+        "Floor"
+      ],
+      "rows": [
+        "A",
+        "B"
+      ],
+      "cap": 400,
+      "aisle": false
+    },
+    "blair": {
+      "name": "Blair + Jo",
+      "regions": [
+        "Floor",
+        "Lower"
+      ],
+      "rows": null,
+      "cap": 300,
+      "aisle": true
+    },
+    "casey": {
+      "name": "Casey + Lee",
+      "regions": [
+        "Lower"
+      ],
+      "rows": null,
+      "cap": 220,
+      "aisle": true
+    }
+  },
+  "payment": {
+    "cardName": "Loren Ipsum",
+    "cardNumber": "1234456789012345",
+    "expDate": "08/32",
+    "cvv": "123",
+    "country": "US",
+    "address1": "1234 ABC Street",
+    "address2": "",
+    "city": "San Francisco",
+    "state": "CA",
+    "postalCode": "98765",
+    "phone": "(415) 782-3456"
+  },
+  "seats": [
+    {
+      "id": "FLOOR_102_A11",
+      "region": "Floor",
+      "row": "A",
+      "number": 11,
+      "aisle": true,
+      "price": 120,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 0
+    },
+    {
+      "id": "FLOOR_102_A9",
+      "region": "Floor",
+      "row": "A",
+      "number": 9,
+      "aisle": false,
+      "price": 120,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 1
+    },
+    {
+      "id": "FLOOR_102_A1",
+      "region": "Floor",
+      "row": "A",
+      "number": 1,
+      "aisle": false,
+      "price": 120,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 5
+    },
+    {
+      "id": "FLOOR_102_A2",
+      "region": "Floor",
+      "row": "A",
+      "number": 2,
+      "aisle": false,
+      "price": 120,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 6
+    },
+    {
+      "id": "FLOOR_102_A10",
+      "region": "Floor",
+      "row": "A",
+      "number": 10,
+      "aisle": false,
+      "price": 180,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 10
+    },
+    {
+      "id": "FLOOR_102_A12",
+      "region": "Floor",
+      "row": "A",
+      "number": 12,
+      "aisle": true,
+      "price": 180,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 11
+    },
+    {
+      "id": "FLOOR_102_B11",
+      "region": "Floor",
+      "row": "B",
+      "number": 11,
+      "aisle": true,
+      "price": 175,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 0
+    },
+    {
+      "id": "FLOOR_102_B9",
+      "region": "Floor",
+      "row": "B",
+      "number": 9,
+      "aisle": false,
+      "price": 175,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 1
+    },
+    {
+      "id": "FLOOR_102_B1",
+      "region": "Floor",
+      "row": "B",
+      "number": 1,
+      "aisle": false,
+      "price": 175,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 5
+    },
+    {
+      "id": "FLOOR_102_B2",
+      "region": "Floor",
+      "row": "B",
+      "number": 2,
+      "aisle": false,
+      "price": 175,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 6
+    },
+    {
+      "id": "FLOOR_102_B10",
+      "region": "Floor",
+      "row": "B",
+      "number": 10,
+      "aisle": false,
+      "price": 175,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 10
+    },
+    {
+      "id": "FLOOR_102_B12",
+      "region": "Floor",
+      "row": "B",
+      "number": 12,
+      "aisle": true,
+      "price": 175,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 11
+    },
+    {
+      "id": "FLOOR_102_C11",
+      "region": "Floor",
+      "row": "C",
+      "number": 11,
+      "aisle": true,
+      "price": 125,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 0
+    },
+    {
+      "id": "FLOOR_102_C9",
+      "region": "Floor",
+      "row": "C",
+      "number": 9,
+      "aisle": false,
+      "price": 125,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 1
+    },
+    {
+      "id": "FLOOR_102_C1",
+      "region": "Floor",
+      "row": "C",
+      "number": 1,
+      "aisle": false,
+      "price": 125,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 5
+    },
+    {
+      "id": "FLOOR_102_C2",
+      "region": "Floor",
+      "row": "C",
+      "number": 2,
+      "aisle": false,
+      "price": 125,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 6
+    },
+    {
+      "id": "FLOOR_102_C10",
+      "region": "Floor",
+      "row": "C",
+      "number": 10,
+      "aisle": false,
+      "price": 125,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 10
+    },
+    {
+      "id": "FLOOR_102_C12",
+      "region": "Floor",
+      "row": "C",
+      "number": 12,
+      "aisle": true,
+      "price": 125,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 11
+    },
+    {
+      "id": "FLOOR_102_D11",
+      "region": "Floor",
+      "row": "D",
+      "number": 11,
+      "aisle": true,
+      "price": 135,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 0
+    },
+    {
+      "id": "FLOOR_102_D9",
+      "region": "Floor",
+      "row": "D",
+      "number": 9,
+      "aisle": false,
+      "price": 135,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 1
+    },
+    {
+      "id": "FLOOR_102_D1",
+      "region": "Floor",
+      "row": "D",
+      "number": 1,
+      "aisle": false,
+      "price": 135,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 5
+    },
+    {
+      "id": "FLOOR_102_D2",
+      "region": "Floor",
+      "row": "D",
+      "number": 2,
+      "aisle": false,
+      "price": 135,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 6
+    },
+    {
+      "id": "FLOOR_102_D10",
+      "region": "Floor",
+      "row": "D",
+      "number": 10,
+      "aisle": false,
+      "price": 135,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 10
+    },
+    {
+      "id": "FLOOR_102_D12",
+      "region": "Floor",
+      "row": "D",
+      "number": 12,
+      "aisle": true,
+      "price": 135,
+      "fee": 10,
+      "section": "FLOOR 102",
+      "position": 11
+    },
+    {
+      "id": "SECTION_301_A13",
+      "region": "Lower",
+      "row": "A",
+      "number": 13,
+      "aisle": true,
+      "price": 90,
+      "fee": 10,
+      "section": "301",
+      "position": 0
+    },
+    {
+      "id": "SECTION_301_A11",
+      "region": "Lower",
+      "row": "A",
+      "number": 11,
+      "aisle": false,
+      "price": 90,
+      "fee": 10,
+      "section": "301",
+      "position": 1
+    },
+    {
+      "id": "SECTION_301_A1",
+      "region": "Lower",
+      "row": "A",
+      "number": 1,
+      "aisle": false,
+      "price": 90,
+      "fee": 10,
+      "section": "301",
+      "position": 6
+    },
+    {
+      "id": "SECTION_301_A2",
+      "region": "Lower",
+      "row": "A",
+      "number": 2,
+      "aisle": false,
+      "price": 90,
+      "fee": 10,
+      "section": "301",
+      "position": 7
+    },
+    {
+      "id": "SECTION_301_A10",
+      "region": "Lower",
+      "row": "A",
+      "number": 10,
+      "aisle": false,
+      "price": 90,
+      "fee": 10,
+      "section": "301",
+      "position": 11
+    },
+    {
+      "id": "SECTION_301_A12",
+      "region": "Lower",
+      "row": "A",
+      "number": 12,
+      "aisle": true,
+      "price": 90,
+      "fee": 10,
+      "section": "301",
+      "position": 12
+    },
+    {
+      "id": "SECTION_301_B13",
+      "region": "Lower",
+      "row": "B",
+      "number": 13,
+      "aisle": true,
+      "price": 130,
+      "fee": 10,
+      "section": "301",
+      "position": 0
+    },
+    {
+      "id": "SECTION_301_B11",
+      "region": "Lower",
+      "row": "B",
+      "number": 11,
+      "aisle": false,
+      "price": 130,
+      "fee": 10,
+      "section": "301",
+      "position": 1
+    },
+    {
+      "id": "SECTION_301_B1",
+      "region": "Lower",
+      "row": "B",
+      "number": 1,
+      "aisle": false,
+      "price": 130,
+      "fee": 10,
+      "section": "301",
+      "position": 6
+    },
+    {
+      "id": "SECTION_301_B2",
+      "region": "Lower",
+      "row": "B",
+      "number": 2,
+      "aisle": false,
+      "price": 130,
+      "fee": 10,
+      "section": "301",
+      "position": 7
+    },
+    {
+      "id": "SECTION_301_B10",
+      "region": "Lower",
+      "row": "B",
+      "number": 10,
+      "aisle": false,
+      "price": 130,
+      "fee": 10,
+      "section": "301",
+      "position": 11
+    },
+    {
+      "id": "SECTION_301_B12",
+      "region": "Lower",
+      "row": "B",
+      "number": 12,
+      "aisle": true,
+      "price": 130,
+      "fee": 10,
+      "section": "301",
+      "position": 12
+    },
+    {
+      "id": "BALCONY_402_A13",
+      "region": "Balcony",
+      "row": "A",
+      "number": 13,
+      "aisle": true,
+      "price": 70,
+      "fee": 10,
+      "section": "BALCONY 402",
+      "position": 0
+    },
+    {
+      "id": "BALCONY_402_A11",
+      "region": "Balcony",
+      "row": "A",
+      "number": 11,
+      "aisle": false,
+      "price": 70,
+      "fee": 10,
+      "section": "BALCONY 402",
+      "position": 1
+    },
+    {
+      "id": "BALCONY_402_A1",
+      "region": "Balcony",
+      "row": "A",
+      "number": 1,
+      "aisle": false,
+      "price": 70,
+      "fee": 10,
+      "section": "BALCONY 402",
+      "position": 6
+    },
+    {
+      "id": "BALCONY_402_A2",
+      "region": "Balcony",
+      "row": "A",
+      "number": 2,
+      "aisle": false,
+      "price": 70,
+      "fee": 10,
+      "section": "BALCONY 402",
+      "position": 7
+    },
+    {
+      "id": "BALCONY_402_A10",
+      "region": "Balcony",
+      "row": "A",
+      "number": 10,
+      "aisle": false,
+      "price": 70,
+      "fee": 10,
+      "section": "BALCONY 402",
+      "position": 11
+    },
+    {
+      "id": "BALCONY_402_A12",
+      "region": "Balcony",
+      "row": "A",
+      "number": 12,
+      "aisle": true,
+      "price": 70,
+      "fee": 10,
+      "section": "BALCONY 402",
+      "position": 12
+    }
+  ],
+  "availableSeats": [
+    "BALCONY_402_A13",
+    "BALCONY_402_A11",
+    "BALCONY_402_A10",
+    "BALCONY_402_A12",
+    "FLOOR_102_A11",
+    "FLOOR_102_A9",
+    "FLOOR_102_A10",
+    "FLOOR_102_A12",
+    "FLOOR_102_B11",
+    "FLOOR_102_B9",
+    "FLOOR_102_B10",
+    "FLOOR_102_B12",
+    "FLOOR_102_C11",
+    "FLOOR_102_C9",
+    "FLOOR_102_D11",
+    "FLOOR_102_D9",
+    "SECTION_301_A13",
+    "SECTION_301_A11",
+    "SECTION_301_B1",
+    "SECTION_301_B2"
+  ],
+  "submitRaceSeats": [
+    "FLOOR_102_A11",
+    "FLOOR_102_A9"
+  ],
+  "competitors": [
+    {
+      "after": 30,
+      "seats": [
+        "FLOOR_102_A11",
+        "FLOOR_102_A9"
+      ]
+    },
+    {
+      "after": 60,
+      "seats": [
+        "BALCONY_402_A13",
+        "BALCONY_402_A11"
+      ]
+    },
+    {
+      "after": 90,
+      "seats": [
+        "FLOOR_102_B10",
+        "FLOOR_102_B12"
+      ]
+    }
+  ],
+  "preview": "Floor $120\u2013180, Lower (section 301) $90\u2013130, Balcony $70 before service fees. Final stock and prices appear at opening."
+}

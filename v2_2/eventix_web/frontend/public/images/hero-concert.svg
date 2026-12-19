@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="50%" stop-color="#1b1445"/>
+      <stop offset="100%" stop-color="#2c123a"/>
+    </linearGradient>
+    <radialGradient id="spot1" cx="25%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#5b8cff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#5b8cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spot2" cx="75%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stage" cx="50%" cy="72%" r="48%">
+      <stop offset="0%" stop-color="#ff6b9d" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#ff6b9d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="600" fill="url(#bg)"/>
+  <rect width="1600" height="600" fill="url(#spot1)"/>
+  <rect width="1600" height="600" fill="url(#spot2)"/>
+  <rect width="1600" height="600" fill="url(#stage)"/>
+  <polygon points="220,0 560,600 320,600" fill="#7aa2ff" opacity="0.10"/>
+  <polygon points="800,0 1020,600 580,600" fill="#fbbf24" opacity="0.09"/>
+  <polygon points="1380,0 1280,600 1040,600" fill="#f472b6" opacity="0.10"/>
+  <path d="M0,490 Q200,455 400,480 T800,470 T1200,485 T1600,465 L1600,600 L0,600 Z" fill="#070a18" opacity="0.88"/>
+  <path d="M0,530 Q180,505 360,528 T720,518 T1080,530 T1440,515 L1600,525 L1600,600 L0,600 Z" fill="#040610"/>
+</svg>

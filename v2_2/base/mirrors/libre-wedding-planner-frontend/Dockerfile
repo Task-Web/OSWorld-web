@@ -1,0 +1,1 @@
+FROM quay.io/libreweddingplanner/libre-wedding-planner-frontend@sha256:36b8357ef4c83f4c6e180ece8c3c185865b135cc2f997b77a104d4eea04e6c66

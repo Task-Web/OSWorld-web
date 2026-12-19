@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+*.pyo
+.venv
+.pytest_cache
+tests
+.env
+.env.example
+files
+.git
+*.md

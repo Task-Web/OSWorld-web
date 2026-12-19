@@ -1,0 +1,261 @@
+
+.message-composer {
+  border-top: 1px solid #e0e0e0;
+  background: white;
+  padding: 12px 20px 16px;
+  position: relative;
+}
+
+.message-composer.thread {
+  border-top: none;
+  padding: 6px 0 0;
+  background: transparent;
+}
+
+.composer-surface {
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  overflow: visible;
+  background: #fff;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
+}
+
+.composer-toolbar {
+  display: flex;
+  gap: 6px;
+  padding: 8px 10px;
+  border-bottom: 1px solid #ededed;
+  background: #fafafa;
+}
+
+.toolbar-btn {
+  padding: 4px 8px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #616061;
+  transition: all 0.2s;
+}
+
+.toolbar-btn:hover {
+  background: #f3f3f3;
+  border-color: #d4d4d4;
+  color: #1264A3;
+}
+
+.toolbar-btn[data-active="true"] {
+  background: #e6eff7;
+  border-color: #c6d8ea;
+  color: #1264a3;
+}
+
+.composer-editor {
+  width: 100%;
+  padding: 12px 12px 6px;
+  border: none;
+  font-family: inherit;
+  font-size: 14px;
+  min-height: 70px;
+  line-height: 1.5;
+  outline: none;
+  white-space: pre-wrap;
+}
+
+.composer-editor:empty:before {
+  content: attr(data-placeholder);
+  color: #616061;
+}
+
+.composer-mention {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 4px;
+  background: #e6eff7;
+  color: #1264a3;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.composer-editor code {
+  background: #f0f0f0;
+  border-radius: 4px;
+  padding: 1px 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  font-size: 0.95em;
+}
+
+.composer-input::placeholder {
+  color: #616061;
+}
+
+.composer-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px 10px;
+  border-top: 1px solid #ededed;
+  background: #fafafa;
+}
+
+.composer-actions-left {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  padding: 6px 8px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+  color: #616061;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-btn:hover {
+  background: #f3f3f3;
+  border-color: #d4d4d4;
+  color: #1264A3;
+}
+
+.send-btn {
+  padding: 6px 16px;
+  background: #2BAC76;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.send-btn:hover:not(:disabled) {
+  background: #228B60;
+}
+
+.send-btn:disabled {
+  background: #e0e0e0;
+  color: #616061;
+  cursor: not-allowed;
+}
+
+/* Attachment Preview Styles */
+.composer-attachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 10px;
+  border-bottom: 1px solid #ededed;
+}
+
+.attachment-preview {
+  position: relative;
+  max-width: 200px;
+}
+
+.attachment-preview-image {
+  width: 100%;
+  max-width: 200px;
+  max-height: 150px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.attachment-file-preview {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: #f8f8f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  max-width: 300px;
+}
+
+.file-icon-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #4a154b;
+  background: #f1e9f5;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.file-name {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-size {
+  font-size: 12px;
+  color: #616061;
+}
+
+.remove-attachment-btn {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 24px;
+  height: 24px;
+  background: #E01E5A;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.remove-attachment-btn:hover {
+  background: #C01048;
+}
+
+/* Input Wrapper for Mention Autocomplete */
+.composer-input-wrapper {
+  position: relative;
+}
+
+.composer-meta {
+  padding: 6px 10px 0;
+  background: #fafafa;
+  border-top: 1px solid #ededed;
+}
+
+.message-composer.thread .composer-surface {
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.message-composer.thread .composer-toolbar {
+  padding: 6px 8px;
+}
+
+.message-composer.thread .composer-input {
+  min-height: 56px;
+  padding: 10px 10px 6px;
+}
+
+.message-composer.thread .composer-actions {
+  padding: 6px 8px 8px;
+}
+
+.action-text {
+  font-weight: 700;
+  color: inherit;
+}

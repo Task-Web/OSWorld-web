@@ -1,0 +1,12 @@
+node_modules
+node_modules.offloaded-*/
+.next/
+.next.offloaded-*/
+.env*
+!.env.example
+coverage/
+tsconfig.tsbuildinfo
+.local/
+# Third-party reference assets: local research only, not cleared for redistribution.
+references/
+public/reference-assets/

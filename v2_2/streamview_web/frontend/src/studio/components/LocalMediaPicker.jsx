@@ -1,0 +1,9 @@
+import React from 'react';
+import {useData} from '../../context/DataContext';
+
+// A local file-picker equivalent: choices are actual existing uploaded/device files.
+export default function LocalMediaPicker({kind,onSelect,onClose}) {
+ const {data}=useData();
+ const files=(data.operations?.assets || []).filter(a=>a.kind===kind);
+ return <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-[100]" onClick={onClose}><div className="bg-white w-full max-w-3xl rounded-lg shadow-xl max-h-[80vh] flex flex-col mx-4" onClick={e=>e.stopPropagation()}><div className="p-5 border-b flex justify-between"><h2 className="text-xl font-medium">Choose {kind==='video'?'video':'thumbnail'} file</h2><button onClick={onClose} aria-label="Close file picker" className="text-xl px-2">×</button></div><div className="p-5 overflow-y-auto"><p className="text-xs text-gray-600 mb-4">Available files on this device. Select a file to attach to this draft.</p><div className="grid grid-cols-2 gap-4">{files.map(a=><button key={a.id} className="text-left rounded border border-gray-200 overflow-hidden hover:border-blue-600" onClick={()=>{onSelect(a);onClose();}}>{kind==='image'?<img src={a.url} alt="" className="h-28 w-full object-contain bg-gray-100"/>:<video src={a.url} preload="metadata" className="h-28 w-full object-contain bg-black" muted/>}<span className="block p-3"><strong className="text-sm font-medium block">{a.title}</strong><small className="text-gray-500">{a.width}×{a.height}{kind==='video'?` · ${Number(a.duration || 0).toFixed(2)}s`:''}{a.project_revision?` · export revision ${a.project_revision}`:''}</small></span></button>)}</div>{!files.length && <p className="text-gray-500 p-8">No matching files. Export media from your editor or upload a file from your computer.</p>}</div></div></div>;
+}

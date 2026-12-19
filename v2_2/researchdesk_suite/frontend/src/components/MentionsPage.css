@@ -1,0 +1,104 @@
+
+.mentions-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+}
+
+.mentions-header {
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.mentions-header h2 {
+  margin: 0 0 16px 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.mentions-filters {
+  display: flex;
+  gap: 8px;
+}
+
+.mentions-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.mention-item {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-bottom: 1px solid #f8f8f8;
+}
+
+.mention-item:hover {
+  background: #f8f8f8;
+}
+
+.mention-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.mention-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.mention-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.mention-sender {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1d1c1d;
+}
+
+.mention-location {
+  font-size: 13px;
+  color: #616061;
+}
+
+.mention-time {
+  font-size: 12px;
+  color: #616061;
+  margin-left: auto;
+}
+
+.mention-text {
+  font-size: 14px;
+  color: #1d1c1d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mention-badge {
+  display: inline-block;
+  background: #ECE0F5;
+  color: #4A154B;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.no-mentions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #616061;
+}

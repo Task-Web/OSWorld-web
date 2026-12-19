@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Roomshare</title>
+  <link rel="stylesheet" href="/static/roomshare/style.css">
+  <script defer src="/static/roomshare/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip navigation</a>
+  <header>
+    <a class="brand" href="/" data-local>Roomshare<span>.com</span></a>
+    <div class="tools">
+      <button type="button" class="country" aria-label="Country: Australia">
+        <span aria-hidden="true">🇦🇺</span>
+        <svg class="chev" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+      </button>
+      <div class="modes">
+        <a href="/" data-local aria-label="Rooms" class="selected">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 10 3.5 17 9.5"/><path d="M5.5 8.5V16.5H14.5V8.5"/></svg>
+        </a>
+      </div>
+      <form id="search">
+        <input id="locality" role="combobox" aria-label="Suburb, postcode, or city" placeholder="Suburb, postcode, or city" autocomplete="off">
+        <button type="button" id="filter-button" aria-label="Filters" aria-controls="filters" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 4h12M4.5 8h7M6.5 12h3"/></svg>
+          <span class="filter-label">Filters</span><span id="filter-count"></span>
+        </button>
+        <button type="submit" class="search-button" aria-label="Search">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.5 13.5 3.5 3.5"/></svg>
+        </button>
+      </form>
+    </div>
+    <a class="login-icon" data-local aria-label="Sign in or register" href="/user/login">
+      <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4h4a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 15 16h-4"/><path d="M3.5 10h9m0 0-3-3m3 3-3 3"/></svg>
+    </a>
+  </header>
+  <main id="main"></main>
+  <p id="status" role="status"></p>
+  <dialog id="filters" aria-label="Filters">
+    <form id="filter-form">
+      <div class="drawer-heading">
+        <h2>Filter listings</h2>
+        <button type="button" class="close" aria-label="Close filters">×</button>
+      </div>
+      <label class="check">
+        <input name="verified" type="checkbox">
+        <span><strong>ID verified ads only</strong><small>Only show ads from members who have verified their identity with Roomshare</small></span>
+      </label>
+      <h3>Price range</h3>
+      <p>Weekly rent in dollars</p>
+      <div class="price-inputs">
+        <input name="min" aria-label="Minimum weekly rent" placeholder="Min" inputmode="decimal">
+        <span>to</span>
+        <input name="max" aria-label="Maximum weekly rent" placeholder="Max" inputmode="decimal">
+      </div>
+      <div class="range-pair">
+        <input id="min-range" type="range" min="0" max="1500" value="0" aria-label="Min rent range">
+        <input id="max-range" type="range" min="0" max="1500" value="1500" aria-label="Max rent range">
+      </div>
+      <div class="range-labels"><span>$0</span><span>$1500</span></div>
+      <h3>Available from</h3>
+      <p>Show rooms ready by this date</p>
+      <input name="available" type="date" aria-label="Available from">
+      <h3>Rental Type</h3>
+      <div class="choices">
+        <label><input type="radio" name="rental_type" value="" checked>Any</label>
+        <label><input type="radio" name="rental_type" value="Share Accommodation">Share Accommodation</label>
+        <label><input type="radio" name="rental_type" value="Rental Property">Rental Property</label>
+      </div>
+      <h3>Property Type</h3>
+      <div id="property-types" class="choices"></div>
+      <div class="drawer-footer">
+        <button type="reset" id="clear-filters">Clear</button>
+        <button type="submit" class="orange" id="show-results">Show results</button>
+      </div>
+    </form>
+  </dialog>
+  <footer><strong>Roomshare.com</strong><p>Find share accommodation and flatmates.</p></footer>
+</body>
+</html>

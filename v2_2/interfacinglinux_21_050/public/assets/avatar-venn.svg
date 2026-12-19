@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">VennStone avatar</title>
+  <rect width="96" height="96" rx="48" fill="#1a1d1f"/>
+  <circle cx="48" cy="36" r="20" fill="#c9d0d2"/>
+  <path d="M18 92c5-25 19-38 30-38s25 13 30 38" fill="#2f3940"/>
+  <path d="M23 24c16-20 48-10 52 14-20-12-37-5-52-14z" fill="#f4a000"/>
+  <circle cx="40" cy="37" r="3" fill="#111"/>
+  <circle cx="56" cy="37" r="3" fill="#111"/>
+</svg>

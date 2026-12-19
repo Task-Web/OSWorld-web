@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title">
+  <title id="title">Podcast mixing multitrack waveforms</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#090b0c"/>
+      <stop offset="0.52" stop-color="#27302b"/>
+      <stop offset="1" stop-color="#121415"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1500" height="500" fill="url(#bg)"/>
+  <g opacity="0.25">
+    <circle cx="130" cy="98" r="210" fill="#f4a000"/>
+    <circle cx="1330" cy="370" r="250" fill="#5b7f58"/>
+  </g>
+  <g stroke="#f4a000" stroke-width="9" fill="none" filter="url(#glow)">
+    <path d="M60 257c60-84 100-84 160 0s100 84 160 0 100-84 160 0 100 84 160 0 100-84 160 0 100 84 160 0 100-84 160 0 100 84 160 0 100-84 160 0"/>
+    <path d="M60 320c80-38 125-38 205 0s125 38 205 0 125-38 205 0 125 38 205 0 125-38 205 0 125 38 205 0" opacity="0.75"/>
+  </g>
+  <g transform="translate(948 94)" fill="#151718" stroke="#d8dddf" stroke-width="8">
+    <rect x="0" y="0" width="310" height="240" rx="24"/>
+    <circle cx="96" cy="118" r="46" fill="#252a2c"/>
+    <circle cx="214" cy="118" r="46" fill="#252a2c"/>
+    <path d="M96 164v84M214 164v84" stroke="#f4a000"/>
+  </g>
+  <g fill="#e6ecef" font-family="Arial, sans-serif">
+    <text x="92" y="132" font-size="38" font-weight="700">DRY MULTITRACK AUDIO</text>
+    <text x="92" y="184" font-size="26">podcast mixing practice files</text>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+/* SupplySquare and TradeBoard: marketplace-specific presentation. */
+body[data-site="supply"], body[data-site="trade"] {
+  color: #243341;
+  background: #f5f6f7;
+  --line: #e1e5e8;
+}
+body[data-site="supply"] { --ink: #203e36; --accent: #147257; --wash: #e9f4ee; }
+body[data-site="trade"] { --ink: #202d48; --accent: #315f9c; --wash: #eaf1fa; }
+body:is([data-site="supply"], [data-site="trade"]) .top {
+  height: 72px; padding: 0 32px; box-shadow: 0 2px 8px #152d2d18;
+}
+body:is([data-site="supply"], [data-site="trade"]) .brand strong { font-size: 20px; letter-spacing: -.03em; }
+body:is([data-site="supply"], [data-site="trade"]) .brand small { font-size: 11px; }
+body:is([data-site="supply"], [data-site="trade"]) .layout { grid-template-columns: 220px minmax(0,1fr); }
+body:is([data-site="supply"], [data-site="trade"]) aside { padding: 28px 14px; }
+body:is([data-site="supply"], [data-site="trade"]) aside button,
+body:is([data-site="supply"], [data-site="trade"]) aside a { padding: 10px 12px; border-radius: 5px; }
+body:is([data-site="supply"], [data-site="trade"]) aside button[aria-current="page"] { box-shadow: inset 3px 0 var(--accent); }
+body:is([data-site="supply"], [data-site="trade"]) main { max-width: 1600px; padding: 32px 38px 54px; }
+body:is([data-site="supply"], [data-site="trade"]) .headline { margin-bottom: 25px; }
+body:is([data-site="supply"], [data-site="trade"]) .headline h1 { font-size: 29px; font-weight: 700; }
+body:is([data-site="supply"], [data-site="trade"]) .eyebrow { color: var(--accent); letter-spacing: .1em; }
+body:is([data-site="supply"], [data-site="trade"]) .market-context { background: white; border: 1px solid var(--line); border-radius: 7px; padding: 14px 18px; margin-bottom: 18px; }
+body:is([data-site="supply"], [data-site="trade"]) .filters { padding: 14px; background: white; border: 1px solid var(--line); border-radius: 7px; }
+body:is([data-site="supply"], [data-site="trade"]) .filters input { flex: 1; max-width: 530px; }
+body:is([data-site="supply"], [data-site="trade"]) .cards { grid-template-columns: repeat(auto-fill,minmax(275px,1fr)); gap: 16px; }
+body:is([data-site="supply"], [data-site="trade"]) .card { border-radius: 7px; box-shadow: 0 2px 5px #2433410a; }
+body:is([data-site="supply"], [data-site="trade"]) .card:hover { border-color: #bdcbc5; box-shadow: 0 5px 15px #24334112; }
+body:is([data-site="supply"], [data-site="trade"]) .card-body { padding: 17px 18px 18px; }
+body:is([data-site="supply"], [data-site="trade"]) .card h2 { font-size: 14px; margin-bottom: 7px; }
+body:is([data-site="supply"], [data-site="trade"]) .card p { font-size: 13px; color: #5b6874; }
+body:is([data-site="supply"], [data-site="trade"]) .card p.strong { color: #263746; font-size: 15px; }
+body:is([data-site="supply"], [data-site="trade"]) .card dl { border-top: 1px solid #edf0f1; padding-top: 10px; margin-top: 10px; line-height: 1.7; }
+body:is([data-site="supply"], [data-site="trade"]) .card dd { color: #263746; font-weight: 600; }
+body:is([data-site="supply"], [data-site="trade"]) .card footer { border-top: 1px solid #edf0f1; margin-top: auto; padding-top: 12px; }
+body:is([data-site="supply"], [data-site="trade"]) .card footer button { color: white; background: var(--accent); border-color: var(--accent); font-weight: 650; padding: 8px 13px; }
+body:is([data-site="supply"], [data-site="trade"]) .card footer button:hover:not(:disabled) { background: var(--ink); }
+body[data-site="supply"] .product { height: 150px; background: #f0f4f1; padding: 8px; }
+/* Leads are presented as a compact buyer brief, with the product as an identifier. */
+body[data-site="trade"] .cards { display: grid; grid-template-columns: repeat(auto-fill,minmax(345px,1fr)); }
+body[data-site="trade"] .card { display: grid; grid-template-columns: 98px minmax(0,1fr); align-items: start; }
+body[data-site="trade"] .product { width: 80px; height: 80px; margin: 18px 0 0 18px; border-radius: 5px; background: #f1f4f8; }
+body[data-site="trade"] .card-body { min-width: 0; padding-left: 16px; }
+body:is([data-site="supply"], [data-site="trade"]) .table-wrap { border-radius: 7px; }
+body:is([data-site="supply"], [data-site="trade"]) th { background: #f8f9fa; color: #61717c; }
+body:is([data-site="supply"], [data-site="trade"]) td { padding-top: 15px; padding-bottom: 15px; }
+@media (max-width: 900px) {
+  body:is([data-site="supply"], [data-site="trade"]) .layout { grid-template-columns: 170px minmax(0,1fr); }
+  body:is([data-site="supply"], [data-site="trade"]) main { padding: 24px 20px; }
+}
+@media (max-width: 640px) {
+  body:is([data-site="supply"], [data-site="trade"]) .layout { display: block; }
+  body:is([data-site="supply"], [data-site="trade"]) .top { padding: 0 15px; }
+  body:is([data-site="supply"], [data-site="trade"]) aside { padding: 8px 13px; }
+  body[data-site="trade"] .cards { grid-template-columns: 1fr; }
+}

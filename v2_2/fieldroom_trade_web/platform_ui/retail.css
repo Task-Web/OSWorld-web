@@ -1,0 +1,47 @@
+/* RetailLane: merchant workspace and customer-facing collection. */
+body[data-site="retail"] { --ink:#252428; --accent:#315e50; --wash:#e4eee9; --line:#e1e4e1; background:#f5f6f4; color:#242927; }
+body[data-site="retail"] .top { background:#1e2925; height:64px; padding:0 28px; }
+body[data-site="retail"] .brand strong { font-size:17px; letter-spacing:-.025em; }
+body[data-site="retail"] .brand small { font-size:11px; color:#c9d6cf; }
+body[data-site="retail"] .logo { border-radius:10px; background:#dcebe2; color:#24473b; }
+body[data-site="retail"] .layout { grid-template-columns:220px minmax(0,1fr); min-height:calc(100vh - 64px); }
+body[data-site="retail"] aside { background:#eff2ef; border-color:#e1e6e1; padding:24px 12px; }
+body[data-site="retail"] aside small { color:#77847d; letter-spacing:.08em; }
+body[data-site="retail"] aside button, body[data-site="retail"] aside a { color:#47534d; padding:10px 12px; border-radius:7px; }
+body[data-site="retail"] aside button[aria-current="page"] { background:#dce9e1; color:#234d3d; }
+body[data-site="retail"] main { max-width:1500px; padding:36px 40px 60px; }
+body[data-site="retail"] .headline { margin-bottom:26px; }
+body[data-site="retail"] .headline h1 { font-size:28px; letter-spacing:-.035em; }
+body[data-site="retail"] .headline p { color:#69766f; }
+body[data-site="retail"] .eyebrow { color:#738079; letter-spacing:.09em; }
+body[data-site="retail"] .filters input { min-width:300px; border-color:#cdd7d0; padding:10px 13px; box-shadow:0 1px 2px #15291d0a; }
+body[data-site="retail"] .cards { gap:16px; grid-template-columns:repeat(auto-fill,minmax(245px,1fr)); }
+body[data-site="retail"] .card { border-radius:10px; border-color:#e0e6e1; box-shadow:0 2px 8px #1e36230a; }
+body[data-site="retail"] .product { height:180px; background:#f1f2ee; object-fit:contain; }
+body[data-site="retail"] .card-body { padding:16px 17px; }
+body[data-site="retail"] .card h2 { font-size:15px; line-height:1.35; }
+body[data-site="retail"] .card p { color:#637069; font-size:13px; }
+body[data-site="retail"] .card p.strong { color:#29372f; }
+body[data-site="retail"] .card footer { border-top:1px solid #eef0ed; margin-top:auto; padding-top:13px; }
+body[data-site="retail"] .op { color:#2b4d3e; font-weight:650; border-color:#cbd7cf; background:#fff; }
+body[data-site="retail"] .op:hover { background:#edf4ef; }
+body[data-site="retail"] .tag { border-radius:20px; background:#e6efe9; color:#315d47; padding:3px 9px; }
+body[data-site="retail"] .tag.warn { background:#fff1d6; color:#805719; }
+body[data-site="retail"] .tag.bad { background:#fae7e4; color:#9b3a32; }
+body[data-site="retail"] .table-wrap { border-radius:10px; box-shadow:0 2px 8px #1e36230a; }
+body[data-site="retail"] table { color:#303a34; }
+body[data-site="retail"] th { background:#f8faf8; color:#6d7972; text-transform:none; letter-spacing:0; font-size:12px; }
+body[data-site="retail"] th, body[data-site="retail"] td { padding:14px 16px; border-color:#edf0ed; }
+body[data-site="retail"] tbody tr:hover { background:#fafcfb; }
+body[data-site="retail"] dialog { border:0; box-shadow:0 24px 70px #16271d45; }
+body[data-site="retail"] dialog::backdrop { background:#17261db0; }
+/* Optional customer-facing hooks retain a distinct editorial retail language. */
+body[data-site="retail"] .retail-storefront { background:#fcfbf8; color:#292b26; }
+body[data-site="retail"] .retail-hero { background:#e9ece4; padding:clamp(28px,5vw,68px); }
+body[data-site="retail"] .retail-hero h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(34px,4vw,58px); line-height:1.06; max-width:700px; }
+body[data-site="retail"] .retail-product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:22px; }
+body[data-site="retail"] .retail-product-card { background:transparent; border:0; }
+body[data-site="retail"] .retail-product-card img { width:100%; aspect-ratio:4/5; object-fit:contain; background:#f1f0eb; }
+body[data-site="retail"] .retail-product-card h2 { font-size:15px; font-weight:600; margin:12px 0 4px; }
+@media(max-width:900px) { body[data-site="retail"] .layout { grid-template-columns:168px minmax(0,1fr); } body[data-site="retail"] main { padding:26px 20px; } }
+@media(max-width:640px) { body[data-site="retail"] .layout { display:block; } body[data-site="retail"] aside { padding:8px 12px; } body[data-site="retail"] aside button, body[data-site="retail"] aside a { display:inline-block; width:auto; } body[data-site="retail"] .filters input { min-width:0; width:100%; } }

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schedule Management</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header class="masthead">
+  <div class="frame masthead-row">
+    <a class="identity" href="#register" aria-label="Schedule Management">
+      <span><strong>Schedule Management</strong><small>Fixtures &amp; schedules</small></span>
+    </a>
+    <span class="operator">Fixture Secretary</span>
+  </div>
+</header>
+<nav class="tabs" aria-label="Schedule management">
+  <div class="frame tabs-row">
+    <a href="#register" data-view="register">Fixture register</a>
+    <a href="#imports" data-view="imports">Schedule import</a>
+    <a href="#activity" data-view="activity">Submission history</a>
+    <a href="/publication-rules">Publication rules</a>
+  </div>
+</nav>
+<main class="frame">
+  <section id="register" class="view" aria-labelledby="register-title">
+    <div class="heading"><h1 id="register-title">Fixtures</h1></div>
+    <div class="panel">
+      <div class="panel-title register-title"><h2>Manage Fixtures</h2><div class="row-actions">
+        <a class="button green" href="#imports">Import schedules</a>
+        <a class="button primary" href="#activity" aria-label="View recent submissions">Submission history</a>
+        <button type="button" class="orange" id="conflicts">Needs correction</button>
+        <a class="button gold" href="/download/instances.zip">Download</a>
+      </div></div>
+      <div class="toolbar">
+        <label class="toolbar-search">League or division<input type="search" id="filter" placeholder="Search all leagues and divisions"></label>
+        <label>Submission status<select id="status-filter"><option value="">Status : All</option><option value="accepted">Cleared</option><option value="blocked">Needs correction</option><option value="awaiting">Awaiting submission</option></select></label>
+        <label>Season format<select id="format-filter"><option value="">Format : All</option><option value="halves">Two halves</option><option value="open">Open rounds</option></select></label>
+        <label>Clubs<select id="clubs-filter"><option value="">Clubs : All</option><option>16</option><option>18</option><option>20</option></select></label>
+        <button type="button" class="quiet" id="reset">Clear filters</button>
+      </div>
+      <div class="table-bar">
+        <dl class="counts" aria-label="Register summary">
+          <div><dd id="total">—</dd><dt>calendars</dt></div>
+          <div><dd id="coverage" aria-live="polite">—</dd><dt>cleared</dt></div>
+          <div><dd id="corrections">—</dd><dt>need correction</dt></div>
+          <div><dd id="pending">—</dd><dt>awaiting submission</dt></div>
+        </dl>
+        <p class="table-foot" id="shown"></p>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th scope="col">League / division</th><th scope="col">Clubs</th><th scope="col">Rounds</th><th scope="col">Format</th><th scope="col">Submission status</th><th scope="col">Soft penalty</th><th scope="col">Data</th></tr></thead><tbody id="cases"></tbody></table></div>
+    </div>
+  </section>
+  <section id="imports" class="view" aria-labelledby="import-title" hidden>
+    <div class="heading"><h1 id="import-title">Schedule Import</h1></div>
+    <div class="panel imports-panel">
+      <div class="panel-title"><h2>Upload Fixture Schedules</h2><div class="row-actions"><a class="button" href="/download/rules.pdf">Rules and format</a><a class="button gold" href="/download/instances.zip">Download input pack</a></div></div>
+      <div class="upload-row">
+        <input id="files" class="visually-hidden" type="file" multiple accept=".xml,application/xml,text/xml">
+        <button type="button" id="choose">Choose XML files</button>
+        <span id="selection">No files selected</span>
+        <button type="button" class="quiet" id="clear-files" disabled>Clear</button>
+      </div>
+      <p class="help">Use the matching identifier inside the supplied XML. File names do not affect validation.</p>
+      <div class="actions"><button type="button" class="green" id="check" disabled>Validate files</button><button type="button" class="primary" id="submit" disabled>Submit schedules</button></div>
+      <p class="help">Validation is a preview. Submission records the result. Schedules with hard penalties remain marked for correction.</p>
+      <p id="notice" class="notice" role="status" aria-live="polite"></p>
+      <div class="table-wrap" id="result-panel" hidden><table><thead><tr><th scope="col">League / division</th><th scope="col">Hard penalty</th><th scope="col">Soft penalty</th><th scope="col">Outcome</th></tr></thead><tbody id="results"></tbody></table></div>
+    </div>
+  </section>
+  <section id="activity" class="view" aria-labelledby="activity-title" hidden>
+    <div class="heading"><h1 id="activity-title">Submission History</h1></div>
+    <div class="panel"><div class="panel-title"><h2>Schedule Outcomes</h2></div><div class="table-wrap"><table><thead><tr><th scope="col">League / division</th><th scope="col">Submitted at +</th><th scope="col">Hard penalty</th><th scope="col">Soft penalty</th><th scope="col">Outcome</th></tr></thead><tbody id="history"></tbody></table></div></div>
+  </section>
+  <footer>League Administration <span>Fixture administration</span></footer>
+</main>
+<dialog id="calendar-dialog" aria-labelledby="calendar-title">
+  <div class="panel-title"><h2 id="calendar-title">Calendar details</h2><form method="dialog"><button type="submit">Close</button></form></div>
+  <p id="calendar-status" role="status"></p>
+  <div class="calendar-tools"><a class="button" id="calendar-download" href="/">Download fixture input</a><label id="round-label" hidden>Round<select id="round-filter"></select></label></div>
+  <div class="table-wrap" id="calendar-matches" hidden><table><thead><tr><th scope="col">Home club</th><th scope="col">Away club</th></tr></thead><tbody id="matches"></tbody></table></div>
+</dialog>
+</body></html>

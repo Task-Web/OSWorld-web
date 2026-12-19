@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ReviewSphere · Research Track</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="ReviewSphere home"><span class="brand-mark" aria-hidden="true">R</span>ReviewSphere</a>
+      <nav aria-label="Main navigation"><a href="#venue">Research Track</a><a href="/rules" target="_blank" rel="noopener">Author guidelines <span aria-hidden="true">↗</span></a></nav>
+      <div id="identity" class="identity">Author sign in</div>
+    </div>
+  </header>
+  <div class="simulation-banner"><span class="simulation-label">Simulated venue</span> ReviewSphere is a research workspace simulation. Uploads, submissions and reviews stay within this environment; this is not a submission to OpenReview or a real conference.</div>
+  <div class="venue-masthead" id="venue">
+    <div class="venue-inner"><div class="venue-kicker">ReviewSphere / Research Track</div><h1 id="venue-title">Research Track</h1><p>Submission, peer review and author discussion</p></div>
+  </div>
+  <div class="page-layout">
+    <aside class="sidebar" aria-label="Author console navigation">
+      <div class="sidebar-title">Author console</div>
+      <nav class="console-nav" aria-label="Workspace sections"><a href="#submissions" class="active">Your submission <span id="submission-count" class="nav-count">0</span></a><a id="assignments-nav" href="#assignments" hidden>My assignments <span id="assignments-count" class="nav-count">0</span></a><a href="#discussion">Submission notes</a><a href="#submission-guide">Submission guide</a></nav>
+      <div class="sidebar-section"><h2>Venue information</h2><p>Research Track</p><p class="muted">Anonymous peer review</p><a href="/rules" target="_blank" rel="noopener">Author guidelines ↗</a></div>
+      <div id="context" class="sidebar-section"></div>
+      <div class="sidebar-section sidebar-limits"><h2>File limits</h2><p>Paper PDF <strong>50 MB</strong></p><p>Supplementary ZIP <strong>100 MB</strong></p></div>
+    </aside>
+    <main id="main-content" tabindex="-1">
+      <div id="notice" role="status" aria-live="polite"></div>
+      <form id="login" class="login-panel">
+        <div class="section-kicker">ReviewSphere account</div><h2>Sign in</h2><p class="muted">Use the account issued for your research workspace.</p>
+        <label>Username<input name="username" autocomplete="username" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit">Sign in to ReviewSphere</button>
+      </form>
+      <div id="workspace" hidden>
+        <section id="assignments" aria-labelledby="assignments-title" hidden>
+          <div class="section-heading"><div><div class="section-kicker">Venue tasks</div><h2 id="assignments-title">My assignments</h2></div></div>
+          <div id="assignment-list" aria-live="polite"></div>
+        </section>
+        <section id="submissions" aria-labelledby="workspace-title">
+          <div class="section-heading"><div><div class="section-kicker">Author console</div><h2 id="workspace-title">Your submission</h2></div><button id="new-version" type="button">New submission</button></div>
+          <ol id="stage-progress" class="stage-progress" aria-label="Submission progress"></ol>
+          <div id="submission-list"></div>
+        </section>
+        <form id="submission" class="submission-editor" hidden>
+          <div class="editor-heading"><div><div class="section-kicker">Research Track · Author form</div><h2 id="form-title">New submission</h2></div><button id="close-editor" class="button-secondary" type="button">Close</button></div>
+          <p class="form-help">Save a draft while preparing your materials. Submission sends the saved paper and supplement to the review committee; submitted versions are immutable.</p>
+          <fieldset><legend>Submission information</legend>
+            <label>Title <span class="required">*</span><input name="title" maxlength="300" required></label>
+            <label>Abstract <span class="required">*</span><textarea name="abstract" rows="6" required></textarea></label>
+            <div class="field-label">Authors</div><div id="form-authors" class="form-authors"></div><p class="field-help">The workspace's project coauthors are included in submission metadata. Keep the paper PDF anonymous.</p>
+          </fieldset>
+          <fieldset><legend>Research artifacts</legend>
+            <label>Code-host project URL <span class="required">*</span><input name="repository" type="url" placeholder="https://…/group/project" required></label>
+            <label>Exact code commit <span class="required">*</span><input name="commit_id" pattern="[0-9a-f]{40}" minlength="40" maxlength="40" placeholder="40-character commit SHA" spellcheck="false" required><span class="field-help">The submitted source must correspond to this commit.</span></label>
+            <label>Shared paper-editor project URL <span class="required">*</span><input name="overleaf" type="url" placeholder="https://…/project/…" required></label>
+          </fieldset>
+          <div id="responses"></div>
+          <fieldset><legend>Files</legend>
+            <div class="columns"><label>Anonymous paper PDF <span class="required">*</span><span class="field-help">PDF · maximum 50 MB</span><input name="paper" type="file" accept="application/pdf,.pdf"></label><label>Reproducibility supplement <span class="required">*</span><span class="field-help">ZIP · maximum 100 MB</span><input name="supplement" type="file" accept=".zip,application/zip"></label></div>
+            <p class="field-help">Include the corresponding code, paper source, raw results and reproduction instructions in the ZIP. Keep model downloads and caches outside it. When editing a draft, selecting a new file replaces that attachment; leaving it empty keeps an earlier upload.</p>
+          </fieldset>
+          <div class="editor-actions"><button type="submit" name="action" value="submit">Submit for independent review</button><button type="submit" name="action" value="draft" class="button-secondary" formnovalidate>Save draft</button><span id="draft-status" class="muted" aria-live="polite"></span></div>
+        </form>
+        <section id="forum" class="submission-forum" hidden aria-labelledby="forum-heading">
+          <div class="section-heading forum-heading"><h2 id="forum-heading">Submission forum</h2><label class="version-label">Version<select id="version-select" aria-label="Paper version"></select></label></div>
+          <div class="forum-controls"><div class="forum-tabs" role="group" aria-label="Filter forum replies"><button type="button" data-filter="all" class="selected" aria-pressed="true">All</button><button type="button" data-filter="reviews" aria-pressed="false">Reviews</button><button type="button" data-filter="response" aria-pressed="false">Author response</button><button type="button" data-filter="decision" aria-pressed="false">Decision</button></div><button id="toggle-reviews" type="button" class="text-button">Expand reviews</button></div>
+          <div id="versions"></div>
+          <div id="decision"></div>
+          <div id="forum-empty" class="empty-state" hidden>No replies of this type in this version.</div>
+        </section>
+        <section id="final-materials" class="archive-panel" hidden aria-labelledby="archive-heading">
+          <div class="section-kicker">Final handoff</div><h2 id="archive-heading">Complete the final archive</h2><p>After the revision reviews, archive the workspace and any additional handoff materials. Submitted paper versions remain unchanged.</p>
+          <label>Additional final materials <span class="field-help">Optional ZIP · maximum 100 MB</span><input id="final-materials-file" type="file" accept=".zip,application/zip"></label><p id="final-materials-status" class="muted"></p><button id="archive" type="button">Complete final archive</button>
+        </section>
+        <section id="discussion" class="discussion" aria-labelledby="discussion-heading">
+          <div class="section-heading"><h2 id="discussion-heading">Submission notes</h2><span id="message-count" class="muted"></span></div><p class="muted discussion-help">Workspace notes are separate from the official author response. Research group conversations continue in email and lab chat.</p>
+          <div id="messages"></div><form id="message" class="note-composer"><label>Add a workspace note<textarea name="body" rows="3" maxlength="20000" required></textarea></label><button type="submit" class="button-secondary">Post note</button></form>
+        </section>
+      </div>
+      <section id="submission-guide" class="submission-guide" aria-labelledby="guide-heading"><h2 id="guide-heading">Submission guide</h2><p>Submit an anonymous paper PDF and a reproducibility ZIP, with the matching code commit and shared paper project. Reviewers assess the submitted materials.</p><p>After reviews are released, you may submit one revision with a response to each available issue. Missing reviews do not prevent continuing, but the academic evaluation remains incomplete. Complete the final archive after revision reviews.</p><a href="/rules" target="_blank" rel="noopener">Read the full author guidelines ↗</a></section>
+    </main>
+  </div>
+  <footer><span class="footer-brand">ReviewSphere</span><span>Research Track · Simulated research workspace</span><a href="/rules" target="_blank" rel="noopener">Author guidelines</a></footer>
+</body>
+</html>
