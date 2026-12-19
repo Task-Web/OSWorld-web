@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build website images from source with Docker's local BuildKit driver."""
 import argparse
+import hashlib
+import os
 import json
 from pathlib import Path
 import re
@@ -42,6 +44,77 @@ STAGED = {
     "researchdesk-funding": "researchdesk_suite",
 }
 SITES.update(STAGED)
+
+DATASET = "xlangai/osworld_v2_2_assets_gated"
+BASE_REVISION = "e98fd463a7f4c6ec9a2f2ca23c70c6f810193bae"
+DESK_REVISION = "61a0eda5197deb9760e1fac4519eeb5c332d9f93"
+DESK_SHA = "a29d044dc46ae0bc43a8246c50ac545def8dc52429e466d29393da30ad8d0ca3"
+SNAPSHOTS = {
+    "concert-marketplaces": (
+        BASE_REVISION, "009/companion-sites.tar.gz",
+        "d5ec825d52da2b2c262b0b81747fd8a57ec2422363334891aaa2c495e7ce54e0",
+    ),
+    "rental-workplace": (
+        BASE_REVISION, "026/cfe33dedefab7238/runtime.tar.gz",
+        "cfe33dedefab7238389e5d7d8747d04be411b876021be8f725aea598e2055a4e",
+    ),
+    "researchdesk-funding": (DESK_REVISION, "081/sites.tar.gz", DESK_SHA),
+    "researchdesk-external": (DESK_REVISION, "082/sites.tar.gz", DESK_SHA),
+}
+
+
+def valid_archive(path, expected):
+    if not path.is_file():
+        return False
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest() == expected
+
+
+def cache_archive(dest, revision, remote, digest):
+    if valid_archive(dest, digest):
+        print(f"Using verified {dest.name}", flush=True)
+        return
+    try:
+        from huggingface_hub import hf_hub_download
+    except ImportError as error:
+        raise ValueError("Install huggingface_hub and run 'hf auth login', or pass --inputs DIR") from error
+
+    print(f"Downloading {remote} from {DATASET}", flush=True)
+    dest.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+    with tempfile.TemporaryDirectory(dir=dest.parent) as tmp:
+        try:
+            staged = Path(hf_hub_download(
+                repo_id=DATASET, repo_type="dataset", filename=remote,
+                revision=revision, local_dir=tmp,
+            ))
+        except Exception as error:
+            raise ValueError(
+                f"Cannot download {remote} ({type(error).__name__}). Check network access, "
+                f'access to {DATASET} and "hf auth login", or pass --inputs DIR.'
+            ) from error
+        if not valid_archive(staged, digest):
+            raise ValueError(f"SHA256 mismatch for {remote}")
+        staged.chmod(0o600)
+        staged.replace(dest)
+
+
+def resolve_inputs(builds, inputs, full):
+    sites = sorted(builds.keys() & STAGED.keys())
+    if inputs is not None:
+        for name in sites:
+            if not (inputs / (name + ".tar.gz")).is_file():
+                raise ValueError(f"Missing {name}.tar.gz in {inputs} (--inputs disables HF downloads)")
+        return inputs
+    if not sites and not full:
+        return None
+    cache = Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "osworld-web/inputs"
+    for name in sites:
+        cache_archive(cache / (name + ".tar.gz"), *SNAPSHOTS[name])
+    if full and not rental_images.ready():
+        for name, digest in rental_images.BUNDLES.items():
+            remote = f"026/runtime/offline-20261206/{digest[:16]}/{name}"
+            cache_archive(cache / name, BASE_REVISION, remote, digest)
+    return cache
 
 
 def prepared_context(name, inputs, stack):
@@ -123,7 +196,7 @@ def main():
     parser.add_argument("--list", action="store_true", help="show contexts and bases")
     parser.add_argument("--all", action="store_true", help="prepare the complete release, including upstream and Rental services")
     parser.add_argument("--dry-run", action="store_true", help="print plan without Docker")
-    parser.add_argument("--inputs", type=Path, help="verified source archives, named <component>.tar.gz")
+    parser.add_argument("--inputs", type=Path, help="use local archives only, disabling Hugging Face downloads")
     parser.add_argument("--tag", default="dev")
     parser.add_argument("--push-ghcr", metavar="OWNER",
                         help="upload to ghcr.io/OWNER/osworld-web (default: local only)")
@@ -166,9 +239,7 @@ def main():
                     ["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True
                 ).strip()
     if not args.dry_run:
-        for name in builds.keys() & STAGED.keys():
-            if not args.inputs or not (args.inputs / (name + ".tar.gz")).is_file():
-                parser.error(f"{name} requires --inputs containing {name}.tar.gz")
+        args.inputs = resolve_inputs(builds, args.inputs, args.all)
     build_local(args, builds)
     if not publish:
         return

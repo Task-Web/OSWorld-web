@@ -83,8 +83,8 @@ original OCI manifest format.
 
 ## Publish a date tag
 
-Run these commands from `v2_2/`. Start from a clean source commit on a Linux amd64 build host. Prepare the
-[local inputs](../README.md#build-the-full-release-locally). Use Docker with
+Run these commands from `v2_2/`. Start from a clean source commit on a Linux amd64 build host. Follow the
+[Hugging Face setup instructions](../README.md#build-the-full-release-locally). Use Docker with
 Buildx and support for `docker image inspect --platform` and
 `docker push --platform`. Install Skopeo and sign in to GHCR with permission
 to read and write the target packages. Use a single publisher per date.
@@ -93,11 +93,12 @@ to read and write the target packages. Use a single publisher per date.
 docker login ghcr.io
 skopeo login ghcr.io
 version=20270115  # example only
-python3 scripts/build_web.py --all --inputs "$INPUTS" --tag "$version" --push-ghcr xlang-ai
+python3 scripts/build_web.py --all --tag "$version" --push-ghcr xlang-ai
 ```
 
-Add `--dry-run` to print the build and upload plan without contacting Docker
-or GHCR. Omit `--push-ghcr xlang-ai` for a local build with the same tag.
+Add `--dry-run` to print the build and upload plan without contacting Docker,
+Hugging Face or GHCR. Use `--inputs DIR` to supply local archives and skip
+Hugging Face downloads. Omit `--push-ghcr xlang-ai` for a local build with the same tag.
 
 The command prepares all components before uploading any of them. It pushes
 only the Linux amd64 images under the requested date and reads back each

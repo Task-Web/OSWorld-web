@@ -1,4 +1,5 @@
 """Exercise the real build inventory without a daemon or registry."""
+import hashlib
 import io
 import json
 import shlex
@@ -6,7 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_web as web
@@ -132,7 +133,58 @@ class BuildWebTests(unittest.TestCase):
             self.assertEqual(len(publish.call_args.args[0]), 69)
             self.assertEqual(publish.call_args.args[-2:], ("20270115", "b" * 40))
 
-    def test_missing_inputs_fail_before_build(self):
-        with patch.object(web.rental_images, "prepare") as prepare, self.assertRaises(SystemExit):
-            self.invoke("--all")
-        prepare.assert_not_called()
+    def test_local_directory_never_downloads_missing_inputs(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(
+            web, "cache_archive"
+        ) as download, self.assertRaisesRegex(ValueError, "Missing"):
+            self.invoke("--all", "--inputs", folder)
+        download.assert_not_called()
+
+    def test_fetch_only_required_archives(self):
+        with patch.object(web, "cache_archive") as download, patch.object(
+            web.rental_images, "ready", return_value=True
+        ) as ready:
+            self.invoke("--all", "--dry-run")
+            self.invoke("ads-manager")
+            download.assert_not_called()
+            ready.assert_not_called()
+            self.invoke("researchdesk-external")
+            self.assertEqual(download.call_count, 1)
+            self.assertEqual(download.call_args.args[2], "082/sites.tar.gz")
+            ready.assert_not_called()
+            for cached in (True, False):
+                ready.return_value = cached
+                download.reset_mock()
+                with patch.object(web.rental_images, "prepare"), patch.object(web.pull_upstream, "pull"):
+                    self.invoke("--all")
+                expected = {name + ".tar.gz" for name in web.STAGED}
+                if not cached:
+                    expected.update(web.rental_images.BUNDLES)
+                self.assertCountEqual([c.args[0].name for c in download.call_args_list], expected)
+
+    def test_cache_checks_bytes_before_replacing_and_reusing(self):
+        good = b"site data"
+        digest = hashlib.sha256(good).hexdigest()
+        client = Mock()
+        def fetch(**kwargs):
+            path = Path(kwargs["local_dir"]) / "snapshot"
+            path.write_bytes(payload)
+            return str(path)
+
+        client.hf_hub_download.side_effect = fetch
+        with tempfile.TemporaryDirectory() as folder, patch.dict(
+            sys.modules, {"huggingface_hub": client}
+        ):
+            dest = Path(folder) / "site.tar.gz"
+            dest.write_bytes(b"old")
+            args = (dest, "pinned", "sites.tar.gz", digest)
+            payload = b"corrupt"
+            with self.assertRaisesRegex(ValueError, "SHA256"):
+                web.cache_archive(*args)
+            self.assertEqual(dest.read_bytes(), b"old")
+            payload = good
+            web.cache_archive(*args)
+            self.assertEqual(dest.read_bytes(), good)
+            self.assertEqual(client.hf_hub_download.call_args.kwargs["revision"], "pinned")
+            web.cache_archive(*args)
+            self.assertEqual(client.hf_hub_download.call_count, 2)

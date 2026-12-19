@@ -55,10 +55,26 @@ localized wedding frontend so their build-only parents are available.
 
 ### Build the full release locally
 
+Request access to the [gated Hugging Face dataset](https://huggingface.co/datasets/xlangai/osworld_v2_2_assets_gated)
+and sign in once with the approved account. Use the same Python environment
+for the CLI and the builder.
+
+```sh
+python3 -m pip install "huggingface_hub>=0.34"
+hf auth login
+python3 scripts/build_web.py --all
+```
+
+The builder downloads missing snapshots, verifies SHA-256 checksums and
+reuses valid files under `$XDG_CACHE_HOME/osworld-web/inputs` (by default
+`~/.cache/osworld-web/inputs`). A fresh build needs up to 2.26 GB of gated
+archives. The builder skips the four Rental bundles if Docker already has
+the verified service images. Ordinary sites such as `ads-manager` need no
+Hugging Face login or Python client.
+
 ```sh
 python3 scripts/build_web.py --all --dry-run
-python3 scripts/build_web.py --all --inputs "$INPUTS"
-python3 scripts/build_web.py --all --inputs "$INPUTS" --tag 20270115
+python3 scripts/build_web.py --all --tag 20270115
 ```
 
 Only `--push-ghcr OWNER` enables uploads. A date alone simply sets the local
@@ -71,10 +87,7 @@ BuildKit reuse cached layers, fetches missing upstream images and prepares
 Rental services automatically. Build-only parents stay local. The source
 inventory shown by `--list` also includes individual development targets.
 
-For a fresh machine, set `INPUTS` to a directory containing the four site
-snapshots below and the [four Rental image bundles](rental_workplace_suite/README.md).
-The builder skips the bundle import when Docker already has all the verified
-Rental inputs. Use a dedicated daemon if imported tags would conflict with
+Use a dedicated Docker daemon if imported Rental tags would conflict with
 your own images. Allow space for large images such as GitLab and OnlyOffice.
 
 To upload, follow the [single-command release guide](docs/web-images.md#publish-a-date-tag).
@@ -92,16 +105,19 @@ derived images private. The Concert snapshot includes role prompts.
 | `rental-workplace` | [Rental application and twelve auxiliary services](rental_workplace_suite/README.md) |
 | `researchdesk-funding`, `researchdesk-external` | [ResearchDesk sites](researchdesk_suite/README.md) |
 
-Set `INPUTS` to the directory containing the archives. The builder checks
-the selected archives and creates temporary Docker contexts.
+To use local archives exclusively, set `INPUTS` to a directory containing
+the required snapshots and, for a full build on a fresh machine, the
+[four Rental bundles](rental_workplace_suite/README.md). With `--inputs`,
+missing or corrupt archives stop the build. Docker may still need network
+access for upstream images and packages.
 
 ```sh
+python3 scripts/build_web.py --all --inputs "$INPUTS"
 python3 scripts/build_web.py --inputs "$INPUTS" rental-workplace
-python3 scripts/build_web.py --inputs "$INPUTS" researchdesk-funding researchdesk-external
-python3 scripts/build_web.py --inputs "$INPUTS" concert-marketplaces
 ```
 
-Use `python3 scripts/build_web.py --all --dry-run` to inspect the release
+If you have neither cached archives nor Hugging Face access, you can
+still run `python3 scripts/build_web.py --all --dry-run` to inspect the
 source build plan. Running it without `--dry-run` requires `--inputs` and
 enough disk space for large builds such as OnlyOffice.
 
