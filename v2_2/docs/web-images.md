@@ -1,14 +1,33 @@
-# Deploy website images without AWS
+# Website image reference
 
-The [private 20261219 preview](releases/20261219.json) includes all eight Web Companion bases. Its 70 packages have one release tag each.
-The Eventix entry records its own `source_commit` because it joined the preview after the original build.
-The source baseline is recorded separately from the release tooling. Existing images were promoted without rebuilding. The seven shared
-components use one version each. Rental uses twelve `rental-*` auxiliary
-images. Harbor uses `harbor-gitlab` and `harbor-gateway`.
+Run the commands below from `v2_2/`. See the [quick start](../README.md)
+for local builds and publishing to your own GHCR namespace.
 
-Use a Linux amd64 Docker host with Python 3.10+ and Docker Engine with Compose v2. Run these examples from `v2_2/`. Listing needs only Python.
+## Build inputs
 
-Choose a deployment path based on which machine can reach GHCR.
+A full build downloads up to 2.26 GB of gated archives in addition to Docker
+layers. The builder checks SHA-256 values and reuses files in
+`$XDG_CACHE_HOME/osworld-web/inputs` (default `~/.cache/osworld-web/inputs`).
+Allow additional disk space for GitLab and ONLYOFFICE.
+
+| Component | Build inputs |
+| --- | --- |
+| `concert-marketplaces` | [Concert sites](../concert_marketplaces_suite/README.md) |
+| `rental-workplace` | [Rental application and twelve auxiliary services](../rental_workplace_suite/README.md) |
+| `researchdesk-funding`, `researchdesk-external` | [ResearchDesk sites](../researchdesk_suite/README.md) |
+
+To use local archives exclusively, set `INPUTS` to a directory containing
+the required snapshots and, for a full build on a fresh machine, the
+[four Rental bundles](../rental_workplace_suite/README.md). With `--inputs`,
+missing or corrupt archives stop the build. Docker may still need network
+access for upstream images and packages.
+
+```sh
+python3 scripts/build_web.py --all --inputs "$INPUTS"
+python3 scripts/build_web.py --inputs "$INPUTS" rental-workplace
+```
+
+## Deploy prebuilt images
 
 | Machine with package access | How the companion gets images |
 | --- | --- |
@@ -34,10 +53,11 @@ For selection by finalized task ID, use the task runner CLI.
 
 ## Pull on a connected machine
 
-Ask the package owner for read access to the private packages on GHCR. Use your GitHub username and a token with `read:packages`. Supply the token at Docker's password prompt. Use a credential helper or a temporary Docker configuration on shared hosts.
+For private packages, sign in with an account that has package read access.
+Skip login for public packages.
 
 ```bash
-docker login ghcr.io -u YOUR_GITHUB_USERNAME
+docker login ghcr.io
 python3 scripts/web_images.py pull --image meridian --image nginx-base
 ```
 
@@ -52,7 +72,6 @@ reserve room for shared layers to appear more than once.
 
 ```bash
 python3 scripts/web_images.py export --image meridian --image nginx-base --dir ./bundle
-docker logout ghcr.io
 ```
 
 Copy the bundle, this checkout's scripts directory and its matching manifest over a trusted channel. Keep the same directory layout or supply `--manifest`. Checksums detect accidental damage. Only load archives from a trusted producer. Never copy the Docker login configuration.
@@ -67,61 +86,50 @@ The import reads local files only. It checks each archive's checksum, tag and pi
 
 ## Mirror to a registry
 
-Sign in to both endpoints with Skopeo. Use an existing private project.
-Replace `lab` with the Harbor project name. On the controller select
-`--oci_upstream_url https://harbor.example/lab --oci_auth_mode none` for a
-network-local mirror with anonymous reads. For a private mirror requiring
-authentication, use an authenticated download host and the offline import
-path above. Do not put credentials in the URL.
+Use Skopeo with read access to the source and write access to the destination.
+Replace `lab` with the destination project. The destination must preserve
+the original manifest digests.
 
 ```bash
 python3 scripts/web_images.py mirror --all --to harbor.example/lab/osworld-web
 ```
 
-Use `--image meridian --image nginx-base` in place of `--all` for these two components. Repeated runs verify
-matching tags and refuse conflicting content. The target must support the
-original OCI manifest format.
+The command copies images and verifies matching tags. It leaves the source
+manifest and runner configuration unchanged. For a runner using
+`runner/web_release.json`, set `registry` to the destination prefix without
+a URL scheme and keep the original `version`. Restart the Host Artifact Relay
+with the same settings. Its `--oci_upstream_url` option selects a backup.
 
-## Publish a date tag
+## Verify a release
 
-Run these commands from `v2_2/`. Start from a clean source commit on a Linux amd64 build host. Follow the
-[Hugging Face setup instructions](../README.md#build-the-full-release-locally). Use Docker with
-Buildx and support for `docker image inspect --platform` and
-`docker push --platform`. Install Skopeo and sign in to GHCR with permission
-to read and write the target packages. Use a single publisher per date.
+Use the date you published or pass the publisher's JSON file with
+`--manifest PATH` instead of `--version`. Verification needs Skopeo.
 
-```sh
-docker login ghcr.io
-skopeo login ghcr.io
-version=20270115  # example only
-python3 scripts/build_web.py --all --tag "$version" --push-ghcr xlang-ai
+```bash
+python3 scripts/web_images.py verify --all --version "$VERSION"
 ```
 
-Add `--dry-run` to print the build and upload plan without contacting Docker,
-Hugging Face or GHCR. Use `--inputs DIR` to supply local archives and skip
-Hugging Face downloads. Omit `--push-ghcr xlang-ai` for a local build with the same tag.
+Share the generated manifest with users. It records the source commit,
+registry, version, image digests and configuration IDs. Rebuilding may
+change the digests. For a public release, test a pull on a clean machine
+without a registry login.
 
-The command prepares all components before uploading any of them. It pushes
-only the Linux amd64 images under the requested date and reads back each
-manifest. An existing remote tag must match the local image. A failed upload
-can leave some remote tags in place. Retry with the same build cache and
-inputs to reuse identical images. If a tag differs, investigate before
-choosing a new date.
+## Troubleshooting
 
-After every image passes verification, the command writes
-`docs/releases/YYYYMMDD.json`. The manifest records the source commit and
-the actual registry digests. An existing release file is never overwritten.
-For a source archive without Git metadata, supply `--source-commit` with the
-original 40-character commit ID. The command does not create a Git tag,
-change package visibility or switch the task runner to a new version.
+| Symptom | What to check |
+| --- | --- |
+| A preview pull is denied | Check package read access or [build locally](../README.md#build-locally). |
+| A build input is missing | Check dataset approval and the active Python environment. With `--inputs`, provide every required archive. |
+| The release file already exists | Choose an unused date. The publisher will not overwrite an existing manifest. |
+| An upload stops partway through | Retry with the same date, inputs and build cache. Matching tags are reused. Investigate conflicting tags before publishing again. |
+| A companion still uses an older image | Check the release date on both the runner and the relay, then test with a fresh companion and an empty relay cache. |
 
-To repeat the checks and exercise the shared services, run
+## Check source changes
 
-```sh
-python3 scripts/web_images.py verify --all --version "$version"
-bash scripts/check_shared_web.sh "$version"
+```bash
+python3 scripts/audit_websites.py --all
+python3 -m unittest discover -s scripts -p 'test_*.py'
 ```
 
-Review and commit the generated manifest before updating the task runner.
-For individual development uploads, select explicit components and a
-non-default tag. These uploads do not create a release manifest.
+Set `OSWORLD_WEB_INPUTS` to your archive directory to include the independent
+source preparation test.
