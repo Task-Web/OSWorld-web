@@ -107,9 +107,7 @@ export default function MonthView({ onEventClick, onDateClick }: MonthViewProps)
     const eventId = e.dataTransfer.getData("eventId");
     if (eventId) {
       if (eventId.includes("_recur_")) {
-        alert(
-          "Cannot move a single instance of a recurring event in this mock."
-        );
+        alert("Cannot move a single occurrence of a recurring event.");
         return;
       }
 

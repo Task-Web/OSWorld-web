@@ -116,10 +116,9 @@ python3 scripts/build_web.py --all --inputs "$INPUTS"
 python3 scripts/build_web.py --inputs "$INPUTS" rental-workplace
 ```
 
-If you have neither cached archives nor Hugging Face access, you can
-still run `python3 scripts/build_web.py --all --dry-run` to inspect the
-source build plan. Running it without `--dry-run` requires `--inputs` and
-enough disk space for large builds such as OnlyOffice.
+To inspect the build plan without downloading archives or running Docker,
+use `python3 scripts/build_web.py --all --dry-run`. For a full build, omit
+`--inputs` to let the builder fetch missing archives from Hugging Face.
 
 ## Check a change
 

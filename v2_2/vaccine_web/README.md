@@ -1,15 +1,13 @@
-# Vaccine appointments (task 2-028)
+# Vaccine appointments
 
-A multi-session web service for the appointment task (vaccination appointment
-planning), served at `vaccine.<suffix>`. It replaces the per-attempt booking
-server that the task ran on its controller and exposed to the task machine
-through a reverse SSH tunnel.
+This service manages vaccination appointments for multiple independent
+sessions at `vaccine.<suffix>`.
 
-| File | Origin |
+| File | Responsibility |
 |---|---|
-| `booking.py` | Ledger and portal handlers for the appointment service. Operator-only actions take `trusted=True` instead of a host capability header, and the ledger can stay in memory (no run directory). |
-| `inquiry.py` | Clinic-inquiry parsing from the task's `native_bridge.py` |
-| `ask_user.py` | Deterministic budget policy from the task's `budget_ask_user.py` |
+| `booking.py` | Booking ledger and portal handlers. Operator actions require `trusted=True`. The ledger can run in memory. |
+| `inquiry.py` | Parses clinic inquiries. |
+| `ask_user.py` | Applies the budget policy. |
 | `portal/` | Patient booking and delivery UI |
 | `amendment.py` | Optional two-stage order validation, revision inventory and registrar dispatch |
 | `server.py` | Sessions, the operator API, the scenario clock and the MailHub link |

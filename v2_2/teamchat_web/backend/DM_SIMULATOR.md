@@ -105,20 +105,12 @@ not automatically available. Describe needs rather than prescribed room names.
   directory) record started/replied/incomplete/cancelled states, prompts, replies,
   model, token usage and background hash, never the API key.
   Reset, replacement, eviction and shutdown cancel pending replies.
-- Any incomplete simulator audit makes an experimental attempt infrastructure-
-  incomplete, not an agent zero. The controller must inspect these records before
-  scoring. The `dm_guests_v10` evaluator gates scoring on matching
-  persona-readiness, request and reply receipts, including conversation resets.
-  A controller that waits for a just-sent request before scoring must allow the
-  full retry budget (about 160 seconds), not a single call's timeout.
-- Background faithfulness is prompted, not guaranteed. Review generated replies
-  for contradictions before using a run as benchmark evidence. Backend restart
-  loses conversations and deduplication state; do not silently resume/reseed.
-
-The `dm_guests_v10` task supplies ten private traveller
-backgrounds, needs-based stage updates and the controller/audit integration.
-Historical v9 fixtures and scores are unchanged. A verified transport audit does
-not prove semantic faithfulness or make an experimental smoke a formal score.
+- Check the readiness, request and reply receipts after each conversation
+  reset. Allow up to 160 seconds for a pending request to finish retrying.
+  Treat missing receipts as an incomplete run.
+- Review replies for consistency with the supplied background. Delivery
+  receipts only confirm transport. A backend restart clears conversations
+  and deduplication state. Start a fresh session after a restart.
 
 ## Verification
 

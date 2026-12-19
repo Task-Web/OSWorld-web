@@ -39,15 +39,14 @@ use the independent HttpOnly `stayatlas_user_id` cookie.
 the expected quoted total; retrying the same ID does not create a second order.
 Order IDs use `SA-`, independently of Northbridge's `NB-` IDs.
 
-State is in-process memory (256 identities, 24-hour idle expiry). Use one worker;
-restarting it loses state. The state API is an unauthenticated **local development
-control endpoint**, not safe for public exposure. It must be isolated from an
-evaluated agent just like the existing mocks' setup/evaluator endpoints.
+State lives in memory for up to 256 identities and expires after 24 hours
+of inactivity. Run a single worker. Restarting it clears the state.
+The state API is unauthenticated. Keep it on a private control network
+and block access from the browser.
 
-The default preview catalogue still uses prototype channel prices and no
-direct-hotel eligibility discounts. The runner supplies a separate fixed catalogue for the
-three-channel booking scenario.
-This preview does not imply any affiliation with a real OTA.
+The preview catalogue uses sample channel prices without direct-hotel
+eligibility discounts. The controller can supply a separate catalogue for
+all three booking channels. This preview has no affiliation with a real OTA.
 
 ## Design references and boundaries
 
@@ -59,10 +58,10 @@ ratings, reviews, prices, guest accounts or payment flows. The map button opens
 a location directory, not a live map. Dates are deliberately fixed by the task
 catalogue; saving properties lasts only in the current search view.
 
-Photos reuse six existing Hilton reference assets from the sibling mock; see
-[photo provenance](public/photos/README.md). They are labelled illustrative in
-the UI and do not establish actual room accessibility or facilities. Review
-licensing or replace these assets before publishing a distributable release.
+The six JPEGs in `public/photos/` illustrate the gallery. They do not
+establish room accessibility or facilities. The original project notes
+attribute them to the Hilton reference set. Verify redistribution rights
+or replace the images before distributing the site.
 
 Six unit/API tests cover state isolation, idempotent confirmation/cancellation,
 state injection, search filters, inventory and cancellation availability. Browser
@@ -105,12 +104,6 @@ cancel or replace an order. Future events and controller backgrounds are omitted
 from public responses. Transient request retries with the same contents do not
 charge twice.
 
-The task repository's `travel_design.py` generates the private registration JSON;
-`travel_validation.py` independently computes a feasible budget witness. They
-are not imported into the website or bundled in client assets. An unregistered
-browser identity intentionally shows a setup-required message rather than
-silently loading a task's scenario.
-
-The existing hotel state endpoints and task remain unchanged. Transport has not
-been deployed to the shared server or activated in the task's DM/setup/evaluator
-contract. Local UI/API verification is not a new task smoke result.
+The controller supplies private registration data at runtime. Unregistered
+browser identities see a setup prompt. The hotel state endpoints remain
+available independently of transport registration.

@@ -2,9 +2,7 @@
 
 A standalone claims workbench with session-isolated case files, correspondence,
 source documents, structured assessments, model-backed reviewers, authority and
-bank-payment records. The application is developed independently of any
-benchmark task. It imports no task modules and contains no private
-benchmark answer. Scenario business content arrives through the operator API.
+bank-payment records. The operator API supplies scenario data at runtime.
 
 ## Independent startup
 

@@ -179,11 +179,8 @@ def plan(targets, tag):
     return builds
 
 
-# These sites are available for individual builds but are outside the release.
-LOCAL_ONLY = {
-    "eventix-backend", "eventix-frontend", "facebook-marketplace", "overleaf",
-    "rental-suite", "researchdesk", "reviewsphere", "slides", "xiaohongshu",
-}
+# Rental Workplace uses this source tree. Its standalone target stays local.
+LOCAL_ONLY = {"rental-suite"}
 
 
 def release_sources():

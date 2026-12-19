@@ -56,9 +56,10 @@ modules.
 
 ## Task deployment
 
-Task 2-086 owns the multi-site image assembly, companion configuration, gateways,
-fresh native seed restoration, projection, service supervision, ready checks and
-private controller transport. The task supplies the attempt's source, asset, material, state and clock paths. The
+The controller assembles the sites, configures the companion and gateways,
+restores the initial state, and supervises the services. It manages private
+transport, checks readiness and supplies paths for source files, assets,
+teaching materials, state and the clock. The
 legacy `university-teacher-web.*` configuration and prepared-state schema strings
 remain unchanged for persisted-state compatibility.
 

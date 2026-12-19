@@ -50,5 +50,4 @@ booking `/api/state` remains the seed store; the market owns v5 orders. TeamChat
 remains memory-backed and must not restart or expire during an attempt.
 
 Tests: `node --experimental-sqlite --test group_market/engine.test.mjs` plus
-TeamChat `backend/tests/test_market_events.py`. The task repository contains
-the pinned scenario, independent evaluator and opt-in four-site HTTP control.
+TeamChat `backend/tests/test_market_events.py`.
