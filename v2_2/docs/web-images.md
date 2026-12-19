@@ -1,7 +1,8 @@
 # Website image reference
 
 Run the commands below from `v2_2/`. See the [quick start](../README.md)
-for local builds and publishing to your own GHCR namespace.
+for local builds or [publish to your own GHCR namespace and configure
+the runner](publish-ghcr.md).
 
 ## Build inputs
 
@@ -49,7 +50,17 @@ releases. Pass `--version YYYYMMDD` to select a local release or
 `--manifest PATH` to select a specific manifest. Use repeated `--image NAME`
 flags for a subset. Only dated release manifests (schema 2) are supported.
 
-For selection by finalized task ID, use the task runner CLI.
+The selected manifest supplies both the organization and the date.
+For example, the bundled `20261219` manifest resolves `meridian` to
+`ghcr.io/xlang-ai/osworld-web/meridian:20261219`. Logging in only
+authenticates the pull. To pull from another organization, pass its
+generated manifest explicitly:
+
+```bash
+python3 scripts/web_images.py pull --manifest docs/releases/20270115.json --image meridian
+```
+
+For task-based selection, use the [OSWorld-V2 runner CLI](publish-ghcr.md#4-check-the-runner-and-restart-the-relay).
 
 ## Pull on a connected machine
 

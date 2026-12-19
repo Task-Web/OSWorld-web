@@ -37,6 +37,11 @@ python3 scripts/build_web.py --all
 
 ## Build and publish to GHCR
 
+See [Publish to your organization and configure OSWorld-V2](docs/publish-ghcr.md)
+for a worked example. After publishing, set `registry` and `version` in
+the OSWorld-V2 runner's `runner/web_release.json` and restart the Host
+Artifact Relay.
+
 Install Skopeo and use Docker with support for `--platform` on both
 `docker image inspect` and `docker push`. Sign in with package read and
 write access. Use your lowercase GitHub username or organization name
