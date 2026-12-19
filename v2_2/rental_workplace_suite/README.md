@@ -9,7 +9,8 @@ the task repository. Build directly from this source tree with Python 3.12+ and 
 
 Download the required archives from `xlangai/osworld_v2_2_assets_gated`,
 revision `e98fd463a7f4c6ec9a2f2ca23c70c6f810193bae`. Verify each checksum before use.
-Keep the archives and resulting images private.
+Keep downloaded archives outside the checkout. The public release will
+include the application image and all twelve auxiliary service images.
 
 | Dataset path | Bytes | SHA-256 |
 | --- | ---: | --- |

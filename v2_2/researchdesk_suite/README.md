@@ -24,4 +24,5 @@ The builder checks the archive SHA-256 before extracting the two sites.
 It substitutes [offline images](offline_images.py) for remote placeholders.
 The Node stage runs the client tests and compiles the frontend. All client
 changes are already in the source tree. A source archive works without Git.
-Keep the inputs and resulting images private.
+The public release will include both ResearchDesk images. Pulling them
+will not require access to the gated dataset.

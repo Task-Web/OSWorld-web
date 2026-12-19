@@ -10,5 +10,5 @@ The runner supplies the task adapter, runtime state and NPC environment at launc
 python3 scripts/build_web.py --inputs "$INPUTS" concert-marketplaces
 ```
 
-Keep task snapshots and image layers private.
-The archived catalog and role prompts are part of this private build. Do not mirror this image to a public registry.
+The public release will include this image, including the archived catalog
+and role prompts. Only the source download requires gated dataset access.
