@@ -1,6 +1,7 @@
 # Deploy website images without AWS
 
-The [private 20261219 preview](releases/20261219.json) includes all eight Web Companion bases. Its 69 packages have one release tag each.
+The [private 20261219 preview](releases/20261219.json) includes all eight Web Companion bases. Its 70 packages have one release tag each.
+The Eventix entry records its own `source_commit` because it joined the preview after the original build.
 The source baseline is recorded separately from the release tooling. Existing images were promoted without rebuilding. The seven shared
 components use one version each. Rental uses twelve `rental-*` auxiliary
 images. Harbor uses `harbor-gitlab` and `harbor-gateway`.

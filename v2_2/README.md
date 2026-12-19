@@ -10,7 +10,7 @@ routing and NPC configuration.
 
 Use a Linux amd64 Docker host. Run all commands from `v2_2/`.
 Listing the [20261219 release](docs/releases/20261219.json) needs only
-Python 3.10+. Its 69 components share one date tag. For example, the Meridian
+Python 3.10+. Its 70 components share one date tag. For example, the Meridian
 image is `ghcr.io/xlang-ai/osworld-web/meridian:20261219`.
 
 ```sh

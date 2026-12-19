@@ -14,13 +14,14 @@ class DatedTests(unittest.TestCase):
 
     def test_all_and_dedup(self):
         images = release.select(self.data, None)
-        self.assertEqual(len(images), 69)
-        self.assertEqual(len({i["repository"] for i in images}), 69)
+        self.assertEqual(len(images), 70)
+        self.assertEqual(len({i["repository"] for i in images}), 70)
         self.assertNotIn("tasks", self.data)
         self.assertNotIn("main", self.data)
         self.assertEqual(len(release.select(self.data, ["meridian", "meridian"])), 1)
         self.assertTrue(all(i["pull"].endswith(":20261219") for i in images))
         self.assertIn("harbor-gitlab", self.data["images"])
+        self.assertIn("eventix_21_021", self.data["images"])
         self.assertIn("rental-wordpress-cli", self.data["images"])
 
     def test_reject_invalid(self):

@@ -106,7 +106,9 @@ class BuildWebTests(unittest.TestCase):
         ), patch.object(web.subprocess, "run") as run:
             web.main()
             run.assert_not_called()
-        expected = json.loads(web.dated_release.manifest_path("20261219").read_text())["images"]
+        expected = set(
+            json.loads(web.dated_release.manifest_path("20261219").read_text())["images"]
+        ) | {"eventix_21_021"}
         pushes = [line for line in out.getvalue().splitlines() if line.startswith("Push ")]
         self.assertCountEqual(pushes, [f"Push ghcr.io/xlang-ai/osworld-web/{n}:20270115"
                                       for n in expected])
@@ -129,7 +131,7 @@ class BuildWebTests(unittest.TestCase):
             publish.assert_not_called()
             self.invoke(*args, "--push-ghcr", "xlang-ai", "--source-commit", "b" * 40)
             publish.assert_called_once()
-            self.assertEqual(len(publish.call_args.args[0]), 69)
+            self.assertEqual(len(publish.call_args.args[0]), 70)
             self.assertEqual(publish.call_args.args[-2:], ("20270115", "b" * 40))
 
     def test_local_directory_never_downloads_missing_inputs(self):

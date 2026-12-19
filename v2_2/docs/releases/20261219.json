@@ -20,6 +20,11 @@
       "config_id": "sha256:7d9b1e01185aba0c36d22d2bc7fe9c5a164a178b70fd8ce466b909b7dd78928c",
       "digest": "sha256:810536b60d406a3cbf710f9a93e154b5ce1ea4a7d0fbc23cc7e6984d4281c236"
     },
+    "eventix_21_021": {
+      "config_id": "sha256:ffc4363e952249a11dd9183f8e6a3f30367b21e8154a1ef6321205866759946e",
+      "digest": "sha256:c42e6e4f9c6d31fd5a36aae10350e6a6caddf3e8178f2f4c11f2fbdd2cef0df3",
+      "source_commit": "27ef0ff011754c15adff08eea5ef5d5c1e2f589b"
+    },
     "fieldroom-trade": {
       "config_id": "sha256:59e0645507910ce35345dc135b76af5dd426e7184de5bcbd5b714653dfab5b30",
       "digest": "sha256:750748b3adb575153eaa962324947c98c9f643c104bcc899609a0b84b54b7ba2"

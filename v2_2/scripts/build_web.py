@@ -29,6 +29,7 @@ REFS.update({f"{LOCAL}/{item['name']}:dev": item["name"] for item in LOCK["mirro
 # These source directories arrive independently in the migration PRs.
 # Keep the published repository spelling, including underscores.
 MIGRATED_SITES = {
+    "eventix_21_021": "eventix_21_021",
     "interfacinglinux-21-050": "interfacinglinux_21_050",
     "mailhub_21_102": "mailhub_21_102",
     "streamview-21-050": "streamview_21_050",
