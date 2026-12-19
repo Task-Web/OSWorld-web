@@ -53,9 +53,31 @@ localized wedding frontend so their build-only parents are available.
 | Third-party services such as GitLab and Caddy | [Upstream images](scripts/upstream_images.json) |
 | Published component names and tags | [Release manifests](docs/releases/) |
 
-Run `python3 scripts/pull_upstream.py` to review third-party sources.
-Add `--execute` to pull and verify them. These services and the Rental
-auxiliary images are prepared separately from source builds.
+### Build the full release locally
+
+```sh
+python3 scripts/build_web.py --all --dry-run
+python3 scripts/build_web.py --all --inputs "$INPUTS"
+python3 scripts/build_web.py --all --inputs "$INPUTS" --tag 20270115
+```
+
+Only `--push-ghcr OWNER` enables uploads. A date alone simply sets the local
+tag. Without `--tag`, the output is `osworld-web-local/<name>:dev`.
+Local builds leave the release manifests unchanged.
+
+The release currently includes 52 source-built images, five pinned upstream
+images and twelve Rental services. The builder resolves dependencies, lets
+BuildKit reuse cached layers, fetches missing upstream images and prepares
+Rental services automatically. Build-only parents stay local. The source
+inventory shown by `--list` also includes individual development targets.
+
+For a fresh machine, set `INPUTS` to a directory containing the four site
+snapshots below and the [four Rental image bundles](rental_workplace_suite/README.md).
+The builder skips the bundle import when Docker already has all the verified
+Rental inputs. Use a dedicated daemon if imported tags would conflict with
+your own images. Allow space for large images such as GitLab and OnlyOffice.
+
+To upload, follow the [single-command release guide](docs/web-images.md#publish-a-date-tag).
 
 ### Builds that need gated data
 
@@ -79,9 +101,9 @@ python3 scripts/build_web.py --inputs "$INPUTS" researchdesk-funding researchdes
 python3 scripts/build_web.py --inputs "$INPUTS" concert-marketplaces
 ```
 
-Use `python3 scripts/build_web.py --all --dry-run` to inspect the complete
+Use `python3 scripts/build_web.py --all --dry-run` to inspect the release
 source build plan. Running it without `--dry-run` requires `--inputs` and
-enough disk space for large builds such as Overleaf and OnlyOffice.
+enough disk space for large builds such as OnlyOffice.
 
 ## Check a change
 

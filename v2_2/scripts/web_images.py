@@ -1,4 +1,4 @@
-"""Download, transfer and publish dated OSWorld website images."""
+"""Download, transfer and verify dated OSWorld website images."""
 
 import argparse
 import dated_release
@@ -9,8 +9,6 @@ import subprocess
 import sys
 import tarfile
 import tempfile
-
-from dated_release import REGISTRY
 
 
 def check_local(item, ref):
@@ -80,7 +78,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "command",
-        choices=["list", "pull", "export", "import", "publish", "mirror", "verify"],
+        choices=["list", "pull", "export", "import", "mirror", "verify"],
     )
     source = parser.add_mutually_exclusive_group()
     source.add_argument("--manifest", type=Path)
@@ -95,8 +93,6 @@ def main():
     args = parser.parse_args()
     if (args.command == "mirror") != bool(args.to):
         parser.error("--to is required only for mirror")
-    if args.command == "publish" and not args.all:
-        parser.error("Publish requires --all")
     if (args.command in ("import", "export")) != bool(args.dir):
         parser.error("--dir is required only for export and import")
     try:
@@ -107,10 +103,8 @@ def main():
         for item in dated_release.select(data, args.image):
             if args.command == "verify":
                 dated_release.verify(item["pull"], item)
-            elif args.command in {"mirror", "publish"}:
-                dated_release.copy(
-                    item, args.to or REGISTRY, publish=args.command == "publish"
-                )
+            elif args.command == "mirror":
+                dated_release.copy(item, args.to)
             else:
                 transfer(args.command, item, args.dir)
     except (

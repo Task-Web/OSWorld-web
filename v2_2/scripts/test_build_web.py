@@ -3,6 +3,7 @@ import io
 import json
 import shlex
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -51,7 +52,7 @@ class BuildWebTests(unittest.TestCase):
 
     def test_dated_base_images_and_local_mirrors(self):
         from dated_release import manifest_path
-        release = json.loads(manifest_path().read_text())
+        release = json.loads(manifest_path("20261219").read_text())
         self.assertEqual(web.LOCK["registry"] + "/osworld-web", release["registry"])
         for base in web.LOCK["images"]:
             item = release["images"][base["name"]]
@@ -89,10 +90,49 @@ class BuildWebTests(unittest.TestCase):
                                      "--tag", "rc1", "--dry-run"), [])
 
     def test_push_only_explicit_targets(self):
-        commands = self.invoke("ads-manager", "--push-ghcr", "example", "--tag", "rc1")
-        self.assertEqual([cmd for cmd in commands if cmd[1] == "push"], [
-            ["docker", "push", "ghcr.io/example/osworld-web/ads-manager:rc1"],
-        ])
-        for args in (["--all"], ["ads-manager"], ["../bad", "--tag", "rc1"]):
+        with patch.object(web.dated_release, "push") as push:
+            self.invoke("ads-manager", "--push-ghcr", "example", "--tag", "20270115")
+            push.assert_called_once_with("osworld-web-local/ads-manager:20270115",
+                                         "ghcr.io/example/osworld-web/ads-manager:20270115")
+        for args in (["--all"], ["ads-manager"], ["../bad", "--tag", "rc1"],
+                     ["--all", "--tag", "rc1"], ["--all", "--tag", "20270229"]):
             with self.assertRaises(SystemExit):
                 self.invoke("--push-ghcr", "example", *args)
+
+    def test_complete_plan_no_docker_or_git(self):
+        with patch("sys.stdout", new_callable=io.StringIO) as out, patch.object(
+            sys, "argv", ["build_web.py", "--all", "--dry-run", "--push-ghcr", "xlang-ai",
+                          "--tag", "20270115"]
+        ), patch.object(web.subprocess, "run") as run:
+            web.main()
+            run.assert_not_called()
+        expected = json.loads(web.dated_release.manifest_path("20261219").read_text())["images"]
+        pushes = [line for line in out.getvalue().splitlines() if line.startswith("Push ")]
+        self.assertCountEqual(pushes, [f"Push ghcr.io/xlang-ai/osworld-web/{n}:20270115"
+                                      for n in expected])
+        self.assertIn("Build osworld-web-local/libre-wedding-planner-frontend:", out.getvalue())
+
+    def test_all_local_and_publish(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(
+            web.rental_images, "prepare"
+        ) as rental, patch.object(web.pull_upstream, "pull") as upstream, patch.object(
+            web.dated_release, "publish"
+        ) as publish:
+            for name in web.STAGED:
+                (Path(folder) / (name + ".tar.gz")).touch()
+            args = ["--all", "--tag", "20270115", "--inputs", folder]
+            commands = self.invoke(*args)
+            rental.assert_called_once_with("20270115", Path(folder))
+            self.assertEqual(upstream.call_count, 5)
+            self.assertTrue(all(c[:3] == ["docker", "buildx", "build"] or c[0] == sys.executable
+                                for c in commands))
+            publish.assert_not_called()
+            self.invoke(*args, "--push-ghcr", "xlang-ai", "--source-commit", "b" * 40)
+            publish.assert_called_once()
+            self.assertEqual(len(publish.call_args.args[0]), 69)
+            self.assertEqual(publish.call_args.args[-2:], ("20270115", "b" * 40))
+
+    def test_missing_inputs_fail_before_build(self):
+        with patch.object(web.rental_images, "prepare") as prepare, self.assertRaises(SystemExit):
+            self.invoke("--all")
+        prepare.assert_not_called()

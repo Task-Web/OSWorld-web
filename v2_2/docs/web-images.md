@@ -26,7 +26,7 @@ python3 scripts/web_images.py list --all
 The default is the newest valid YYYYMMDD filename directly under
 `docs/releases/` in this checkout. The CLI does not query GitHub for newer
 releases. Pass `--version YYYYMMDD` to select a local release or
-`--manifest PATH` to select a dated candidate. Use repeated `--image NAME`
+`--manifest PATH` to select a specific manifest. Use repeated `--image NAME`
 flags for a subset. Only dated release manifests (schema 2) are supported.
 
 For selection by finalized task ID, use the task runner CLI.
@@ -83,35 +83,43 @@ original OCI manifest format.
 
 ## Publish a date tag
 
-Use one publisher at a time. Start from a clean website source commit.
-When preparing a release from a source archive, pass the full commit ID
-of that archive to `prepare_web_release.py --source-commit`. A Git checkout
-defaults to its own HEAD. Building and downloading images never require Git.
-Run the following commands from `v2_2/`. A new version reuses all unchanged
-images. Stage changed images first and review package ownership and visibility.
-The scripts never change repository or package visibility.
+Run these commands from `v2_2/`. Start from a clean source commit on a Linux amd64 build host. Prepare the
+[local inputs](../README.md#build-the-full-release-locally). Use Docker with
+Buildx and support for `docker image inspect --platform` and
+`docker push --platform`. Install Skopeo and sign in to GHCR with permission
+to read and write the target packages. Use a single publisher per date.
 
-```bash
-set -e
-version=20261220   # example for the next release
-skopeo login ghcr.io
+```sh
 docker login ghcr.io
-python3 scripts/build_web.py --push-ghcr xlang-ai --tag candidate-$version teamchat-backend
-manifest=$(python3 scripts/prepare_web_release.py --version "$version" --update "teamchat-backend=candidate-$version")
-python3 scripts/web_images.py publish --all --manifest "$manifest"
-python3 scripts/web_images.py verify --all --manifest "$manifest"
-bash scripts/check_shared_web.sh "$version"
-mv -n "$manifest" "docs/releases/$version.json"
+skopeo login ghcr.io
+version=20270115  # example only
+python3 scripts/build_web.py --all --inputs "$INPUTS" --tag "$version" --push-ghcr xlang-ai
 ```
 
-Repeat `--update NAME=TAG` for each changed or new component. By default
-the previous release is the newest local dated manifest. Use `--previous PATH`
-to choose a different starting point. The candidate stays in
-`docs/releases/candidates/` until verification succeeds. If publication
-fails, reuse that candidate for the retry. Check the final file before
-committing it and tagging the reviewed website commit with the same date.
-A registry administrator can move tags, so keep published tags protected.
+Add `--dry-run` to print the build and upload plan without contacting Docker
+or GHCR. Omit `--push-ghcr xlang-ai` for a local build with the same tag.
 
-The source commit identifies the website checkout used to prepare the
-release. Each unchanged image keeps its original content. The runner can
-adopt the date later, independently of publication.
+The command prepares all components before uploading any of them. It pushes
+only the Linux amd64 images under the requested date and reads back each
+manifest. An existing remote tag must match the local image. A failed upload
+can leave some remote tags in place. Retry with the same build cache and
+inputs to reuse identical images. If a tag differs, investigate before
+choosing a new date.
+
+After every image passes verification, the command writes
+`docs/releases/YYYYMMDD.json`. The manifest records the source commit and
+the actual registry digests. An existing release file is never overwritten.
+For a source archive without Git metadata, supply `--source-commit` with the
+original 40-character commit ID. The command does not create a Git tag,
+change package visibility or switch the task runner to a new version.
+
+To repeat the checks and exercise the shared services, run
+
+```sh
+python3 scripts/web_images.py verify --all --version "$version"
+bash scripts/check_shared_web.sh "$version"
+```
+
+Review and commit the generated manifest before updating the task runner.
+For individual development uploads, select explicit components and a
+non-default tag. These uploads do not create a release manifest.

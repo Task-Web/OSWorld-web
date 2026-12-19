@@ -9,6 +9,10 @@ import sys
 import tempfile
 from contextlib import ExitStack
 
+import dated_release
+import pull_upstream
+import rental_images
+
 ROOT = Path(__file__).resolve().parents[1]
 SITES = json.loads((ROOT / "scripts/site_builds.json").read_text())
 LOCK = json.loads((ROOT / "base/base-images.lock.json").read_text())
@@ -102,37 +106,93 @@ def plan(targets, tag):
     return builds
 
 
+# These sites are available for individual builds but are outside the release.
+LOCAL_ONLY = {
+    "eventix-backend", "eventix-frontend", "facebook-marketplace", "overleaf",
+    "rental-suite", "researchdesk", "reviewsphere", "slides", "xiaohongshu",
+}
+
+
+def release_sources():
+    return sorted((SITES.keys() - LOCAL_ONLY) | {b["name"] for b in LOCK["images"]})
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("targets", nargs="*", help="component names from --list")
     parser.add_argument("--list", action="store_true", help="show contexts and bases")
-    parser.add_argument("--all", action="store_true", help="include every base and site")
+    parser.add_argument("--all", action="store_true", help="prepare the complete release, including upstream and Rental services")
     parser.add_argument("--dry-run", action="store_true", help="print plan without Docker")
     parser.add_argument("--inputs", type=Path, help="verified source archives, named <component>.tar.gz")
     parser.add_argument("--tag", default="dev")
     parser.add_argument("--push-ghcr", metavar="OWNER",
-                        help="push only explicit targets to ghcr.io/OWNER/osworld-web")
+                        help="upload to ghcr.io/OWNER/osworld-web (default: local only)")
+    parser.add_argument("--source-commit", help="full Git commit for a source archive without .git")
     args = parser.parse_args()
     names = sorted(BASES.keys() | SITES.keys())
     if args.list:
         for name, (deps, _) in plan(names, "dev").items():
             print(name, context(name).relative_to(ROOT), ",".join(deps) or "upstream", sep="\t")
         return
-    if args.all and (args.targets or args.push_ghcr):
-        parser.error("--all only supports local builds without explicit targets")
-    targets = names if args.all else list(dict.fromkeys(args.targets))
+    if args.all and args.targets:
+        parser.error("--all cannot be combined with explicit targets")
+    targets = release_sources() if args.all else list(dict.fromkeys(args.targets))
     if not targets or set(targets) - set(names):
         parser.error("select known components from --list or use --all")
     if not re.fullmatch(r"[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,127}", args.tag):
         parser.error("invalid image tag")
-    if args.push_ghcr and re.fullmatch("[0-9]{8}", args.tag):
-        parser.error("Date tags are reserved for web_images.py publish. Build a staging tag first.")
     if args.push_ghcr is not None and (
         not re.fullmatch(r"[a-z0-9][a-z0-9-]*", args.push_ghcr) or args.tag == "dev"
     ):
         parser.error("publishing requires a lowercase GitHub owner and a non-dev --tag")
 
-    for name, (deps, recipe) in plan(targets, args.tag).items():
+    publish = args.push_ghcr is not None
+    if publish and args.all and not dated_release.valid_date(args.tag):
+        parser.error("full publication requires --tag YYYYMMDD")
+    if args.source_commit is not None and not re.fullmatch("[a-f0-9]{40}", args.source_commit):
+        parser.error("--source-commit requires a full commit ID")
+    builds = plan(targets, args.tag)
+    if args.all:
+        targets.extend(pull_upstream.TARGETS)
+        targets.extend(rental_images.TARGETS)
+        if len(set(targets)) != len(targets):
+            parser.error("duplicate release component")
+    if publish:
+        registry = f"ghcr.io/{args.push_ghcr}/osworld-web"
+        if not args.dry_run:
+            dated_release.check_destination(args.tag, registry, targets, args.all)
+            if args.all:
+                source = args.source_commit or subprocess.check_output(
+                    ["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True
+                ).strip()
+    if not args.dry_run:
+        for name in builds.keys() & STAGED.keys():
+            if not args.inputs or not (args.inputs / (name + ".tar.gz")).is_file():
+                parser.error(f"{name} requires --inputs containing {name}.tar.gz")
+    build_local(args, builds)
+    if not publish:
+        return
+    if args.dry_run:
+        for name in targets:
+            print(f"Push {registry}/{name}:{args.tag}")
+    elif args.all:
+        dated_release.publish(targets, LOCAL, registry, args.tag, source)
+    else:
+        for name in targets:
+            dated_release.push(f"{LOCAL}/{name}:{args.tag}", f"{registry}/{name}:{args.tag}")
+
+
+def build_local(args, builds):
+    if args.all:
+        for name in rental_images.TARGETS:
+            print(f"Prepare {LOCAL}/{name}:{args.tag}", flush=True)
+        if not args.dry_run:
+            rental_images.prepare(args.tag, args.inputs)
+        for name, upstream in pull_upstream.TARGETS.items():
+            print(f"Prepare {LOCAL}/{name}:{args.tag}", flush=True)
+            pull_upstream.pull(upstream, not args.dry_run, args.tag)
+
+    for name, (deps, recipe) in builds.items():
         image = f"{LOCAL}/{name}:{args.tag}"
         print(f"Build {image} from {context(name).relative_to(ROOT)} ({', '.join(deps) or 'upstream'})",
               flush=True)
@@ -144,14 +204,6 @@ def main():
                     "--platform", "linux/amd64", "--provenance=false", "--sbom=false",
                     "-t", image, "-f", "-", str(src),
                 ], input=recipe, text=True, check=True)
-
-    if args.push_ghcr:
-        for name in targets:
-            remote = f"ghcr.io/{args.push_ghcr}/osworld-web/{name}:{args.tag}"
-            print(f"Push {remote}", flush=True)
-            if not args.dry_run:
-                subprocess.run(["docker", "tag", f"{LOCAL}/{name}:{args.tag}", remote], check=True)
-                subprocess.run(["docker", "push", remote], check=True)
 
 
 if __name__ == "__main__":
