@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Document editor</title><style>
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;background:#f3f4f6;color:#1e293b}
+.office-bar{height:44px;background:#185abd;color:#fff;display:flex;align-items:center;gap:14px;padding:0 18px;font-size:13.5px}
+.office-bar a{color:#fff;text-decoration:none;padding:5px 10px;border-radius:4px;background:rgba(255,255,255,.14)}
+.office-bar a:hover{background:rgba(255,255,255,.24)}
+#doc-title{font-weight:600;margin-right:auto}
+.office-stage{width:100%;height:calc(100% - 44px);position:relative}
+#editor{width:100%;height:100%}
+#error{max-width:540px;margin:72px auto;background:#fff;border:1px solid #e2e8f0;border-left:4px solid #dc2626;border-radius:8px;padding:22px 26px;box-shadow:0 4px 16px rgba(15,23,42,.06)}
+#error strong{display:block;font-size:16px;margin-bottom:8px;color:#991b1b}
+#error p{margin:0;color:#475569;font-size:14px;line-height:1.5}
+</style></head><body><header class="office-bar"><a href="/chat">‹ Back to Workplace</a><span id="doc-title">Opening document…</span><a id="doc-download" href="#" hidden>Download saved copy</a></header><div class="office-stage" id="office-stage"><div id="editor"></div></div><div id="error" role="alert" hidden><strong>Document editor unavailable</strong><p id="error-text"></p></div><script src="/static/office.js"></script></body></html>

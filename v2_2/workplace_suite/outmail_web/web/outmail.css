@@ -1,0 +1,1085 @@
+/* Scoped layout, typography, calendar, and people-picker styles for Outmail (/mail, /calendar). */
+
+/* Shared Outmail & Calendar shell polish */
+#app.mail .top,
+#app.calendar .top {
+  gap: 14px;
+  padding: 0 16px;
+}
+
+#app.mail .brand,
+#app.calendar .brand {
+  min-width: 112px;
+}
+
+#app.mail .global-search,
+#app.calendar .global-search {
+  flex: 0 1 420px;
+  min-width: 160px;
+}
+
+#app.mail .identity,
+#app.calendar .identity {
+  font-size: 13px;
+  line-height: 1.25;
+  text-align: right;
+  max-width: 280px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#app.mail .workspace {
+  height: calc(100vh - 50px);
+  min-height: 0;
+}
+
+#app.mail .sidebar,
+#app.calendar .sidebar {
+  width: 196px;
+  padding: 14px 10px;
+  background: #f3f2f1;
+  overflow-y: auto;
+}
+
+#app.mail .sidebar h3,
+#app.calendar .sidebar h3 {
+  margin: 4px 10px 10px;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #605e5c;
+}
+
+#app.mail .sidebar .navitem,
+#app.calendar .sidebar .navitem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 10px;
+  margin: 2px 0;
+  font-size: 13.5px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+#app.mail .sidebar .navitem small {
+  float: none;
+  margin-left: auto;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: #605e5c;
+}
+
+#app.mail .sidebar .navitem.active small {
+  color: #0c5c9e;
+  font-weight: 600;
+}
+
+#app.mail .workspace-date,
+#app.calendar .workspace-date {
+  margin-top: 22px;
+  padding: 10px 4px;
+  text-wrap: balance;
+  color: #605e5c;
+  line-height: 1.45;
+}
+
+/* Outmail 3-pane layout */
+#app.mail main.content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+
+#app.mail .ribbon.mail-toolbar {
+  height: auto;
+  min-height: 48px;
+  padding: 8px 16px;
+  gap: 6px;
+  flex-shrink: 0;
+  background: #fff;
+  border-bottom: 1px solid #e1dfdd;
+}
+
+#app.mail .ribbon.mail-toolbar button {
+  padding: 6px 12px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+#app.mail .ribbon.mail-toolbar button:first-child {
+  font-weight: 500;
+}
+
+#app.mail .mail-layout {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  height: auto;
+  overflow: hidden;
+}
+
+#app.mail .message-list {
+  width: 372px;
+  min-width: 310px;
+  max-width: 400px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-right: 1px solid #e1dfdd;
+  background: #fff;
+}
+
+#app.mail .message-list-heading {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 12px 14px;
+  background: #fff;
+  border-bottom: 1px solid #e1dfdd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+#app.mail .message-list-heading strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: #201f1e;
+}
+
+#app.mail .message-list-heading select {
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  padding: 4px 8px;
+  font-size: 13px;
+  color: #323130;
+  cursor: pointer;
+}
+
+#app.mail .message-list-heading select:hover {
+  background: #f3f2f1;
+  border-color: #e1dfdd;
+}
+
+#app.mail .mailitem {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  position: relative;
+  min-height: 0;
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-bottom: 1px solid #edebe9;
+  border-radius: 0;
+  background: #fff;
+  text-align: left;
+  transition: background-color 0.1s ease;
+}
+
+#app.mail .mailitem:hover {
+  background: #f3f8fd;
+}
+
+#app.mail .mailitem.selected {
+  background: #e8f2fc;
+  border-left: 0;
+  padding-left: 14px;
+  box-shadow: inset 3px 0 0 #0f6cbd;
+}
+
+#app.mail .mailitem .sender-circle {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+#app.mail .mailitem-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+  padding-right: 0;
+}
+
+#app.mail .mailitem-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  width: 100%;
+}
+
+#app.mail .mail-sender {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13.5px;
+  line-height: 1.3;
+  color: #201f1e;
+}
+
+#app.mail .mailitem.unread .mail-sender-primary {
+  font-weight: 600;
+}
+
+#app.mail .mail-sender-unit {
+  color: #605e5c;
+  font-size: 12.5px;
+  font-weight: 400;
+}
+
+#app.mail .mail-time {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  color: #605e5c;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+#app.mail .mail-flag {
+  color: #c50f1f;
+}
+
+#app.mail .mail-attach {
+  font-size: 11px;
+}
+
+#app.mail .mailitem-text .mail-subject {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  white-space: normal;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  line-height: 1.32;
+  font-weight: 400;
+  color: #323130;
+}
+
+#app.mail .mailitem.unread .mailitem-text .mail-subject {
+  font-weight: 600;
+  color: #0f6cbd;
+}
+
+#app.mail .mail-preview {
+  color: #605e5c;
+  font-size: 12px;
+  line-height: 1.35;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Reading pane */
+#app.mail .mailreader {
+  flex: 1;
+  min-width: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 22px 26px;
+  background: #f5f5f5;
+}
+
+#app.mail .mailreader h2 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #201f1e;
+  margin: 0 0 16px;
+  overflow-wrap: anywhere;
+}
+
+#app.mail .mail-card {
+  background: #fff;
+  border: 1px solid #edebe9;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin-bottom: 14px;
+  padding: 18px 20px;
+}
+
+#app.mail .mail-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f3f2f1;
+}
+
+#app.mail .mail-card-header .sender-circle {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#app.mail .mail-card-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+#app.mail .mail-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+
+#app.mail .mail-card-sender {
+  font-size: 14px;
+  font-weight: 600;
+  color: #201f1e;
+  line-height: 1.35;
+}
+
+#app.mail .mail-card-time {
+  margin-left: auto;
+  font-size: 12px;
+  color: #605e5c;
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+#app.mail .mail-card-email,
+#app.mail .mail-card-recipients {
+  display: block;
+  font-size: 12.5px;
+  color: #605e5c;
+  line-height: 1.4;
+  margin: 3px 0 0;
+  overflow-wrap: anywhere;
+}
+
+#app.mail .mailbody {
+  white-space: pre-wrap;
+  line-height: 1.62;
+  margin-top: 14px;
+  font-size: 14px;
+  color: #242424;
+  overflow-wrap: anywhere;
+}
+
+#app.mail .mail-reply-actions {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#app.mail .mail-reply-actions button {
+  padding: 6px 14px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+#app.mail .empty-state {
+  padding: 64px 24px;
+}
+
+#app.mail .empty-envelope {
+  font-size: 56px;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+/* Adaptive Outmail layout on narrower desktop windows (e.g. 866x905):
+   switch to Outlook-style Bottom Reading Pane so both message list and
+   reading pane enjoy full width with zero truncated subjects or wrapped dates. */
+@media (max-width: 1180px) {
+  #app.mail .sidebar {
+    width: 176px;
+  }
+
+  #app.mail .message-list {
+    width: 320px;
+    min-width: 280px;
+  }
+
+  #app.mail .mailreader {
+    padding: 18px 20px;
+  }
+}
+
+@media (max-width: 1040px) {
+  #app.mail .top,
+  #app.calendar .top {
+    gap: 10px;
+    padding: 0 12px;
+  }
+
+  #app.mail .brand,
+  #app.calendar .brand {
+    min-width: 84px;
+    font-size: 17px;
+  }
+
+  #app.mail .identity,
+  #app.calendar .identity {
+    max-width: 210px;
+    font-size: 12.5px;
+  }
+
+  #app.mail .sidebar {
+    width: 168px;
+    padding: 12px 8px;
+  }
+
+  #app.mail .ribbon.mail-toolbar {
+    padding: 8px 12px;
+  }
+
+  #app.mail .ribbon.mail-toolbar button {
+    padding: 5px 10px;
+    font-size: 12.5px;
+  }
+
+  #app.mail .mail-layout {
+    flex-direction: column;
+  }
+
+  #app.mail .message-list {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    flex: 0 0 46%;
+    border-right: 0;
+    border-bottom: 1px solid #d2d0ce;
+  }
+
+  #app.mail .mailitem {
+    padding: 10px 14px;
+  }
+
+  #app.mail .mailreader {
+    flex: 1 1 54%;
+    min-height: 0;
+    padding: 14px 18px 18px;
+  }
+
+  #app.mail .mailreader h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  #app.mail .mail-card {
+    padding: 14px 16px;
+  }
+
+  #app.mail .empty-state {
+    padding: 36px 20px;
+  }
+
+  #app.mail .empty-envelope {
+    font-size: 44px;
+  }
+}
+
+/* Calendar page layout: 7 days fit cleanly in one viewport with zero horizontal scroll */
+#app.calendar .workspace {
+  min-height: calc(100vh - 50px);
+}
+
+#app.calendar .sidebar h4 {
+  margin: 12px 0 4px;
+  padding: 4px 8px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: #605e5c;
+}
+
+#app.calendar .sidebar p {
+  margin: 4px 0;
+  padding: 4px 8px;
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: #323130;
+}
+
+#app.calendar main.content {
+  padding: 14px 20px 18px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#app.calendar .pagehead {
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+#app.calendar .pagehead h1 {
+  font-size: 21px;
+  font-weight: 600;
+  color: #201f1e;
+}
+
+#app.calendar .pagehead button,
+#app.calendar .pagehead a {
+  padding: 6px 12px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+#app.calendar .pagehead [data-action="event"] {
+  background: #0f6cbd;
+  color: #fff;
+  border-color: #0f6cbd;
+  font-weight: 500;
+}
+
+#app.calendar .pagehead [data-action="event"]:hover {
+  background: #115ea3;
+  border-color: #115ea3;
+}
+
+#app.calendar .pagehead a[href="/api/calendar.ics"] {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #e1dfdd;
+  border-radius: 4px;
+  background: #fff;
+  color: #242424;
+  text-decoration: none;
+}
+
+#app.calendar .pagehead a[href="/api/calendar.ics"]:hover {
+  background: #f3f2f1;
+}
+
+#app.calendar .week-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+#app.calendar .week-nav button {
+  padding: 5px 11px;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+#app.calendar .week-nav strong {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #201f1e;
+}
+
+#app.calendar .calendar-week {
+  display: grid;
+  grid-template-columns: 48px repeat(7, minmax(0, 1fr));
+  border: 1px solid #e1dfdd;
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+  width: 100%;
+}
+
+#app.calendar .hour-column {
+  min-width: 0;
+  background: #faf9f8;
+}
+
+#app.calendar .calendar-day {
+  min-width: 0;
+  border-left: 1px solid #edebe9;
+}
+
+#app.calendar .day-name {
+  height: 36px;
+  padding: 0 4px;
+  border-bottom: 1px solid #e1dfdd;
+  background: #faf9f8;
+  font-weight: 600;
+  font-size: 12.5px;
+  color: #323130;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#app.calendar .calendar-day.is-today .day-name {
+  background: #eff6fc;
+  color: #0f6cbd;
+}
+
+#app.calendar .calendar-day.is-today .day-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #0f6cbd;
+  color: #fff;
+  font-size: 12px;
+}
+
+#app.calendar .calendar-day.is-weekend .day-name {
+  color: #605e5c;
+}
+
+#app.calendar .calendar-day.is-weekend .day-slots {
+  background-color: #fcfbfa;
+}
+
+#app.calendar .hour-label {
+  font-size: 11px;
+  color: #605e5c;
+  text-align: center;
+  padding-top: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+#app.calendar .day-slots {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+#app.calendar .week-event {
+  border-radius: 4px;
+  padding: 2px 5px;
+  font-size: 10.5px;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#app.calendar .week-event strong {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+#app.calendar main.content > h2 {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: #201f1e;
+  margin: 14px 0 8px;
+}
+
+#app.calendar main.content > table {
+  min-width: 0;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #e1dfdd;
+  border-radius: 6px;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  font-size: 13px;
+}
+
+#app.calendar main.content > table th {
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #605e5c;
+  background: #faf9f8;
+  border-bottom: 1px solid #e1dfdd;
+}
+
+#app.calendar main.content > table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #f3f2f1;
+  vertical-align: middle;
+}
+
+#app.calendar main.content > table td:nth-child(2) {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+#app.calendar main.content > table td .pill {
+  margin: 2px 4px 2px 0;
+}
+
+#app.calendar main.content > table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+#app.calendar main.content > table td button {
+  padding: 4px 9px;
+  font-size: 12px;
+  margin: 2px 4px 2px 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 1040px) {
+  #app.calendar .sidebar {
+    width: 162px;
+    padding: 12px 8px;
+  }
+
+  #app.calendar main.content {
+    padding: 12px 14px 16px;
+  }
+
+  #app.calendar .calendar-week {
+    grid-template-columns: 42px repeat(7, minmax(0, 1fr));
+  }
+
+  #app.calendar .day-name {
+    font-size: 11.5px;
+    gap: 3px;
+  }
+
+  #app.calendar .hour-label {
+    font-size: 10px;
+  }
+
+  #app.calendar main.content > table th,
+  #app.calendar main.content > table td {
+    padding: 7px 8px;
+    font-size: 12px;
+  }
+}
+
+/* New event / Edit event / Scheduling Assistant dialog & inline searchable People picker */
+dialog.outmail-event-dialog {
+  width: min(620px, 94vw);
+  border-radius: 8px;
+}
+
+dialog.outmail-event-dialog > form > header {
+  padding: 14px 20px;
+}
+
+dialog.outmail-event-dialog > form > header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+dialog.outmail-event-dialog > form > section {
+  padding: 14px 20px 10px;
+  max-height: 76vh;
+}
+
+dialog.outmail-event-dialog > form > footer {
+  padding: 12px 20px;
+}
+
+dialog.outmail-event-dialog .field {
+  margin-bottom: 11px;
+  font-size: 13px;
+}
+
+dialog.outmail-event-dialog .field input,
+dialog.outmail-event-dialog .field textarea {
+  margin-top: 5px;
+  padding: 7px 10px;
+  border-color: #c8c6c4;
+}
+
+dialog.outmail-event-dialog .field input:focus,
+dialog.outmail-event-dialog .field textarea:focus {
+  border-color: #0f6cbd;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(15, 108, 189, 0.16);
+}
+
+dialog.outmail-event-dialog .formgrid {
+  gap: 12px;
+}
+
+dialog.outmail-event-dialog .formgrid .field {
+  margin-bottom: 11px;
+}
+
+dialog.outmail-event-dialog .event-form textarea {
+  min-height: 68px;
+}
+
+dialog.outmail-event-dialog #event-availability,
+dialog.outmail-event-dialog #check-calendars {
+  padding: 6px 12px;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+/* Searchable people picker */
+.people-picker-field {
+  margin-bottom: 11px;
+  font-size: 13px;
+  color: #444;
+}
+
+.people-picker-label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.people-picker-label {
+  font-size: 13px;
+  color: #444;
+  font-weight: 500;
+}
+
+.people-picker-summary {
+  font-size: 12px;
+  color: #605e5c;
+}
+
+.people-picker {
+  border: 1px solid #c8c6c4;
+  border-radius: 5px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.people-picker:focus-within {
+  border-color: #0f6cbd;
+  box-shadow: 0 0 0 2px rgba(15, 108, 189, 0.16);
+}
+
+.people-picker-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 7px 9px 4px;
+  border-bottom: 1px solid #f3f2f1;
+  background: #faf9f8;
+}
+
+.people-picker-chips:empty {
+  display: none;
+}
+
+.people-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  background: #e8f2fc;
+  color: #0c4a82;
+  border: 1px solid #c7e0f4;
+  border-radius: 999px;
+  padding: 2px 6px 2px 9px;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.people-chip-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.people-chip button {
+  border: 0;
+  background: transparent;
+  color: #0c4a82;
+  padding: 0 3px;
+  font-size: 14px;
+  line-height: 1;
+  border-radius: 50%;
+}
+
+.people-chip button:hover {
+  background: #cfe4fa;
+}
+
+.people-picker-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  border-bottom: 1px solid #edebe9;
+  background: #fff;
+}
+
+.people-picker-search-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  color: #605e5c;
+}
+
+.people-picker-search {
+  display: block;
+  width: 100%;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+  padding: 8px 2px !important;
+  font-size: 13px;
+  background: transparent;
+  color: #242424;
+}
+
+.people-picker-search::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.people-picker-clear {
+  border: 0;
+  background: transparent;
+  color: #605e5c;
+  padding: 2px 6px;
+  font-size: 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.people-picker-clear:hover {
+  background: #f3f2f1;
+  color: #242424;
+}
+
+.people-picker-list {
+  max-height: 114px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #fff;
+}
+
+.people-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #f3f2f1;
+  border-radius: 0;
+  background: #fff;
+  padding: 6px 10px;
+  text-align: left;
+  font-size: 12.5px;
+  color: #242424;
+}
+
+.people-option:last-child {
+  border-bottom: 0;
+}
+
+.people-option:hover {
+  background: #f3f8fd;
+}
+
+.people-option.selected {
+  background: #eff6fc;
+}
+
+.people-option-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  border-radius: 3px;
+  border: 1px solid #8a8886;
+  background: #fff;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.people-option.selected .people-option-check {
+  background: #0f6cbd;
+  border-color: #0f6cbd;
+}
+
+.people-option-main {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+
+.people-option-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+  color: #201f1e;
+}
+
+.people-option-meta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11.5px;
+  color: #605e5c;
+  flex-shrink: 1;
+}
+
+.people-picker-note {
+  padding: 6px 10px;
+  font-size: 11.5px;
+  color: #605e5c;
+  background: #faf9f8;
+  border-top: 1px solid #f3f2f1;
+}
+
+.compose-dialog .recipient-control .chips:empty,
+.compose-dialog .attach-control .file-picker-name {
+  display: none;
+}
+
+.outmail-event-dialog header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.outmail-event-dialog header button {
+  font-size: 20px;
+  line-height: 1;
+  padding: 4px 8px;
+}
+
+.outmail-event-dialog .file-picker {
+  width: fit-content;
+  max-width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.outmail-event-dialog .file-picker-name {
+  flex: 0 1 auto;
+}

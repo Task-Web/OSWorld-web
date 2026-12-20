@@ -1,0 +1,56 @@
+{
+  "L76-26": {
+    "image": "/media/B07C3S61ZZ-original.jpg",
+    "colour": "Black",
+    "source_item_id": "B07C3S61ZZ",
+    "illustrative": true
+  },
+  "L72-26": {
+    "image": "/media/B071HHX6VF.jpg",
+    "colour": "Black",
+    "source_item_id": "B071HHX6VF",
+    "illustrative": true
+  },
+  "L80-26": {
+    "image": "/media/B07FQRJ8BZ.jpg",
+    "colour": "Grey",
+    "source_item_id": "B07FQRJ8BZ",
+    "illustrative": true
+  },
+  "C55-26": {
+    "image": "/media/B07NGS1HTJ-original.jpg",
+    "colour": "See image",
+    "source_item_id": "B07NGS1HTJ",
+    "illustrative": true
+  },
+  "C56-26": {
+    "image": "/media/B0727XS1XC.jpg",
+    "colour": "Light Blue",
+    "source_item_id": "B0727XS1XC",
+    "illustrative": true
+  },
+  "C55-CL": {
+    "image": "/media/B07P6PFFH8.jpg",
+    "colour": "Navy Blue",
+    "source_item_id": "B07P6PFFH8",
+    "illustrative": true
+  },
+  "L77-CL": {
+    "image": "/media/B07PC5TPFR.jpg",
+    "colour": "Black",
+    "source_item_id": "B07PC5TPFR",
+    "illustrative": true
+  },
+  "TR-PACK76": {
+    "image": "/media/B07C3S61ZZ-original.jpg",
+    "colour": "Black",
+    "source_item_id": "B07C3S61ZZ",
+    "illustrative": true
+  },
+  "C55-SF": {
+    "image": "/media/B072JCNWQD.jpg",
+    "colour": "See image",
+    "source_item_id": "B072JCNWQD",
+    "illustrative": true
+  }
+}

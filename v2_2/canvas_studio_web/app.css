@@ -1,0 +1,25 @@
+:root { font: 16px system-ui, sans-serif; color: #2b2c2a; background: #ecece7; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+header, .tools, nav, #palette { display: flex; align-items: center; gap: .65rem; }
+header { min-height: 62px; padding: .7rem 1rem; background: #fdfcf8; border-bottom: 1px solid #d8d7d0; }
+h1 { font-size: 1.08rem; margin: 0 1.25rem 0 0; white-space: nowrap; }
+button { font: inherit; cursor: pointer; color: inherit; background: #fffefa; border: 1px solid #bcbdb4; border-radius: .35rem; padding: .4rem .65rem; }
+button:disabled { opacity: .5; cursor: default; }
+button[aria-pressed="true"], #submit { background: #263f38; color: white; border-color: #263f38; }
+#submit { margin-left: auto; }
+.workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 25vw); }
+main { min-width: 0; }
+.tools { background: #f4f3ed; padding: .65rem; flex-wrap: wrap; }
+.tools label, .tools output, #status { font-size: .85rem; }
+#palette { gap: .15rem; }
+#palette button { padding: 0; border: 0; }
+#palette svg { display: block; width: 22px; height: 24px; }
+input[type="range"] { width: 6rem; accent-color: #263f38; }
+input[type="color"] { height: 2rem; width: 2.5rem; border: 0; background: transparent; }
+.canvas-shell { display: grid; min-height: calc(100vh - 126px); place-items: center; padding: .75rem; }
+canvas { display: block; background: white; max-width: 100%; max-height: calc(100vh - 143px); width: auto; height: auto; touch-action: none; cursor: crosshair; box-shadow: 0 2px 12px #25292540; }
+aside { padding: 1rem; background: #fdfcf8; border-left: 1px solid #d8d7d0; }
+figure { margin: 0 0 1rem; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding-top: .4rem; font-size: .9rem; }

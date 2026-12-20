@@ -1,0 +1,2153 @@
+{
+  "source": "Amazon Berkeley Objects (CC BY 4.0, Amazon.com; see SOURCES.md)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Amazon.com",
+  "source_products": 424,
+  "source_photos": 424,
+  "changes": "Source product photos are retained under CC BY 4.0. Selected luggage listings are fictional near-neighbour adaptations with authored titles, specifications, manufacturers/origins and commerce records; other product source facts are retained. All historical store prices and stock are simulated. Original dataset records remain separately preserved. No real seller or manufacturer endorses the simulation.",
+  "sources": {
+    "B0842DNJZK": {
+      "sha256": "933c91b5f4ae6ea152d7856a61f0322efdd65421ee9058e44e6e1a8313fa24ed",
+      "image_path": "images/small/34/3484b6b2.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B013TGF75O": {
+      "sha256": "b752da19a06cfffcdf19e8871f7a65120e10fb4e4dc7e70a5fe9800eeab9b465",
+      "image_path": "images/small/ff/ffb17a47.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07D48ZFVK": {
+      "sha256": "d6d60423d42f27aae232b3dbd7649cc9795b1a6fa5d28c9b2063076a5f30538a",
+      "image_path": "images/small/7f/7f4514c7.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B076Q8MTX8": {
+      "sha256": "cefbfcc703c9d4e320b8de571f70779687b50264c83a35081ef295eee35c2a73",
+      "image_path": "images/small/13/1333b9a6.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07S96NM3X": {
+      "sha256": "a8ed5675b5c87ce00848bbe58d001b3d49c462be3e7d680bea5714a7b6367ca9",
+      "image_path": "images/small/e4/e4cb338a.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07FRBLJQC": {
+      "sha256": "9b0768afbaab32508023a7915e31c336c56288df9408e655f5c3a924e34e8068",
+      "image_path": "images/small/58/589d2c68.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07S96PZKQ": {
+      "sha256": "2d896f290801ec844ab1ab6a4e6cfd48fa151e9525a73dfabe84ed266c95f445",
+      "image_path": "images/small/ac/ac468e68.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B076QJLCFY": {
+      "sha256": "bd7274669819e8744e601a11b4608af4b0031fec9f1904efb06ca8bc715919ee",
+      "image_path": "images/small/8d/8de474ed.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07FRM1JXK": {
+      "sha256": "25e4478ff329c841a3d1167b1d4887e44a2de5d21dc08ad6ff00976073073719",
+      "image_path": "images/small/f4/f43b6372.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B01HIZEW1C": {
+      "sha256": "7845cb6d067f2548f2d070c9336278f70acb9f2a01e9e148202d338404dc4e2c",
+      "image_path": "images/small/90/907dc253.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B079YQPPW2": {
+      "sha256": "3a184b14a922d3c11f61f2d6053a11d59efc3f1dc8dde474322ee8af7b0c0542",
+      "image_path": "images/small/1f/1fd9d7c0.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07FF2PVGF": {
+      "sha256": "6106b3efd7df5ea9c4083de84125c640b1cf1c9d8d794231622f4db6da5e0a5b",
+      "image_path": "images/small/4b/4bb7adda.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B01J8UBT5C": {
+      "sha256": "029f3b66af411d02d51308a4a5aae689bd96dd5223fdef163aa02640f64a7859",
+      "image_path": "images/small/18/18cb4849.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07FMW6VH8": {
+      "sha256": "3e3e4d17a1b0e05b5c0a15cf671b6d4ca12da4834fcbe43abfda8814317c9257",
+      "image_path": "images/small/35/3543bde7.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B01AIVT5M4": {
+      "sha256": "d788bf6331fc834d424a56d76992d2ffc1e71f8286d9979966cb9f3be8047855",
+      "image_path": "images/small/e3/e39ef2aa.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B079LG18LS": {
+      "sha256": "c9981bdeff00fea370558fdd62eb3f55c423171015eb5299d29a101ee95a0a64",
+      "image_path": "images/small/45/455a08e9.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B079LCH6FX": {
+      "sha256": "2bd96f209e650990d24a6b86abfb981bfce7c59a6b0fff15e0d12949096e8a34",
+      "image_path": "images/small/c9/c9b79e85.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07PGMSL4D": {
+      "sha256": "3b70433d57c2cb1d62ef6c1b0b2966e78a0b262f3e6b020db2fabc71fd9b0549",
+      "image_path": "images/small/d3/d3ebee78.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07D7XKJ1S": {
+      "sha256": "df75a6f8c1d99a8a32b7b6b7c37490bd5cfd53fdc0dd487a9ba7c67adb83352e",
+      "image_path": "images/small/7d/7df3a436.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07QNWT95K": {
+      "sha256": "96264a6f9f7ac3b9d31a845f96287bfcdaac5af519a4cad896c421b1e99e673d",
+      "image_path": "images/small/80/80e9f36b.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07ZZ9PK1K": {
+      "sha256": "bb5246bc877152e2f508e0d8417edfe61601c506c86e513937daf06ee680cef7",
+      "image_path": "images/small/fd/fd9eb360.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07SDGWT6P": {
+      "sha256": "8a69be0c7788558cc4412e462b66b50abdf4b099c8b77118f07f92201ac381ac",
+      "image_path": "images/small/52/527368c2.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07FQWL6BC": {
+      "sha256": "05ee8cb26967c5d73234a415f3c4f22ab44a002fff89630227767f0cf645f4f9",
+      "image_path": "images/small/ac/ac26add5.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07JBYV86Q": {
+      "sha256": "b9ec81579ff84a75ff40dbebd775f08ae4e564b8e020836257ab9154457eff71",
+      "image_path": "images/small/3b/3be4af89.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07SCF14QZ": {
+      "sha256": "7dfe8e1c56185340a4eff4423e045a53f33abb1f90547c5d5fbff3c25b6456c2",
+      "image_path": "images/small/04/04e87af5.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07SCFMLNM": {
+      "sha256": "d59f1341efeb2285d8ab58acca4c0ff1b5a996df605ccb1172de7514c50b8e38",
+      "image_path": "images/small/f3/f3a1b1d6.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07KZJ8ST1": {
+      "sha256": "a17c2554942d90df28d99cde639316fe5ef6ddc9e7de01233fa9aa4845a14315",
+      "image_path": "images/small/70/70414ca6.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07FFXWH7V": {
+      "sha256": "db206500d923b4ba6b38b8835a8b0827b81eae535dfec5e0299d82a1553f6d78",
+      "image_path": "images/small/ac/ac4de0de.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07FFTPYBY": {
+      "sha256": "2f0036fe5f6f22d08eafb8e4f423556c38fca1664a4c5b70ee440ebed19f3fb2",
+      "image_path": "images/small/91/9169e290.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07K1ZGJ78": {
+      "sha256": "173c894b430d1afa1ea175f92f2db2aa8eee563419f71d22d3b0afe7cf3a7fae",
+      "image_path": "images/small/7e/7e7dd874.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07K1YPX9P": {
+      "sha256": "0e705e44e586d713f53d9fdf2c6eeb77fb17a4c5167ad699d9da9e0743f85226",
+      "image_path": "images/small/39/39ff993d.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07CQ13RD5": {
+      "sha256": "f750d533131176e6ddef48fd9a76a0b3d7c38ce9ba4ad0a694d48c554a7e2942",
+      "image_path": "images/small/9f/9f2d75b9.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07X8WBVHJ": {
+      "sha256": "7a7fcbee349917939671281d9480b0b9cc3ba22704a7a5039fcd443c19de61fd",
+      "image_path": "images/small/87/875105ed.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07YX8R7W7": {
+      "sha256": "5228f46bd70076d5f4106df34af4c238ee2cc9b7e61aacc03552a97b0b7f934a",
+      "image_path": "images/small/d3/d332e533.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07X9ZQ38Y": {
+      "sha256": "e4ca5e007a763fa65618697e3a0c54a515ed8b234613951f51476038176c655e",
+      "image_path": "images/small/23/233edc66.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B0835335GK": {
+      "sha256": "84c36b394bfd83754c70dc832464c129ba1e36ccd3435e6458043a9d6ce56581",
+      "image_path": "images/small/66/66b10d1b.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08353X5RB": {
+      "sha256": "5c4c94f7fc8102ac011e6b7e7e7d030aad361ddc441416bf596ca73e4193dae0",
+      "image_path": "images/small/74/744885d0.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B08353CL4T": {
+      "sha256": "1ef1c39618a15cbb302cdc42239c9635034a612759466345ef22273f4cc9ff0d",
+      "image_path": "images/small/1c/1ce74fdc.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B083547PGK": {
+      "sha256": "d4ef432b41c4f2bf6195428b05b0c234dbb794fbdefea5f0285fdcca052a70c4",
+      "image_path": "images/small/73/73d47357.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B083546SD4": {
+      "sha256": "16bfe636a8efef99b969563a3ada0004155082bdd39cdd65a635284d9d6ddd75",
+      "image_path": "images/small/ec/ec5b35c9.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07YWQ683Z": {
+      "sha256": "4aeb7813eb6d10ef753cb5993af2158715c37f35684c23ae1f13d5441bab0fe1",
+      "image_path": "images/small/66/660442e5.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B071LSJ8Z2": {
+      "sha256": "0274de0a9ec4b74d6fcfc8327c2670b08bf120de6f5c34cfc4753b009ff45dfd",
+      "image_path": "images/small/be/bec293ab.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0767VHDHR": {
+      "sha256": "fc6ce335352084fb9eb1b977da6c2729a1ba8cca5ae208f4b7821528a8b5ebe6",
+      "image_path": "images/small/fb/fb2a4e30.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B076BTQ737": {
+      "sha256": "820f84f312883a6bdc864011aefd304c87681f281834d8d742f148364f8465a4",
+      "image_path": "images/small/5f/5fa406cf.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B06XPFNLVC": {
+      "sha256": "cd6b7176604e213c1dcbb586660136ee05dc44ce1d8e5496e02fe177458ecb2f",
+      "image_path": "images/small/bf/bfb6e1ce.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B078TC331S": {
+      "sha256": "a395a4ea8b93cd6f9494e601a9b60479d4f6f86fc9f79c72767cb861b27dc2c6",
+      "image_path": "images/small/25/25dbebc5.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B06WRPK9GH": {
+      "sha256": "ca537d77ff2fab33a85a10099e7791c6155905889e19a0a3187d46ccd8201f75",
+      "image_path": "images/small/98/9827f208.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B0749WPZCT": {
+      "sha256": "089ab4eac2c8294d4425a59c50a774f8d43c98dcb0849f12035e3917882f5918",
+      "image_path": "images/small/af/aff8d453.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B00DUGZFA6": {
+      "sha256": "11b69113a2af598f77d06f6d4abb8e9050af2508057a585381606985341d4843",
+      "image_path": "images/small/25/25d11ad1.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07VZ1RD79": {
+      "sha256": "bdcf91a7d6cfed9cbfdefc00365aa3120cad32d857c856399e7a5a1aa8ad4116",
+      "image_path": "images/small/77/773b678e.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B01KP0P1X0": {
+      "sha256": "af75579e119da6a01e4f3a67ec17c3847eb75307403ccdb2bbfb3883df647e21",
+      "image_path": "images/small/c5/c529ab6e.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B00LU7B8X0": {
+      "sha256": "8b8ec70b7f955222455fe209dba5bfbb627a59d3538ef3475c9af991e194aba0",
+      "image_path": "images/small/f1/f18d61a9.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07HMG2K51": {
+      "sha256": "24464b91c91f66b61b643a8bbde366b3b7ff2b25971a57af292ba9d2a8c12a80",
+      "image_path": "images/small/02/02070037.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B074ZV53RM": {
+      "sha256": "e5cd5caca5bad8f4e1d1062377a17f41436d32812136ab3e8b6c70233a0c0555",
+      "image_path": "images/small/8d/8da4b2c0.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B084THL8Y2": {
+      "sha256": "188c030722fe16441984c022afd0c58ff52ad801a86cf15b8bd878c038aab265",
+      "image_path": "images/small/26/26866532.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07D7Y25MT": {
+      "sha256": "4ec6db064893e73448916aa41b538b57af151f0d41b8364d7fd59c63d853702f",
+      "image_path": "images/small/c1/c19df196.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07WNNWTK8": {
+      "sha256": "fcd652b077b2de597be523dd858836b19b73941a8bdea37b0cd64525f738c1a5",
+      "image_path": "images/small/04/046e2829.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07WNNWTKL": {
+      "sha256": "c3d4044a2354a3e15d8ddc925d3b1a3a32bce20962b0d922468e187dfa856f18",
+      "image_path": "images/small/ab/ab94418f.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07RHT1T6G": {
+      "sha256": "3f33752777b4aa2c2c45b36960c0e86c863f9abfbe3e1d73b4cf94df56e4499d",
+      "image_path": "images/small/08/087d9264.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07WNNY3XR": {
+      "sha256": "9bb5f3034bfdd74078d9c9feae1f3dbb7d7482d27a1f3011dbe00aeab7749a12",
+      "image_path": "images/small/03/035661e8.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07WNNYPZN": {
+      "sha256": "70f59476de707f201be23a70a74b45d710cef350e20bf19eb31310549eb67462",
+      "image_path": "images/small/26/26eab157.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07WSNNWK2": {
+      "sha256": "d678326e355bba09571155b5d853f1e2c88dcbd98fee5e7a09d6f46cef5660e9",
+      "image_path": "images/small/b3/b3bc1b99.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07WSNPCF6": {
+      "sha256": "a15ba68e802c58f0e05eff56abc36a28d8b1dbd496c768d078a5b9e99610f003",
+      "image_path": "images/small/fc/fc64bc19.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07WRHX1W1": {
+      "sha256": "7c505539918e6699b2330452cf4b302e6fef321aa2b40181b7fc2900d22de244",
+      "image_path": "images/small/1c/1c9f7913.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B081HNQQWP": {
+      "sha256": "2ed45d3767e002d341a0501283246be01d081be486e9b891e1f65d683073580f",
+      "image_path": "images/small/cd/cd57f8e1.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B081HLX8ZD": {
+      "sha256": "c7602e19a128ae9754497ef7c4336349e1217e99addcf6f22d78ecf7ab52fa80",
+      "image_path": "images/small/00/004576bd.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07XFWWS3L": {
+      "sha256": "f35fb3f48a94f9fbe56b789ea5f1be2f0e58fef6686c6edcb2eb25fe1416202d",
+      "image_path": "images/small/c8/c80fee10.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B081HMG22G": {
+      "sha256": "fe3abd19e94c3c2bcd7c850685bdecd6dd849f0b8ef7d571157e420cc1a8d008",
+      "image_path": "images/small/e4/e4f9c20d.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07Z432NG6": {
+      "sha256": "e1a1f34ab828811b57b48a112776c814a00499d77507f666a7a0fce6dee93c94",
+      "image_path": "images/small/8f/8f963bf3.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07X9SSSGY": {
+      "sha256": "3f907c9ed6dce35435f5eaf45c54b909d602d7a76e922843f7389c3824907901",
+      "image_path": "images/small/d0/d08d6b86.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B081HMYBDT": {
+      "sha256": "453d98223c552884471f52eb32e9057ad81feb9f0efd2c709a61cda4e1a3a0e0",
+      "image_path": "images/small/b8/b8c5e981.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B0144KKUBA": {
+      "sha256": "3e67e16c8491f5e07a72be8dbff31373176460fdb33e3fe4150f6f6266b755e4",
+      "image_path": "images/small/4c/4c44231e.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07QR7LYMZ": {
+      "sha256": "a9eadfeaebf970c428db33cb1fba8c1a7d56f98d3cfc9d07a9702322f2aca390",
+      "image_path": "images/small/82/826ccd39.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07QTW823P": {
+      "sha256": "c23383def772e134427a0b39c02a0973ea73a26c2e4db5b8651dfd7e2746d057",
+      "image_path": "images/small/2c/2cd4a3c2.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B06W53FBKV": {
+      "sha256": "78f4bc53d5d70dbb8ae8a2fd20c5502dc24c931648e2116b313d6be5d4048a89",
+      "image_path": "images/small/58/580c1990.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B06VTHSQ8Z": {
+      "sha256": "535ef6a7b2c492398d0c9bfd7b02c214ad0392fc3ff912baa441c0f27f32bd0e",
+      "image_path": "images/small/96/9680b7c1.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07BJYZ5CH": {
+      "sha256": "cee713f787897275066cb6cde3cd2802ee355d3a8de92c159490d008530d5651",
+      "image_path": "images/small/71/71db4782.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07VXVCDW1": {
+      "sha256": "021e799706b2a19a934595077a859bbd199defde05612d2255cf7da6656b04e0",
+      "image_path": "images/small/1b/1b2cb2e2.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B086XJGSTD": {
+      "sha256": "60afcafd08e59c74867d467254d9af10de790ef9cfb281b2145217eef83306fe",
+      "image_path": "images/small/1e/1e0debee.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07BK5H4XZ": {
+      "sha256": "5897213f8d86b710c1293a5d8a6a0addd0ac728eaea759a9bea36b774f6cf42a",
+      "image_path": "images/small/ad/ad0429bf.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B082WXZD3V": {
+      "sha256": "7527b5238fe5443caa496a0f9211d5e11de8204d7a78770d0a40ae1550826af6",
+      "image_path": "images/small/5c/5c194754.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B082WYKGNH": {
+      "sha256": "d6dd715068e582888a708ecc8f7b13c6c3f1bf696402482bb1ca48e46ff05aad",
+      "image_path": "images/small/27/2767fe48.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B082WY3M9G": {
+      "sha256": "729c2e62b728d1524ac217fcb9db919c03fe0127781dbd328cc2520c229a1495",
+      "image_path": "images/small/64/645f92bf.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07D7XH2Q9": {
+      "sha256": "e8e25ebf1cee72e84d5e80680217325ed06bec5132e0110cd137c06bbe6d60fe",
+      "image_path": "images/small/27/27785315.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B0753QY8TD": {
+      "sha256": "85825001151bf196527c21916b93ce1ce5df1f59726c3d9c64806b3f40216d84",
+      "image_path": "images/small/bc/bc3f4a72.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B08353VJXN": {
+      "sha256": "d4d31bfe161978886d8bb2ddd9e26da66fe332b44a238795d44b429c02d75f6e",
+      "image_path": "images/small/6e/6e0c4fea.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B08353T2CW": {
+      "sha256": "420ec4c35904034849faf156a95556736a2d86502ce18c534c55ad3c88f2ef3e",
+      "image_path": "images/small/64/6420f3f9.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B081YL1DFS": {
+      "sha256": "940fb0faad3e73191e2ea53913a031bb6bdcfecbe43e96fdc1602cbefc0300d1",
+      "image_path": "images/small/37/37ae3881.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B082SNDHV6": {
+      "sha256": "1561a1f75df9d6d965c7b80437edb35b6eedbc799fc62255a8edb23aa8bdcd48",
+      "image_path": "images/small/52/52f77d15.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B082SNPQJ9": {
+      "sha256": "79b691e6c8ef06a5102d941df4c79c749840e464daca9e25f877ba34fbcdc12e",
+      "image_path": "images/small/0c/0c00642f.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B082SN57R3": {
+      "sha256": "da7f08ab8ff55d6d08e14e0b83564bcea1c54048f458b64caa13930922d01e8f",
+      "image_path": "images/small/8a/8a3b42b6.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07R61RPXS": {
+      "sha256": "a04b4024efcd4c3ae23538f8d22e34435a43a0a6e7e62a5ca0af586ff9bf8e2e",
+      "image_path": "images/small/f6/f67ffe13.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07THHQ2N2": {
+      "sha256": "b9e3057732a7a313b38c5d448d8c3cb97f9ca832e0bbe185d4c398328e3bb0fe",
+      "image_path": "images/small/0c/0c80e66a.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07XDZ8X8G": {
+      "sha256": "746ecb60881bd18ee4be5b1fe6c307e3fad178a86b4341bbdf59eaea2f52410f",
+      "image_path": "images/small/b6/b6bf76ee.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07XDZ95Q8": {
+      "sha256": "cfee6c70abcb1aace3e60c3ed88abe6214c5d8745c67e9ec691da30a52272f4a",
+      "image_path": "images/small/45/45fb240d.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07X9SRX1B": {
+      "sha256": "5d39d95b51d64c836e7087ee24feeb1b253db213fef2331423ec0a1362e75678",
+      "image_path": "images/small/98/98d04dce.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07XDZ95RP": {
+      "sha256": "b121796683c73384f22e41b4ee80a390d5b41585543ad51164dda7c0c54e5012",
+      "image_path": "images/small/c8/c8ebdf4d.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07XGVDW2R": {
+      "sha256": "5e28c42243ed8a71f9c78a34707128c4bc96bf7b244fbf9b8fa3fae89758764c",
+      "image_path": "images/small/b5/b54e9f6a.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07XGV56R2": {
+      "sha256": "7f703aa26549253a21bb053a3e888f0e17e32e2264675ec0ebf7b1b041649f96",
+      "image_path": "images/small/a7/a7e33812.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07XFWWZLW": {
+      "sha256": "df23b0ed44abda66bc6d43a632a638a6cd659ad2a0b3d3671b8fa8d9c1ebcbcb",
+      "image_path": "images/small/41/41c87abf.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07FM56BF9": {
+      "sha256": "48ac58065a960a1bff7070b012a630778a33d9e72af10f05d0a99f71c69c493c",
+      "image_path": "images/small/dc/dc9e3910.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07FJYYDHQ": {
+      "sha256": "4b8d0f9e0066bba394825132ed29673f40d459f32a77b8454d80b06639571357",
+      "image_path": "images/small/49/49903fad.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B08FD67QC2": {
+      "sha256": "e5b6e4978dc521581054183d716d70a7f8a714d89314c203453c0ccea258fc5c",
+      "image_path": "images/small/e2/e25a215f.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07QJ7T4TP": {
+      "sha256": "da855abf5645595f9a86b9b57a5f743985761a8edac3bea1761f6cf42874bbd2",
+      "image_path": "images/small/0c/0ca1a4ab.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07QKTDBTT": {
+      "sha256": "1278da5a20cb9e03f25878d46acebc5b140e6047d9d35915404a6df92679a583",
+      "image_path": "images/small/d2/d2b2232f.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07QFYLZMH": {
+      "sha256": "c66afd848490644d67e9b335b44ccc726fa6f169374fd570fb305b7375c24c83",
+      "image_path": "images/small/ff/ffdf6351.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08249BXHJ": {
+      "sha256": "dbcf84108d84a224d42089e01a7eaa97015160365e470dac0014d9ccd71a639f",
+      "image_path": "images/small/c2/c22ffff5.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B082483VDB": {
+      "sha256": "5aa517ea38b7d11d44b0a978ea49bc7238a7755de734c674fe1d9432e241b860",
+      "image_path": "images/small/4b/4b10ed17.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B077XHXP8P": {
+      "sha256": "ec3ad583274133b033d854b7a9b8935392b39222c4c301a0648e20e8362c0ec8",
+      "image_path": "images/small/05/058aba8a.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07Q3962B4": {
+      "sha256": "c20ea0b4b16d1f7f5a7dfc1749543f2707db275acf6d10752065dae165a21f80",
+      "image_path": "images/small/db/db7169d3.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07VVT9Z3Y": {
+      "sha256": "695543cba4df444143c9cd9de145a6b1bbd7af407b72e68202b0171c0fd83c27",
+      "image_path": "images/small/f5/f5eae3e5.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07Q39629Z": {
+      "sha256": "1b645c4a57a9d8c088b62b26f76eed48ab47ac817b3bb54276fb89cf5acc24fe",
+      "image_path": "images/small/97/975b3f3c.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B082482XZV": {
+      "sha256": "d64b481b835044e46c46ccaf5e238f6199b42906bafec279b4b49767a9715d8c",
+      "image_path": "images/small/c8/c8acbb05.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07RCJ2J77": {
+      "sha256": "a7b744cce816dbe1cdd7e1b8d09412cf0aeb8abec8b0a8178c947164758068a4",
+      "image_path": "images/small/d5/d557ecb0.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07RCYXL7M": {
+      "sha256": "b9ec82caec6c41e544e387eca6dc5ea1bbc6626e092d6103400dbfa41ea24274",
+      "image_path": "images/small/1c/1c1af018.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07FZF4VHT": {
+      "sha256": "7ffe29cbc61a050b8b9c04eb986e5fc80ec44647fea06229f2e736f138dbc000",
+      "image_path": "images/small/a4/a4f567ac.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07DHY32FK": {
+      "sha256": "e728752617458d9f2061cec162172ad775a5ba013d36da8ec577640b609d2f92",
+      "image_path": "images/small/63/63133fce.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07978X2YV": {
+      "sha256": "76ea93689463f48a9eb66490fb55b3dec2bd0037ef2e6049231057ea1e847698",
+      "image_path": "images/small/99/99e24227.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B0797M1FCL": {
+      "sha256": "b595af7c5fd426494748e98eaf855c80f10b29bc0635bb992165ccac0db86179",
+      "image_path": "images/small/0b/0bba32e5.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B0797BJZX4": {
+      "sha256": "02773245287246e508776b67fa4f0eb2078089d4a9b82980e2e946f9f9535677",
+      "image_path": "images/small/d5/d5629ef7.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07978X1MS": {
+      "sha256": "416d74799e979b28fef4f93fcebc3ba82d96935fc0935effb5cb1de6f5261f47",
+      "image_path": "images/small/14/14ca1b00.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07Y73JXBP": {
+      "sha256": "cd0adcd508ddc68d0d4c9ba4ddd21ea4ab0ceab36d46648985746428d5d81edb",
+      "image_path": "images/small/a2/a2d4b9b5.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08B3SWKHH": {
+      "sha256": "0e5b6110553ad0c4ac5f4aba4d19b554f695e11dc1e94f092bb93edf78ba09da",
+      "image_path": "images/small/2e/2e69414c.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B08B5WMW36": {
+      "sha256": "a6008ed789bc3cf0ae62cc8cbd1beb8d58226284e89be76ceedc1964e95a6d15",
+      "image_path": "images/small/64/646cbec5.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B015N8F5JE": {
+      "sha256": "d606ce52a299d61e998f68aba1a5bd7fae1b143ac81ad6969cba17774a694142",
+      "image_path": "images/small/28/28d48d06.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B015FOMJMW": {
+      "sha256": "4243cd6116941bbebab33bddc26c8e71b3a1ba92d94545d47a0fb0a7d0e4575f",
+      "image_path": "images/small/22/22fd0683.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B015FOMN28": {
+      "sha256": "45cb683f881d728cf934bca39b142defc42f46c797f684e8a33ae0e3dc2f5828",
+      "image_path": "images/small/02/020633e1.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B015N8FPTO": {
+      "sha256": "ca7cfc79b3d1307299f066bdc1e6c1bb18f83a28ecdeed042ac02d2a52182501",
+      "image_path": "images/small/47/4703045b.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B0843RZKYC": {
+      "sha256": "a189aac04bc10dd61d1512030791df370cf04472598b4798f6630191f9e872ad",
+      "image_path": "images/small/86/86d4f61b.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08438QC58": {
+      "sha256": "0f34b3aab30ebf2a46c05ffe7804fda1c5e48c2a8553b8b0666bfeccdfcf9022",
+      "image_path": "images/small/32/3212ba54.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07P37L9Y3": {
+      "sha256": "fadf8a6fe4509b81c51ed694ececbef2f38bf5c4d6abc8e1d49778195595911f",
+      "image_path": "images/small/ad/ad22fd9c.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08CVB2ZJB": {
+      "sha256": "2be612ab12b77070aee42757a061960603afe34a5d79d4eccf13a643d0e651ed",
+      "image_path": "images/small/c0/c0c91594.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B08CRKTCNC": {
+      "sha256": "f88d7a4273ab38c982a15a04beaee814087f8730fc65cb0637c6709fb1c5d0eb",
+      "image_path": "images/small/4d/4db297d7.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08CVBLJQL": {
+      "sha256": "616131df4b4e65d6b49d1714d7f16b8fb7e33a9070b20fc7e0475658adeb4c02",
+      "image_path": "images/small/57/574397a7.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07X7WJ3Q5": {
+      "sha256": "0b48e3bbbccf73cd4236b7d3cfffceb7719c3db18f3c542f2d4366192c089e44",
+      "image_path": "images/small/77/770b2dcf.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B01MQ5NXPV": {
+      "sha256": "cc8d7315bc3d5f0e1658ef2447edfd26012a28568b5f5ad3e355f4d745ace63a",
+      "image_path": "images/small/67/67b8177f.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B01M4OSZ2B": {
+      "sha256": "16f99a51f6902b1024c1f6960bebac2ebe1a59eeb7817a3baf819ebcef715847",
+      "image_path": "images/small/ae/ae67efca.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B01MG624B1": {
+      "sha256": "9301da951ff9c07d8a0931cf629d0ec216f7dbbff962f8ebc62f86685b403a13",
+      "image_path": "images/small/36/36c19735.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07P23WKQC": {
+      "sha256": "196f498e3e1b5cc0b441cfa1b69eb5dc62defcc1f7b11179b21ba0ea0d8968ae",
+      "image_path": "images/small/1a/1a6ab3c8.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07NXW8WH2": {
+      "sha256": "c81bce7afd705e7c7b21bb46047f86d24b144a4e337556145aecea9f79245dc5",
+      "image_path": "images/small/35/35af02d3.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07Z92CZ89": {
+      "sha256": "d8700842ed44bd5ff396c87b2c873ef16f75c7ac99ec7655398e2fb5821ddcaa",
+      "image_path": "images/small/98/980b2f20.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07Y2HPVNH": {
+      "sha256": "d9c224096664e661a9349d6f9e680e880579a01b0e1d480efa3cad4b813f3189",
+      "image_path": "images/small/9f/9fcab500.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07D5QTMC3": {
+      "sha256": "3462bf23eeec070cc7e5a3933a56e1ea7abd6b5d2dcc3a4c6a5207821887b95d",
+      "image_path": "images/small/24/240e2e17.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07D5RZC9F": {
+      "sha256": "cb03ac79f03edd3c57a0c10f3fb3756606d66089fda18256fa40c84d317caad7",
+      "image_path": "images/small/d7/d791c16d.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B0799DR149": {
+      "sha256": "6733457b3fa5040ed5ad1eb2bd91cc63b896570498d1bd99d305652bcd5862a7",
+      "image_path": "images/small/06/0692c4ec.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07DYNF693": {
+      "sha256": "af85a84a84ccd0689782bfe39c744ec8e738b60d9d5faa940ab07a32a4618b02",
+      "image_path": "images/small/0c/0ce59b94.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0799B5H2J": {
+      "sha256": "267cb22a5478157cb46b3558a56f9b3295acd5470d8836d48cac1af21d3b69b9",
+      "image_path": "images/small/e1/e184a4c9.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07ZXPWZRS": {
+      "sha256": "53728efd71769dcfd9b43dda2cc96f2fcc2a15e63c0c9bee763363b78b8ef9f5",
+      "image_path": "images/small/97/97d9fc1e.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07WDZZWJZ": {
+      "sha256": "95398b3c4d056187a55a4de9880d9b73c5d21b0a2e4bf251367e27e2be7d443c",
+      "image_path": "images/small/ab/ab730d60.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B013R3OHVE": {
+      "sha256": "8d37441d4090c4facfc70a09a78d1c602cb7e8c16ac340f1f829613552b667e6",
+      "image_path": "images/small/6d/6d85ddf0.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B013R3QFXW": {
+      "sha256": "a1889f27aeadcfa1877fb3c7a64a70d1b2b352651239ec95af906619a97bea70",
+      "image_path": "images/small/87/87523070.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B01B4JAMYO": {
+      "sha256": "f71cd5116d7be48063c4107b67b290af23780314f7c897fb05e6854b09b40f18",
+      "image_path": "images/small/47/473ef5b1.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08BR7ZYYV": {
+      "sha256": "a3c162c37f66e687b5f232b8072b02456885787b5f71202e1cc12b77b04e7bda",
+      "image_path": "images/small/35/35fc0f73.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08BR7L3KF": {
+      "sha256": "4c96284b5718f1bec3779d2db9170371ed3ea7a41f81aff19d706d129e3622e5",
+      "image_path": "images/small/9f/9f226cb0.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07R7QNFV4": {
+      "sha256": "190edc9b882ba965984e33dcf739e593a3203e391852651982c8c599615abf67",
+      "image_path": "images/small/4a/4ab9d4d3.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B072M9Q1GB": {
+      "sha256": "e85dc337551204ba66b74fd58a3b2260bb9799bb1f740665c7b31567d23ca3aa",
+      "image_path": "images/small/21/21be727b.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B072JPTPN7": {
+      "sha256": "748a25f4f5c2e52aa8e6543d7c02d1c6660d7dc1e012e836edca1083c8047ac2",
+      "image_path": "images/small/16/16de8a1c.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B072R31ZMP": {
+      "sha256": "9d002c21205479fe7c4c180589cef8f102b3f9c47908041d74d68c2a41ef8b80",
+      "image_path": "images/small/e9/e999c951.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B086VT2XTY": {
+      "sha256": "d177e3dc3bf9db0fdbffa60dcb24f676fc771abc28db53aefe95fa744ec63152",
+      "image_path": "images/small/5f/5faa5c79.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B086VT485R": {
+      "sha256": "e15e2770f3863a543c66192d2821412b7b9626f3f5b26a92277ff2fd8d24c48a",
+      "image_path": "images/small/ee/ee17a240.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07KCSXHJQ": {
+      "sha256": "ef4531a987973f913128e14b13255914739c34cb3eca0375d19c579e0e71b659",
+      "image_path": "images/small/dd/dd138668.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07649QSP4": {
+      "sha256": "f91eceed956adf97df1604983a5d84160b98d72d0a6ab11f3eb75e07a5068e53",
+      "image_path": "images/small/a7/a7d33e22.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B0764B2WB3": {
+      "sha256": "19652712090691a15bf200e7c596a8e31c8ff72cfdeb9063ad85163690da1eb8",
+      "image_path": "images/small/7a/7ac39337.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07649QCS7": {
+      "sha256": "263ccb7b340e5ce9f25c1714770096c493d58f884859b3ea54c3e9334955f2b0",
+      "image_path": "images/small/e1/e19a4d8a.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07WNTWGJZ": {
+      "sha256": "9e015bdfc92368710241a183717c482190e5aa446418da2ba75f4e9372d85c73",
+      "image_path": "images/small/4e/4efc03ad.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07WVXVT8F": {
+      "sha256": "43bf97f441d4c8b3f9a3660a89175f4023bd162f2cdbdbd11ac4fbc99122319e",
+      "image_path": "images/small/21/2165828a.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07VS465TL": {
+      "sha256": "21d3e293dd9364cf130371c6458eb0ebead518310d8b2560053a71ccae83472a",
+      "image_path": "images/small/d9/d9f7e475.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07RKLJW68": {
+      "sha256": "81e77b910f9cfe4fde99bc70972d9a26c2c0bd9efe4c3696eacd6e425ce31302",
+      "image_path": "images/small/92/92522b02.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07Q2N63PV": {
+      "sha256": "cc4921e7dd4a0cb67450b0b46d24fbbe46851063dc3a8a1b362659166981b462",
+      "image_path": "images/small/fb/fbb26442.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07YGJVTCK": {
+      "sha256": "c148b34d9067ccae2fe149be3d3a42ff4e960024eef1f98d9b5fb0b49671ae87",
+      "image_path": "images/small/4a/4aa57fd7.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07RFY5M15": {
+      "sha256": "15d60d0673726f8f89fcf7223a1fbea77c0d881e4ef2d6843ce8864a347691f6",
+      "image_path": "images/small/e3/e38697e0.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B00IJSPKQO": {
+      "sha256": "aa154f429b734f14f4a5d238e64a6c2dbd083756f85f58407d99295c22efe423",
+      "image_path": "images/small/c3/c3655b0b.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07D2N1N26": {
+      "sha256": "4416cbef9938ac79f569d40e27a998f07824f058897377e7ea6268dda7c43e49",
+      "image_path": "images/small/be/be58882b.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07Q4VNH46": {
+      "sha256": "020c1f6ab2b85efe533148200477295cee8379942f3040e1a5c60845eeff21dd",
+      "image_path": "images/small/5d/5d0763a8.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07Q74DJ9L": {
+      "sha256": "dd3a287b13d5be77e09235eb19826fd6be4ce500ae57d7cb7330e2959290f805",
+      "image_path": "images/small/ec/ec5d5558.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07FY19MSC": {
+      "sha256": "09a2c9dcf681eb42696a5227724112e48171d70da3c486e8373f2af08fd8b0cb",
+      "image_path": "images/small/48/48b554ac.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07D1KTBLX": {
+      "sha256": "a01fd3137f9d5816c43c4c147ab71617f9b11e0c8fb615efa3c3e99ea282d773",
+      "image_path": "images/small/9e/9e55ce09.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08F5G594R": {
+      "sha256": "3b47b2b94587b90ca70c46219b7b006adad88b2ecfc162728ce798683d950a50",
+      "image_path": "images/small/48/48a10a51.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08F5G9JDX": {
+      "sha256": "2c87eb2eff08bd119e7434312123b19dadb735b519c88cfa679b10acf7be6503",
+      "image_path": "images/small/07/07d95712.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08FDPWWL7": {
+      "sha256": "77baeb89cf157d9e293d70b72308d706107c4ace337562ec7ed907611f4c1159",
+      "image_path": "images/small/93/935759d4.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08FDPV419": {
+      "sha256": "b9c0bacd4cf4eaa862cedddf97dabf6b8ae2ff4e74d206d03ebadcaccfaa6617",
+      "image_path": "images/small/7e/7ec3a3ed.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B082KMBW7N": {
+      "sha256": "322f569a17d8748640e247721a22d593f61bcc79509fa69653f7b9e6b3f51453",
+      "image_path": "images/small/a0/a00661f7.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B082KNRCMX": {
+      "sha256": "d53a0493ee9278a5e0195ba5c692da729a583786f202926cc012c8b2a92835ae",
+      "image_path": "images/small/d0/d0088903.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07ZR2K29X": {
+      "sha256": "da7a8deba4089b09dd5432d677d2b0239a71d0293b28c016dd1908ded6b76885",
+      "image_path": "images/small/c0/c0c3c1e4.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07ZR2RD8X": {
+      "sha256": "9b36459181e08c7a9587a0a90f864db6b4e2e14ccc2fb0f4044d229274cd691c",
+      "image_path": "images/small/33/33092bce.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07P23YJ64": {
+      "sha256": "0fc9a65b455383be9634e8203825d1fdc0e7db025adca851a7fc893863d5f23e",
+      "image_path": "images/small/01/016beb43.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07ZR2QPCV": {
+      "sha256": "6e3a5e23cecad16e4d7d8e3bd2fdd4645121e7c0ec1eb60952a4bdc0c709cb10",
+      "image_path": "images/small/62/62c9e92e.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0876G1N2X": {
+      "sha256": "e4e26f8b0679ff77d90319bc3a52d1fa447ffe8bca6f8417a6bd83aede88d6d9",
+      "image_path": "images/small/88/88bbdcb8.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07B8DQH76": {
+      "sha256": "6810eb4ec6f29da35ca18403fa98ddc4b9be0d528c3d9b30d07e25590fbd18f8",
+      "image_path": "images/small/92/9244c95d.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B079JC76N5": {
+      "sha256": "9fb48d757adc149bc2316d4fdf41247802e9655672f230e7382a46bb23f6a5c4",
+      "image_path": "images/small/90/90f5da39.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B079J7RG4W": {
+      "sha256": "c721db86c79d6ceccd5214c48b60fe17beb315cf8c3367f8bfdeb04ac145debc",
+      "image_path": "images/small/6f/6fdd55ab.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08DKTLDTQ": {
+      "sha256": "0e8c1c5e93d39ff798e47c1149f24720ea9dde652b72ba3bf190d251cc6eee3f",
+      "image_path": "images/small/b6/b633c0a4.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B01DOONSAW": {
+      "sha256": "a3614e5e966fce64efffa3d64d4d2c84be39a198282ccabee252f5d49253d837",
+      "image_path": "images/small/4e/4ef01500.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07XZK5XB9": {
+      "sha256": "9d770294fdb06d5fa2f4ff1d74b4d8355ea23a8ab898369e4f01119802bc1a0e",
+      "image_path": "images/small/c2/c2731b9e.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07BHFLJGV": {
+      "sha256": "e3bdb46c536ab0eae9a86c8e3fef846e43cdfbf8b94bda6a7b8d9c565d6885a9",
+      "image_path": "images/small/88/881a9b92.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07K716LPN": {
+      "sha256": "d5b9c881637712d37cafeef3cd4ece2bb91478c1e9053234611e9378d191f3b9",
+      "image_path": "images/small/3b/3bfaabb8.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08B63GQNN": {
+      "sha256": "c1a1bf2d8aa8538c06cfdd753ad10c8fd0151f09f79aaeb4d8bd1d44d3f13496",
+      "image_path": "images/small/61/619d12db.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07XM6JC2Q": {
+      "sha256": "49a8aed66cd0fa69f2f6a3eb112474407d0cddc7fe86c5296696d5e5e4a8fb59",
+      "image_path": "images/small/0d/0d525a38.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07ZYWX74D": {
+      "sha256": "8e7963fa03111f25ed9866c29380339f33d83a5d01e8dc8fc1511d260a487810",
+      "image_path": "images/small/01/01be471c.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07YQFHVJF": {
+      "sha256": "b25b71106a0aa9881391766d79dfc015eab1877697294d7d4eb7e846f6fa36d3",
+      "image_path": "images/small/b7/b748d61e.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07YQFSXZV": {
+      "sha256": "3325f9230f1f50b437db2765a6e494eb44c25a8479b48bd898d7b734378e8485",
+      "image_path": "images/small/eb/eb93f24d.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B0746JRX84": {
+      "sha256": "ec24a760d70105349868e4253ae328e019636ee98b034defc32f870c8c714260",
+      "image_path": "images/small/0a/0ae194cf.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B0746MWPFM": {
+      "sha256": "b1e8d795db6f9872f103a45c5c58c63fb82f627407857d9f185c7af4b4ef517f",
+      "image_path": "images/small/cc/cc944533.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B0746MMVZ3": {
+      "sha256": "c9d02c751215288318c814a90a09a6f74dcca3f219ebedcf4e70f4effaffaa76",
+      "image_path": "images/small/42/4250bae5.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B074KR6186": {
+      "sha256": "bb66f16dd9334bdafe17c26941d529576ebdbf01bb200fd977bde7a787defcb7",
+      "image_path": "images/small/93/9327510f.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B074KRWQ8Y": {
+      "sha256": "bdf32bbf7efc072f2e7c705ac211660d2f62af9bac69508f1db5afbfe8481f8e",
+      "image_path": "images/small/2b/2b0e3a15.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B074KPGTB1": {
+      "sha256": "d4bab63fb507343797cf10a1c827749c56b58ecc025787556c941985f27be33b",
+      "image_path": "images/small/77/77d6bd98.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B0824HNK6Z": {
+      "sha256": "a7faa1f1a852fb18d7f1017fbfae571a2f018095932950a7e7d33c8597d49188",
+      "image_path": "images/small/ee/ee288f45.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B06XC27L5S": {
+      "sha256": "3c31933bff3ba36a01b1ead1f24d37ef32a36b1a545312a7598f22062998ef4d",
+      "image_path": "images/small/76/76629992.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B06X6JYHDB": {
+      "sha256": "6b1942079f9f8d2b8fe1e44d57f0a98b9a8b08d23b0d5aee28432140e8cca858",
+      "image_path": "images/small/a5/a52d33a7.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B06X9B937F": {
+      "sha256": "75e09e6b9198377674961f557d202e35f1eb3da150328404f368d9b631877165",
+      "image_path": "images/small/a8/a84f6f35.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B071XMMLY2": {
+      "sha256": "7af913e84296f7800846baa03ed7506ce5545b00724dc1253d23a67028d07d17",
+      "image_path": "images/small/9f/9fc472a8.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B082PLCXLP": {
+      "sha256": "eed86281f95b32b83006540d99ee7daeb0dd85e7b6ebf96c266951a1f00ca957",
+      "image_path": "images/small/70/703e29c9.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08GDH4FKQ": {
+      "sha256": "928805893f4bc2fd2a42272e902b9e521aec7ccf017b022126842933d69b44c9",
+      "image_path": "images/small/30/30a766c6.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07PJ7QGWJ": {
+      "sha256": "baae09825bed6734f5786639d7c3ff1681ab808d13a607d418f90bd57327ce4c",
+      "image_path": "images/small/80/80be2fb6.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07PJ7P2WB": {
+      "sha256": "dabbf898a396ebe7ed358a4d5eb20750aa15c1648ea98a84de0436a4cfb94061",
+      "image_path": "images/small/b1/b1347052.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B071H41V7M": {
+      "sha256": "e9e2bcbed6a62f35bc515c10a538df38546b1bdd6a8a3be7a2aa92b59ebb1726",
+      "image_path": "images/small/92/926a3d72.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B071H42WXN": {
+      "sha256": "8fa38c332f6e8bd8e1945500eab45cb923e66c2458167ecdf0ee6ca44f2a54ef",
+      "image_path": "images/small/ce/ce7a7589.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B071KPT19P": {
+      "sha256": "7fe9d7c04c598f6989d6d958949ca5a524cecb5ebd7f40f2e81cc57e567145d6",
+      "image_path": "images/small/9a/9aac2742.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07222KLXN": {
+      "sha256": "f11cc988af4dd0bd5a999a3b6255d834659e6f8839780eb50add4903376aba38",
+      "image_path": "images/small/40/402f56ae.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B072KWH977": {
+      "sha256": "f8acfd944f08aed6ccc82b6e7e235b665bf84df7349e00262d1f4b599b2201bc",
+      "image_path": "images/small/50/50b9506c.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07BRZN8BR": {
+      "sha256": "dc59ece368af374f4175de05378064d0ac772ebddccbe3cf0b089a385431c11c",
+      "image_path": "images/small/69/694c9d35.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07CMJJGGJ": {
+      "sha256": "d025f4b3ecb29e84d59cb034e8ec153102fc22f270235b98da4a970883544d5c",
+      "image_path": "images/small/d9/d9094c7d.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07CKWPBNH": {
+      "sha256": "1f04886cc3360c0d0f04f1952c09f3ce05c14e7c4341cae0fea7ebb2aac97e59",
+      "image_path": "images/small/a5/a5d35765.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08C3S5SNC": {
+      "sha256": "46db21a07a01459b5984cc5f0b3471bbc4d33d2b11aded2ec685d5076eb5bbd0",
+      "image_path": "images/small/e3/e37287d2.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08C3SDKZ1": {
+      "sha256": "705323e152d185f0144de7afdd7ec9abc8899cbbece15f283b931347e3f4751b",
+      "image_path": "images/small/65/65456d11.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B073S3R169": {
+      "sha256": "9c7e6190730379f7e38d75988e007274851dc0e76c493d8881ec795067ac658e",
+      "image_path": "images/small/33/339f3eb5.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07MVZGJWK": {
+      "sha256": "ea945c40e257fa662c51b0b70ed807117e04211fda3c2cf354819df5ac104c42",
+      "image_path": "images/small/a0/a0567bd1.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07MVZ7Q24": {
+      "sha256": "0b7367e57c560a08f0eaf74db3a0521784da41dac78c497167a7dd13e384e01e",
+      "image_path": "images/small/ec/ecda41f9.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07MJHW5RP": {
+      "sha256": "5e67cc0544032867180e7a7e5cf73991d0aae35b72dc3acf4fe4226deb6239df",
+      "image_path": "images/small/ae/ae6601e1.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B076RB2BML": {
+      "sha256": "906918bc99b8682f9287f9a7425b2b1f5972e76344d150d572850d561448c14b",
+      "image_path": "images/small/d2/d225b0ff.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B076RJJHYX": {
+      "sha256": "6819cfbb712f25bce3c26ecbb55a5bf5ee434883a69de602f87bc4ae1be4c13f",
+      "image_path": "images/small/11/11b4736a.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B076ZVQ1P3": {
+      "sha256": "91a6441087dc5242df6f8cd256375bf610f78851172a0ae1c6e64ac72951a8b2",
+      "image_path": "images/small/99/99ab3bf3.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07J5NFXS7": {
+      "sha256": "571d77b4ba7912e25177abbe0a9da0375fe05445aead6166c063456c1c874012",
+      "image_path": "images/small/b3/b3765e4a.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B06X9VBS38": {
+      "sha256": "578940a6cac6ac8603cfe9a946d02609224b939520f28d61390f6e729f0bd64b",
+      "image_path": "images/small/0c/0c43956f.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B06XC22L2V": {
+      "sha256": "3f1f75432d2e788f32475aed2a14076fa9f738b6a9c3fe06ca031e35ad67a926",
+      "image_path": "images/small/9d/9d72c834.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B06XPGMNP4": {
+      "sha256": "96e1ab3922bd3dfd74c9f3a7c6ee039d6d4c2d9ebcc95916114714b278eabcc4",
+      "image_path": "images/small/17/17910512.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B082483CN3": {
+      "sha256": "c7269445ce5b1ac295a1e03e8d3ab55f089130e15815832e9fe1375efd3ea393",
+      "image_path": "images/small/b7/b7ef69b1.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07FQVR8NR": {
+      "sha256": "8f7184cb4141302ce2519e46db51d52fff47f54627f2afe00e68ce25f342dca2",
+      "image_path": "images/small/d5/d51d8d1c.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07FSBXFPG": {
+      "sha256": "e9c4c80d1f698a2fd2375b6454c2abc61e91c7ee99cb00de57ca950c9446b296",
+      "image_path": "images/small/fd/fdc48ff7.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B082PNBG88": {
+      "sha256": "d8e021d0f223f669a15f49f6c760074e0cede344a1c17061370e4f7402a72958",
+      "image_path": "images/small/38/383f32de.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B0793CP2NX": {
+      "sha256": "33c4f8d84fa5f8fee84c687ac769fdd21341e8bd44b4b5184545b38d5215ee76",
+      "image_path": "images/small/58/5896046f.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08BH74M9N": {
+      "sha256": "f5b207c83b267f0d765a3f141ddf8d8541fee1fe97dc04f7d7620a581f254c8b",
+      "image_path": "images/small/0d/0d7b3fd4.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07Q8QK19L": {
+      "sha256": "cbb6f806320bab1decc1d450d552cb5d6111088d71376569c8725ad72056d59a",
+      "image_path": "images/small/0a/0ac1920d.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B083C668VM": {
+      "sha256": "6c11738ee4824fcbf526343ddca084d8e0dcd1b18c348f392fd6db485683cf5c",
+      "image_path": "images/small/41/41f04328.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B083C68M2C": {
+      "sha256": "7371adfc4e7be4473fbe4448e9195916c98dd568b10d68807a36687a0369b37a",
+      "image_path": "images/small/9c/9ce354ca.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07MY2RLHV": {
+      "sha256": "e9c799583fd428be94b5d37e33edf35e26194498e0622d475ff5753128b5feb8",
+      "image_path": "images/small/f7/f74a4270.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B01MSE5FSH": {
+      "sha256": "29b10c3ceb947a26523c67af93b4f4eeb314aa74a3dbdff721b3e9e96046e363",
+      "image_path": "images/small/8c/8c2995f7.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07RDQJCX1": {
+      "sha256": "111a096745bdcd36b11483d9e436ea81ba1922a2cb52221752e0fb6efb4a9d1d",
+      "image_path": "images/small/b1/b1018926.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07RDQJ417": {
+      "sha256": "d3b71d65bf478046138bd9501e5b2e72192fedeca57e5dc28f45a9d473cf5cf2",
+      "image_path": "images/small/6a/6a633bc7.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07R6QVY61": {
+      "sha256": "4206785a706a73ff1204699486286555868a12f30e775bbaabadf791d10c57c3",
+      "image_path": "images/small/62/62d5d5fe.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07R8YJ244": {
+      "sha256": "a8abf38c126b53d05cbd43ee5071bd6badb57925abb9247133cc717c8e3a4f0a",
+      "image_path": "images/small/02/02b782e6.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07R6QVLP4": {
+      "sha256": "43fe7a9eafc91f4002a7a2fb40ceedd201ad58fdfdf857905674b6c9e8151741",
+      "image_path": "images/small/0b/0b13da52.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07R6QVYBL": {
+      "sha256": "a5a296ec2465db1f001ca7d4946f286b6537cd495a52b4315a12c33178c006e7",
+      "image_path": "images/small/3d/3d881df4.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07RP8W8GV": {
+      "sha256": "f0d916816f6f1ef1afb6d9bc1fb1000eedb41200f1b5ff129fe5190919797122",
+      "image_path": "images/small/d4/d4ddb820.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07RRBQKFJ": {
+      "sha256": "549e1eac55c482e648c5b857bbe6b097a741506de18b469b167c633916e24f3e",
+      "image_path": "images/small/c8/c823edba.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B075YXSN4Y": {
+      "sha256": "a9e14328ffc68714e15fef47f1312e184b547394bab39e82f4a55a24ca7d7540",
+      "image_path": "images/small/68/68a9bbf6.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B074DZFDHS": {
+      "sha256": "3f4ec44e55278d64d548e63f5b09ccf0c77c89476e58c7b713703e301a10a209",
+      "image_path": "images/small/a3/a3d6a743.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B072V71HLN": {
+      "sha256": "03f7c45d5242b53844de43032f2e2a59c64a200ef56dd59f5deb7ae9ecfe4024",
+      "image_path": "images/small/1f/1f5f5b97.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B072V7ZY23": {
+      "sha256": "11a5b9e91074671386b8af85b5278f8f0df3491102d3b7e004b49b12390dfcc7",
+      "image_path": "images/small/c7/c7c81ce6.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07G347KQR": {
+      "sha256": "497550e65367e08895baadc21472e09506e23382023e7bdef252ba9673182d2c",
+      "image_path": "images/small/1a/1a23da71.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B082PMRGHY": {
+      "sha256": "6e0e5acea165e96f53215fb58c4d600c9ff368d6bf0e22018be78cb1e22fa978",
+      "image_path": "images/small/48/48d9d8ae.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07PNRK1QB": {
+      "sha256": "407f4d2dbc1f3a062f3a139c55a282b02261e738b954146232ef7ebb0d8f246d",
+      "image_path": "images/small/49/49f4be7d.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07NQ3WWHT": {
+      "sha256": "e0904d3e067893971c9c9fa14bbcd689a849c5f3bdfb6061a82ccefae62fd238",
+      "image_path": "images/small/05/051b1105.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B01MUCUDVT": {
+      "sha256": "2875836662e818e8e7a1eb930469d3b7216b2e67f0e9e08e689d6ffdb2d07668",
+      "image_path": "images/small/43/430a7ea1.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B089HFH6M6": {
+      "sha256": "72cd3b0c7b9f3b81599fdf96e6afb6a71a4376a5e62004071a1127e3422a0a14",
+      "image_path": "images/small/bb/bb0310dc.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B089HFMGBF": {
+      "sha256": "fafc2f0710f6b8fc8f5bdd5b84d977d4b13d9a0be4148882458cee937d145785",
+      "image_path": "images/small/47/479d2a69.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B0883M83J1": {
+      "sha256": "4d2fd963751adf9e3e80f5fec78e88bac9a578e5946a7c803ea01ada0e859251",
+      "image_path": "images/small/f5/f5f48730.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B0883LY6QZ": {
+      "sha256": "3072ab92aceb15f99fe357efd9c123c81f3745c8391b92b5a3d31430dc6e1d09",
+      "image_path": "images/small/3c/3cbeeaa1.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B084MZ4HYV": {
+      "sha256": "3db3d87934672dcf5ac90f4e40b9ecdaa6b2e54ba589be7305011e897a565415",
+      "image_path": "images/small/12/120249ec.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B084MZ2LQ4": {
+      "sha256": "fe3b15f078ffd5be110abd29ff796ab1223c96434a0d734710dffda9f4b553cb",
+      "image_path": "images/small/c1/c13979b9.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07XLMDCN3": {
+      "sha256": "4867e45ca577a9c262c0b4e2db441d3bf7703ba6de89b203f8f8e94b3bb67237",
+      "image_path": "images/small/6d/6de3f514.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07R58Y1NJ": {
+      "sha256": "1109ce03593eff7132a4c98f6f7964c2b5b4224c7a1c86f80ca56f85abb5631c",
+      "image_path": "images/small/97/97552694.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07R67PCYR": {
+      "sha256": "51c210b665e6e749ab1582e2340d79678c4c1cc9cf029561f1ed10a731b1dcae",
+      "image_path": "images/small/a6/a635e014.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07WDRF11L": {
+      "sha256": "ef60f6715e36c92cd8d6e7091f37134854eaa8e338ecdd9b4b9f55b631f450c8",
+      "image_path": "images/small/3b/3bbf5ac4.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07WK4HNMF": {
+      "sha256": "af5b84be74dc193ff371647fc5278bc8d5b8971b43338875e7b5d35b9cfff437",
+      "image_path": "images/small/17/17bff08c.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07X9S3D7X": {
+      "sha256": "177a446913eed47b75143c61eddaf33213d39a6b43ad831c43860948afc9143e",
+      "image_path": "images/small/3f/3ff25f1e.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07X8NDNSM": {
+      "sha256": "475585ebfc736851e15524393124851d81a62e3b0a68b36da6c8fd4fa009c679",
+      "image_path": "images/small/b5/b56a4f62.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07YFGN2D4": {
+      "sha256": "aaa98af3f4b13d55919dd08f7488686f620e53312af737d778d306bcec1604a1",
+      "image_path": "images/small/4b/4bd03122.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07YFGRYFF": {
+      "sha256": "e084ed5c1daa79200de26977d3302688c0b92c6928923e392d1b935761f7f82c",
+      "image_path": "images/small/4b/4b005ffc.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B089BNN7W9": {
+      "sha256": "9e76f0b467f1c9ba8dec3d7076a9240041c20f3caf0eadcbfe8ba44d84c492bb",
+      "image_path": "images/small/36/3664afee.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B08BVN6V3V": {
+      "sha256": "7971b0182807b71e8169c2d964b3c66ff59e6812441af9e8e3376a7a3a62994b",
+      "image_path": "images/small/10/10471c1e.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07D451LZZ": {
+      "sha256": "986f2601bc78b1ed0440e42949db1005e6ee92595717d871ce70508d068ff8e0",
+      "image_path": "images/small/d2/d29fb8b2.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07X8X523C": {
+      "sha256": "6bd99ed1e2fcb037742b68fa4b206bcacaac9e5233bcb5b20fc81aa97d7c3e19",
+      "image_path": "images/small/3a/3a8cea81.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07XB1FNFT": {
+      "sha256": "1254a7593a48449abbd989e04321509efef9f6a17cb23e4091dc441f805d3609",
+      "image_path": "images/small/d3/d3444d4a.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B010S64EG6": {
+      "sha256": "0296b2c8458fb2a2e9b7d5139992a9df86f59caefe27c5de3423fb119725a781",
+      "image_path": "images/small/10/108a9e8a.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B010S5S9XG": {
+      "sha256": "ca92c34d66fef01abfa141ff7af4069df3a2da6ee79e8329320761e428fc4844",
+      "image_path": "images/small/d6/d6864e4c.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B01618W0UW": {
+      "sha256": "589dc36c459bfbc0b271bb1d82760b6148224c25274f0d3dddd48d4ced191b8b",
+      "image_path": "images/small/e8/e8ea7d87.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07XTZ3L42": {
+      "sha256": "5e8d47ac893b28db048ac42ac50764ab5af3a7b8083b80b52e52e557f46aea75",
+      "image_path": "images/small/e7/e7c98f76.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07XTZ3L47": {
+      "sha256": "c7113f75495b3b2ce5e61b3ca5c989d1cb51240470a6042469ac41cecbc9e94c",
+      "image_path": "images/small/e1/e15ccc9e.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07HH619P3": {
+      "sha256": "2574891fb90dfdb1fd305032952698b1fb7946441c87f5d6d8163e3ccade0e34",
+      "image_path": "images/small/9e/9ef3dfd9.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B086T3YV1Y": {
+      "sha256": "e65ebf1e63b166177fb8f91ca1008a7218b9b16940ba0e469ce7adbe7ea03827",
+      "image_path": "images/small/f2/f2d1f8ef.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B086T3ZSGK": {
+      "sha256": "307f87b3dbb9125df70234aa7dd32267256f256b87e86c3bed82c6051bf44a8b",
+      "image_path": "images/small/71/71f4264d.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0843Y5HFB": {
+      "sha256": "15f5974d54f851d6253ba915d99f8d76d74f543994dd137c61f52574347b02ad",
+      "image_path": "images/small/64/64251636.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0843Y5FBM": {
+      "sha256": "a54d9533813b17fc802c4dec9c025febe9257f4b9a812ea369fbd9e45c0942cd",
+      "image_path": "images/small/45/4569045a.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B082B5GRYL": {
+      "sha256": "1ae227dff6890d45299ffea18de139945f1f591792baf41c63c32f85fc8381dc",
+      "image_path": "images/small/18/184979a0.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B082B4QV8K": {
+      "sha256": "0f9a11b7dfc1f4b9b4aaffed2a281d0635d795db1f83682cc9f781f05e58a5a0",
+      "image_path": "images/small/ef/efdc5944.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B071JM2MS2": {
+      "sha256": "041fb91e9050f08c31edae4974f25fd809b71160cffd29ab99e315e8dca97874",
+      "image_path": "images/small/a7/a7bd618f.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B072MFFTLX": {
+      "sha256": "dd856f630f7b2eb839ccb59680512afde5c9cf9158556c47bf8acfcd2e312d4b",
+      "image_path": "images/small/34/34f678d4.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B071JM2QL7": {
+      "sha256": "a6e85e702b8a3a9aea4cd3cfb98f7b27b50328850c1f4a81f9d38e350ea58cc7",
+      "image_path": "images/small/32/32800bc1.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B071G16W12": {
+      "sha256": "138626850e263c18ad78fc59d74314f63033b3572d6b9dd04ac06ccb1564b428",
+      "image_path": "images/small/1b/1b11bede.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B0794P473N": {
+      "sha256": "eeee772e119874597d18293c8496bdc15b7d3f4e4ac62c795767ee600ccd4eb1",
+      "image_path": "images/small/61/610ee9fe.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07CKWTHMD": {
+      "sha256": "b47391728513123ec3430ca754183deb4c762b91487ab13f187497cdfe417c9d",
+      "image_path": "images/small/c8/c8c4a539.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0142RWEVE": {
+      "sha256": "fb7ffced0062b6b90643fe45cc3addc2cd35001dc897cc45f043f07cdf1418ec",
+      "image_path": "images/small/81/8164d9d6.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0142RWSQ0": {
+      "sha256": "b480059afabcb74a25da1c3029fe20260f0e3645efc82b608dda67fcd0108374",
+      "image_path": "images/small/ca/cab9bbed.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B08CHWLNHF": {
+      "sha256": "42cbaa4e9639f7e8074c2459e26a500159585b6dfaa7039132ae11e7c116dd81",
+      "image_path": "images/small/32/320e3268.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B08CHVFQXZ": {
+      "sha256": "55b706187b603f39b00abc6e23930d8bc6632a3ad5fa6fc8d0eeda0a5221ebbc",
+      "image_path": "images/small/65/658a9f84.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07XSMDLC2": {
+      "sha256": "18db2eba656fee40017e7f27701ef62ba0008f12046ae26f95128cf43382cab0",
+      "image_path": "images/small/83/831f1b93.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07XSKMTM3": {
+      "sha256": "9953a071a1bbaead9dbbc003f7a55b16f54f6337b98fade1f8435d02e5759d95",
+      "image_path": "images/small/68/685f2f28.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07TFP9QDJ": {
+      "sha256": "e9716f0eb6da44c07ccc3975b66b513a7af210e3377f45098da6730c4c287e98",
+      "image_path": "images/small/32/32b4150f.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07T9D12YZ": {
+      "sha256": "23a156bee12e35dff782506047d94d232bc910e2d0f3fcbc609016da5a911477",
+      "image_path": "images/small/98/989fbe08.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B075QCWGJD": {
+      "sha256": "f6a7822435aea43f1135688d28c49dbddfeab69ff8b0bf169a101e0c59ce6e83",
+      "image_path": "images/small/a7/a780d49f.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07ZFQ3Z5K": {
+      "sha256": "bfc13e6a8056ccae0778ae9d48b8e41b128618739cafa653416df61e2f96930a",
+      "image_path": "images/small/49/49f11f90.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07ZFPY6YD": {
+      "sha256": "8e3be4b0497a591b636add63745d72ed7a76cab6f89aa136cc741a535721b987",
+      "image_path": "images/small/ba/ba36cd73.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07L91GV36": {
+      "sha256": "0c26e24a5725c9de765d6c1dfbacf3025c0a1bbd95fdeb11fe0b90a8f95c1f62",
+      "image_path": "images/small/32/328adddf.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07L8RQ3QT": {
+      "sha256": "e039fefae04d5c9f05290dc19ec85c1bb7a95ca6892d42ad5d9627430515c821",
+      "image_path": "images/small/64/64f8f883.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B075QD1GB3": {
+      "sha256": "7a31b7680a00f447437ce6d9b6f9f0898bf524cf14f73d2bd3d6e863bfd925bf",
+      "image_path": "images/small/a8/a8097f06.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B06WD6K3VH": {
+      "sha256": "2a5dcc072c510c40696d010bb1ae35a7b8eae9fb90d928e125aa9938f7017e76",
+      "image_path": "images/small/54/54e1f1bd.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B06X9H746L": {
+      "sha256": "8da7fc374341d009286517bd073ff192d198205c0f9678554f59d2841d5a49aa",
+      "image_path": "images/small/94/94271ad6.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07PHRTW54": {
+      "sha256": "b46bb7f8c8c1264d881a7467d60ea7a4a8b51f970d421515a6b2702c86372c93",
+      "image_path": "images/small/69/69787ec4.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07PJX7VL2": {
+      "sha256": "7c2f70756eea8cf86fa563f947db6077f426f6f332e0bfc3b169191b0740e0b1",
+      "image_path": "images/small/eb/ebcafa8e.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07CNZH1PY": {
+      "sha256": "3aba28648ecba2cba5a249ab184f6aa5463aa71ffc3cef5584ffdcf5e6bc8714",
+      "image_path": "images/small/2d/2dcf58fa.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07C226XG1": {
+      "sha256": "21e6aeff185ae10c1c315edb26861153158b6a073b29823f926eef0dff553364",
+      "image_path": "images/small/5f/5f427547.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B00SXKUEIC": {
+      "sha256": "6650e56498ebe77191922c726f580f226b153cbb14f4777f6367151adbf3c8c8",
+      "image_path": "images/small/41/41ac476d.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07FQMN9VN": {
+      "sha256": "30cae342805afc87ccd574fa75f04f57bb2c1603e69cbbb4c3dbf6a5c4aacd1e",
+      "image_path": "images/small/84/84af49a7.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07HGGCDWX": {
+      "sha256": "280111f77021ec80012a35694f4a625cbdaa9c303200fb5eefb54d4ff552c6ef",
+      "image_path": "images/small/4b/4b73d4bf.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07HGJLHB5": {
+      "sha256": "c8e68433b1fee563c94af3af80e17e558d6847d9baf13d47374a119d4e0e4ae5",
+      "image_path": "images/small/4a/4a9bedae.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07FRK9WG7": {
+      "sha256": "28bf5364ca0d2b04b61f9da8db1703d0b72e1f5e46411332860ca6b4865160e3",
+      "image_path": "images/small/94/94b8b132.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B01AAANI12": {
+      "sha256": "885d46a05907f3816781eaf9b08f5774913aacd9b8ab7262e57172d171745671",
+      "image_path": "images/small/75/75c7f985.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B01DUVQC9S": {
+      "sha256": "18e9a03848f58626504332d62ade82c46639e91a156ec767dea7ce733ae062e6",
+      "image_path": "images/small/6e/6e1f1662.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B01EWF2YFM": {
+      "sha256": "b3d8f0ba583c635763046e66014621b1d2b16f1965561733a909946635f1083c",
+      "image_path": "images/small/60/60e13a89.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B01EWEKUZ4": {
+      "sha256": "01f097b0f639b28adef32c8f5185f082c794614eeb02026bdb0c3ad2c61eec5b",
+      "image_path": "images/small/cf/cfb58a63.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B01EWEW6U6": {
+      "sha256": "a5558265507ba66878353e599f5080e38007b276098e5a6daf02d6810c23f904",
+      "image_path": "images/small/6b/6bb309e4.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07PM5QTDJ": {
+      "sha256": "737fdd34223e612d4dfb61f666f8bc18ec63bdf6c0e6ddbcade9c365df258450",
+      "image_path": "images/small/5a/5a8635f1.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B01GGNW2WI": {
+      "sha256": "88472a080f4abc4dab808bcd187e6fada49b4daeb1378bd3db51c7b9bbf41c6c",
+      "image_path": "images/small/83/83a608c1.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07NGS1HTJ": {
+      "sha256": "0ab46dfa87a3e2935e8f11d205dfb61c1ea45b90e627e36a1087c487848268c5",
+      "image_path": "images/small/61/61bf9d73.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B072JCNWQD": {
+      "sha256": "a234d75f2134310a03357eb1cbe1317d002fba8a3e8919bf75db2ce39060aaa8",
+      "image_path": "images/small/9d/9d2148d5.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07FP42KL8": {
+      "sha256": "295060bc440c90c8fcd1444d9c0272304d9303e73aaf223906225b20fda957b2",
+      "image_path": "images/small/86/86d56c14.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07D5RHFQH": {
+      "sha256": "a371ba9854a40a4504429697baeb1427ca39746cb2bbe739d95ddde0b521f5f5",
+      "image_path": "images/small/85/851fff18.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B081VBLFSH": {
+      "sha256": "da763871577513f827ded996650783ff05953d330c2dd469ba6fb04307e9d443",
+      "image_path": "images/small/90/90c6cc1c.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B08DNVV2DG": {
+      "sha256": "bda978a5339ec56fd14a87a420ef159227bae933f921acd21a976e26a4d81676",
+      "image_path": "images/small/14/1437e414.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B0816D14L1": {
+      "sha256": "0558f382f5b95194a472431ebebefde8600f019634ff4b4b4d302a283b67683a",
+      "image_path": "images/small/e5/e5defda1.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07BY8K4NV": {
+      "sha256": "252d2e94226efaba46ba1790dc7de2cdb63bb79f668064b15f4907c45475c247",
+      "image_path": "images/small/ba/ba102a3f.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07PDWT2HT": {
+      "sha256": "a8c13bfb7c1faf5e6603b3111765056fd945687342c9be6755f3b4f5f8b5bb70",
+      "image_path": "images/small/e9/e96034b9.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07L3TP7LN": {
+      "sha256": "3ccf8e16fb41c70041cce8febb172b0cc042a0fcd3c803c483a41ee19b739366",
+      "image_path": "images/small/3d/3d56c974.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07P7TFRW8": {
+      "sha256": "ef4876b4373704aaccfef223b284277c06641cc64d1bb1621043655bd0c68652",
+      "image_path": "images/small/e9/e9868a81.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07BL27254": {
+      "sha256": "807bb34a7915324f2daa03ea43dc9ea43aedd98dedda1e05f808e3de594d7222",
+      "image_path": "images/small/ff/ff943107.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07BL6D2GP": {
+      "sha256": "7be7ff8c57472fe06d5397086e538489aab9ea083e3726e8c72278249eab1bac",
+      "image_path": "images/small/99/99f83dc8.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07H2M7B7L": {
+      "sha256": "9f8aa646ccb3e7161cb0bec67c251ada0ebff04e2fadedbc00efa1c6b61ac407",
+      "image_path": "images/small/57/577afe78.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07FQRJ8BZ": {
+      "sha256": "09c7980b57b2c961cd24cd32108722565c06c4b650690256b51bf07c80dd7b5a",
+      "image_path": "images/small/ac/ac1be99b.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07H39WNJQ": {
+      "sha256": "343f9b9c746306fde9ae0746ae4dda5b85e7aa2a67f0147c134e428bd29e64bc",
+      "image_path": "images/small/dd/dd81dc99.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07SZGBRS1": {
+      "sha256": "a854ae4f02cf58bceac99547767556ba11adb07019e34b4a14a49d20fe01e5ed",
+      "image_path": "images/small/73/73df4a19.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07BG6ZVLY": {
+      "sha256": "db76386193dcf0c0947e7fd8f8abe8c956830745bb8ba581c987c2a216ff1ce7",
+      "image_path": "images/small/b5/b540a4b1.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07BG4T6RY": {
+      "sha256": "024a72c3ea2e8a0bb80335c9771f318ce43a227f53ce7bb5c18f717932833a63",
+      "image_path": "images/small/97/97a5ed9f.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07BL63CN6": {
+      "sha256": "974f4e113e8e3532d055b0e74ee791a78c77a11a41d989821adf4ec719adf640",
+      "image_path": "images/small/ee/ee698760.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07GNWMK1S": {
+      "sha256": "b4d9c7b1145309daa4169bc7ee06028468eed330e40760cf32b22f2035491e94",
+      "image_path": "images/small/b6/b682c560.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07GNJNJZ5": {
+      "sha256": "31d4c7844c29b3b4fb1f421984a4d78bcfff32107063456f1844aa94ad963a04",
+      "image_path": "images/small/69/694fe45e.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08919ZX9C": {
+      "sha256": "f51c9c384e12f1818d842e0ba330d5d239be5614c44f62cb10958b802181541f",
+      "image_path": "images/small/35/3595924e.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07R9R64YL": {
+      "sha256": "b1b7cf869d28bcb70371677ef282d56c005f820984969dd77061370e931d55b7",
+      "image_path": "images/small/11/1115aec6.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07BL6RDW7": {
+      "sha256": "efac92fec57dba27412e3c9fc86c4c6a34d861b6f84f6ddb519a623ff46af7a2",
+      "image_path": "images/small/8b/8b651194.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07R6CC45Z": {
+      "sha256": "8ff7fc1999ad212f9d53c478b2b938e007582f265ce02dc971e095b024307a4a",
+      "image_path": "images/small/87/87275171.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0727Y1CFN": {
+      "sha256": "a73d5fdda6d0cb3284a21c3dfe6febe907eaae5d00dea2b9c87fca68ff3db40f",
+      "image_path": "images/small/59/59d260cc.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07HMF7BQ8": {
+      "sha256": "2c5b222a16bc51c311185a7ad486c8d28a90f20796c87c867e1a354d27c8f014",
+      "image_path": "images/small/16/166501ae.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07HM5ZXCG": {
+      "sha256": "a08e7d4527bce0aab1b84655829ea6fb821cd53e2347196222a79bfcd78ffdd5",
+      "image_path": "images/small/ae/aea41fb1.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07HM66SWZ": {
+      "sha256": "2de83cc434edec494c015ba177372a6ba1444a3ea316d150e9736429e6732514",
+      "image_path": "images/small/19/1908025d.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07BG4HFD7": {
+      "sha256": "a169165051764e41ad82b626abb5b4be90e96ef7b952f5faff51835ccf5f12d5",
+      "image_path": "images/small/2f/2f03a489.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07BL636P7": {
+      "sha256": "88861d4910e82ce4761ce2ad08fdab1a90d006cfdfb4a35840d6e83c16d0fda6",
+      "image_path": "images/small/80/809b7276.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07BG5CNSY": {
+      "sha256": "e9ff902188ca1c17338ed5ee462a2cdc1c1fe35f0ac99de36825e3c9e001ff48",
+      "image_path": "images/small/52/52b611b2.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07BG4H6PY": {
+      "sha256": "0663d9b331fba5c15ef3768111dc7b744fcd8237c1306c167b9daf573be2e554",
+      "image_path": "images/small/7a/7a7bc023.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07GNVY6D7": {
+      "sha256": "974f5507f7aa3c01a945f8b1ea16f6ffb49890d843b84de52a88d714efbe6575",
+      "image_path": "images/small/e1/e1b99fad.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07GNWRVW8": {
+      "sha256": "e7401f30406d5c368f91c22fbfd2e46b2a8535ecbb0065bd1c537ae21662af1c",
+      "image_path": "images/small/d5/d52e5305.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07GNQPQHX": {
+      "sha256": "58dddee2e91f39a9024419a4783d11236de97cd6a6780d0a34e6ed99edb9fed5",
+      "image_path": "images/small/b1/b1fd8e86.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07GNQLHBG": {
+      "sha256": "da2d653cf0153f5efc1675c9427219e811eeaf5775fd9d9d7195da4bd4656aed",
+      "image_path": "images/small/2b/2b255877.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07LDK6R8W": {
+      "sha256": "de2d875a59dbca2265d70f644216ca6a9f0eea6f626bc5f0147b37732b1c690c",
+      "image_path": "images/small/bf/bf1de2ec.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07BK6XHWN": {
+      "sha256": "3c78a8d182702f9b18d21f1f0a556d52289d3d8373400c05d438177a6a504a67",
+      "image_path": "images/small/fd/fd904ddb.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B071HHX6VF": {
+      "sha256": "1ddc3e3f0a6ada6c679259b42adefa66a5fcacea432f664c0bfd4ed7cf81280c",
+      "image_path": "images/small/35/353a37a4.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B0727XS1XC": {
+      "sha256": "8096b3095f7b9411d52553b9189ccc55600a08d6557fa926d3276e0ecf445357",
+      "image_path": "images/small/e1/e1fb1a18.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B074MD2L3M": {
+      "sha256": "0436ec668331e38b8ef07b17dca563a1fb9b06b4bb65e9dfae79e1b51b902aad",
+      "image_path": "images/small/bf/bf8be087.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07FNQP22N": {
+      "sha256": "87c54b2053e4568d364959a414dca7fb4beccbf95def44fab3dd46f824730919",
+      "image_path": "images/small/07/07702dac.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07HGD8MFB": {
+      "sha256": "2d0092a58f8894fe10c794c8b2881f086523350ad87d0b69eeb3ed499ddd3a7a",
+      "image_path": "images/small/1c/1cb43ada.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07HG7S933": {
+      "sha256": "d46d55ec45e61b5a4ce754878f48ff9a9c1a564c2677969cdff12db6c3cfc114",
+      "image_path": "images/small/0e/0e94d5e5.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07BL6BTJN": {
+      "sha256": "810ff424243b1305b7cf92ccb24ff22dcbea3f4adf63ca2ea2a845bbd810c4f0",
+      "image_path": "images/small/db/db24e308.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07BL6BZFS": {
+      "sha256": "438fb7e79622f230bdf87e0c3c57d376c920ee0efde2ed9e09e9fa59ae6ecce5",
+      "image_path": "images/small/c3/c3d08032.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07BL6RG6N": {
+      "sha256": "4363b3366b4944eed01a5623d9183bf25a0ed07a3fe9e521a91c23d9e84388f9",
+      "image_path": "images/small/ce/cea2f72b.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07PC5TPFR": {
+      "sha256": "54d6a656081f966ff6a2ea5a7405a8c368e5716116604abe52eca5ef4fb7b337",
+      "image_path": "images/small/19/19258fab.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07CWQMKCC": {
+      "sha256": "e7eec912920442d6891107d43addde1e9f2b331de2e4e3181da5e64a18997dcc",
+      "image_path": "images/small/0b/0bd3e1ff.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07C3S61ZZ": {
+      "sha256": "86f98349558dff5d8a12bbbb624ecc792dbf3aeadea19898032e9916d62920ba",
+      "image_path": "images/small/97/97eb2b0e.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07C3S9564": {
+      "sha256": "d71b9d7ef8e883b909629e6faee25e18309a68925d8d9b0621288f60bf186cdd",
+      "image_path": "images/small/31/31f33aaf.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07P6PFFH8": {
+      "sha256": "52374a4b001bae538b2db99482eb919891d47752b8ab802533198725101d5199",
+      "image_path": "images/small/67/676cf79c.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07P8Y9PM2": {
+      "sha256": "c55909a57c55b58f167d8bbd6d13ed8635681361b7b2b90217ee8daf23c29c70",
+      "image_path": "images/small/bf/bfe13ba6.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07FNK1TQZ": {
+      "sha256": "6f68e7959b292bc5e7f3a1107affa997669d16bb8ba72305f5d7b30ad1c07999",
+      "image_path": "images/small/bd/bd1f2504.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07FNJXM1N": {
+      "sha256": "d170994be142cb8e63dd038f3cc78d18088eb2e8abf2a9128a9ff45d11522ab4",
+      "image_path": "images/small/46/46b6137b.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B0711KX78K": {
+      "sha256": "8da468170205ef759cffd5cac6fcdd2aba4c75b3b46c584c8c7e1d934eab41e1",
+      "image_path": "images/small/29/294d0b04.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07HMDYLW3": {
+      "sha256": "e7528d2db278335bea0eb12ad1036ecaef6e4d56314918db21a5926d704b0973",
+      "image_path": "images/small/0f/0f5e9432.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07RSRRNN4": {
+      "sha256": "fa02bd68b760172cdb79e9a1f9a4d15478c9d961330b37112e8986c3dd93eb6f",
+      "image_path": "images/small/6b/6b6888d3.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07RSRPDPD": {
+      "sha256": "bf3bd4edf867fddc9bfcbd73ddce2f7e7979acef9d5514a6921d5e44cf4c3bd4",
+      "image_path": "images/small/0f/0f301663.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07HMFTWBF": {
+      "sha256": "ba95f2c076aae367a3c630088e5ea490db6ea8c2e25b8ba35800afa9ba57c872",
+      "image_path": "images/small/c6/c6e22bcd.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B07DX3CKKV": {
+      "sha256": "2e0e2d99b3a9f21720697b21e714abab36a993eb0c82e6a3df8add710aba3173",
+      "image_path": "images/small/b2/b2caf5e9.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07CBCDZK9": {
+      "sha256": "495cb33382e7edc53a17bf0afe1285e570de8ab631923b2451b5f733c06f9a2c",
+      "image_path": "images/small/22/223cb742.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07GZQZQ97": {
+      "sha256": "a6e5912d623582ca9936104c0f9b1175c7477ba1de46e3f3bd22f5271f0feb35",
+      "image_path": "images/small/be/be1524ac.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07PZCJGF6": {
+      "sha256": "985791c15fb8f313da1754e19baee08a94848ef4df804701bf2739cae6668166",
+      "image_path": "images/small/4c/4c6dfd96.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B00IXJMQ8E": {
+      "sha256": "92c9bb61142c820a54b5d9a6f15173fb0318a7c8e6a6bb0da4cadcedecac5e88",
+      "image_path": "images/small/aa/aafbe17e.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B00IXJMYEU": {
+      "sha256": "02aee765848336f3b7b8aa2ee2800ffb3ec4dac05311c7fdf4722d28358ccfa8",
+      "image_path": "images/small/58/5850a049.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B00J67UZKS": {
+      "sha256": "5c3d8623346d48d3606dc3aa0f41050b546bfaf2dea04f93ed2700981adca706",
+      "image_path": "images/small/7a/7aaabe44.jpg",
+      "metadata_path": "listings/metadata/listings_5.json.gz"
+    },
+    "B00IXJMVHU": {
+      "sha256": "65d6bf8ebc09f79fbc94e6b017cfe396664966aba74a058ee5eb98f21de91036",
+      "image_path": "images/small/ea/eace4dc2.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07T4W7V9P": {
+      "sha256": "08c782efb8b7ed0f8eb8ea06974ba7b0a38f351e6c8bb01e2bb37acfb0eca426",
+      "image_path": "images/small/6c/6c750f1e.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B01L4USGR8": {
+      "sha256": "857708a7c9a6a612d64c47530b0c7e82ceb22d17d0c7d92e4139065984cdb48c",
+      "image_path": "images/small/a4/a4c30613.jpg",
+      "metadata_path": "listings/metadata/listings_7.json.gz"
+    },
+    "B00IJSLBSU": {
+      "sha256": "381cb6ee95c5473b96b39ab03c828bd9f0c90c2cb40ec7d084f68cf6ae923f12",
+      "image_path": "images/small/93/93d1fcf9.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B00R3FDDO0": {
+      "sha256": "659102b7a4a362eb06b25b27ae48c926d5d30b1e46882cb89239572e99fc2e2a",
+      "image_path": "images/small/81/8149c4a5.jpg",
+      "metadata_path": "listings/metadata/listings_6.json.gz"
+    },
+    "B00R3ICLHW": {
+      "sha256": "913128516f343bbc8d7011db48d8dcf0ffa84c93414ff60ba4a3265c3518b541",
+      "image_path": "images/small/63/63e2c116.jpg",
+      "metadata_path": "listings/metadata/listings_5.json.gz"
+    },
+    "B07BTBTFSL": {
+      "sha256": "090ab4430d4e06fb7102066cea5e23de59ff50fdd2adc1446e6519b08243f18b",
+      "image_path": "images/small/75/758930dc.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B00NQ01Q2M": {
+      "sha256": "b7c47e01d2bfb28b8f907b94bff6080141f34ab9ae95b860682433e0a19bcfc8",
+      "image_path": "images/small/a1/a180112d.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B00MFQ4U9E": {
+      "sha256": "4e654b49c42377e3be4a46263bd6e9ad86fb37738ec7d0355e7ce8e49fecbda5",
+      "image_path": "images/small/28/280b8d3d.jpg",
+      "metadata_path": "listings/metadata/listings_2.json.gz"
+    },
+    "B0859MQ446": {
+      "sha256": "12d35c3f5498c0654f88034b73938c732ab85a8802d8133436878942b2dee6bf",
+      "image_path": "images/small/02/0265c01a.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B00MFQ566K": {
+      "sha256": "c1abf386d0589e77a4de2bc281c439e511ca642ef96979867a0d656bae45dbd9",
+      "image_path": "images/small/eb/eb9d9c2e.jpg",
+      "metadata_path": "listings/metadata/listings_5.json.gz"
+    },
+    "B07GS1HV99": {
+      "sha256": "4d12b61cde0286b8b75e374f3cad8e977a94155ed8919f9c3b7a2e04c76e19db",
+      "image_path": "images/small/c0/c0539c8a.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B07H98R98Q": {
+      "sha256": "691d2ae8e0230e413633f7df3f225390fb6a866563bf32fa23fbd8884a32f583",
+      "image_path": "images/small/a7/a7cb4040.jpg",
+      "metadata_path": "listings/metadata/listings_1.json.gz"
+    },
+    "B07FFW7QG2": {
+      "sha256": "6369b04d381d74db2d4b30ab588b46793c43f1598437299c73c0b540a95aae9b",
+      "image_path": "images/small/91/91e96626.jpg",
+      "metadata_path": "listings/metadata/listings_0.json.gz"
+    },
+    "B07FJX61ML": {
+      "sha256": "e87bddeb8b42ef459a6f0c8b242a804b66f67f8d4098fd5c3617ff827c10ffea",
+      "image_path": "images/small/b3/b3e79485.jpg",
+      "metadata_path": "listings/metadata/listings_7.json.gz"
+    },
+    "B07GRZHTZV": {
+      "sha256": "25cb2f45d9c533bd6d94eb74e770c847890a533c9e53a6fa9315a579e957640a",
+      "image_path": "images/small/5d/5d211da5.jpg",
+      "metadata_path": "listings/metadata/listings_5.json.gz"
+    },
+    "B07GS182T4": {
+      "sha256": "215575cdbf8f2bff4900d1158c24d4f476024f41a6ff20695abeae48755f2151",
+      "image_path": "images/small/54/54d51b6b.jpg",
+      "metadata_path": "listings/metadata/listings_6.json.gz"
+    },
+    "B07MX7XDSN": {
+      "sha256": "6f157583c29e72f0342cc911d42d87ceeb6ea739668bc69ab5357172a67106e3",
+      "image_path": "images/small/e9/e9b2623f.jpg",
+      "metadata_path": "listings/metadata/listings_7.json.gz"
+    },
+    "B08CRQDPQ2": {
+      "sha256": "f9c31acf365b79aaf7c29be3795b6b22b1a93568812cc833b619bef18df931cb",
+      "image_path": "images/small/75/750c7237.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    },
+    "B08DXZ4FCC": {
+      "sha256": "e8f5307ee4fe547cb8a39c39b970fbc90931f48bb4ae46b282ed815be06d4631",
+      "image_path": "images/small/6c/6c184b15.jpg",
+      "metadata_path": "listings/metadata/listings_3.json.gz"
+    }
+  },
+  "selected_original_images": [
+    {
+      "source_item_id": "B07C3S61ZZ",
+      "bytes": 207299,
+      "sha256": "33ec1b3c97b22bb1f665d7e6f86287c5f5d8877170283f96b974de7ab6774688",
+      "acquired_at": "2026-11-01T03:50:45.985804+00:00",
+      "license": "CC BY 4.0 / Amazon.com",
+      "image_modified": false,
+      "filename": "B07C3S61ZZ-original.jpg",
+      "path": "images/original/97/97eb2b0e.jpg"
+    },
+    {
+      "source_item_id": "B07NGS1HTJ",
+      "bytes": 536980,
+      "sha256": "886a77ab88524b72b666cba3ca9fd4058f269ce97842ef58e46741c5a2a2801c",
+      "acquired_at": "2026-11-01T03:50:46.744073+00:00",
+      "license": "CC BY 4.0 / Amazon.com",
+      "image_modified": false,
+      "filename": "B07NGS1HTJ-original.jpg",
+      "path": "images/original/61/61bf9d73.jpg"
+    }
+  ],
+  "adapted_source_products": 48
+}

@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+uploads
+docs
+references
+public/reference-assets
+README.md
+docker-compose.yml
+web-compose.yml

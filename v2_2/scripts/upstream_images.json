@@ -1,0 +1,22 @@
+{
+  "caddy": {
+    "config_id": "sha256:aac61abc4024c323602ccb9ee38bd68b147601f518626b2a055e06944e01c510",
+    "source": "docker.io/library/caddy@sha256:d8c17a862962def15cde69863a3a463f25a2664942eafd7bdbf050e9c3116b83"
+  },
+  "gitlab": {
+    "config_id": "sha256:fef3e02c1cc7098a01b80afd760bafb6b5abe510119c9b013e5a09bad552c0bd",
+    "source": "docker.io/gitlab/gitlab-ce@sha256:431aed87a9d16b59039c280b213c89db7c237d7a9bf48b266a2833e24c875f3f"
+  },
+  "libre-wedding-planner-backend": {
+    "config_id": "sha256:476283083d2115078609a52e2189b25c1e436eeffb3f1e4b088e6e73648113ab",
+    "source": "quay.io/libreweddingplanner/libre-wedding-planner-backend@sha256:dec999e5e3a772c11f1d85c8128da210e39cfd039a715b7a02a52c951c78785c"
+  },
+  "libre-wedding-planner-engine": {
+    "config_id": "sha256:23f9daafd8ba5a25cbc66d01d4c8309ce0713e4ca1ecba919fe571d1cb86fe42",
+    "source": "quay.io/libreweddingplanner/libre-wedding-planner-engine@sha256:e8366d3917d9678ae98210bd2a19bb75fa9d04c2ea6c21712d17b426c1024089"
+  },
+  "valkey": {
+    "config_id": "sha256:09f1cebdbddf5d5c6e7521bd66e488a55bc11c47736572c101d9d0cf628121d0",
+    "source": "docker.io/valkey/valkey@sha256:32627109abf6f741121096b45c732f758876803efd7b2e1018ebc0350d117119"
+  }
+}

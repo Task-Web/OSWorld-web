@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="210" viewBox="0 0 300 210" role="img" aria-labelledby="title">
+  <title id="title">IL logo</title>
+  <rect width="300" height="210" rx="22" fill="#111516"/>
+  <path d="M42 54h216v30H42zM42 126h216v30H42zM42 54h30v102H42zM228 54h30v102h-30z" fill="#f4a000"/>
+  <text x="150" y="110" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="46" fill="#f4a000">IL</text>
+</svg>

@@ -1,0 +1,6 @@
+import React from 'react';
+export default function IntakeQuestions({questionnaire,answers,onChange}){
+ if(!questionnaire)return null;
+ const update=(q,v)=>onChange({...answers,[q.id]:v});
+ return <section aria-label="Booking questionnaire"><h2>{questionnaire.title||'Before your consultation'}</h2><p className="sd-prose">{questionnaire.introduction}</p>{(questionnaire.questions||[]).map(q=>q.type==='explanation'?<p className="sd-prose" key={q.id}>{q.label}</p>:<label key={q.id}>{q.label}{q.required?' *':''}{q.type==='long_text'?<textarea required={!!q.required} value={answers[q.id]||''} onChange={e=>update(q,e.target.value)}/>:q.type==='choice'?<select required={!!q.required} value={answers[q.id]||''} onChange={e=>update(q,e.target.value)}><option value="">Select an option</option>{(q.options||[]).map(o=><option key={o}>{o}</option>)}</select>:q.type==='checkbox'?<fieldset>{(q.options||[]).map(o=><label key={o}><input type="checkbox" checked={(answers[q.id]||[]).includes(o)} onChange={e=>update(q,e.target.checked?[...(answers[q.id]||[]),o]:(answers[q.id]||[]).filter(x=>x!==o))}/>{o}</label>)}</fieldset>:<input type={q.type==='date'?'date':q.type==='email'?'email':'text'} required={!!q.required} value={answers[q.id]||''} onChange={e=>update(q,e.target.value)}/>}</label>)}</section>
+}

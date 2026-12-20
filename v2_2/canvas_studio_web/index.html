@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canvas Studio</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><h1>Canvas Studio</h1><nav id="projects" aria-label="Canvases"></nav><button id="submit" type="button" disabled>Submit canvas</button></header>
+  <div class="workbench">
+    <main>
+      <section class="tools" aria-label="Brush tools">
+        <label for="color">Brush color</label><input type="color" id="color" value="#143347">
+        <input type="text" id="color-hex" aria-label="Brush hex color" value="#143347" size="8" maxlength="7" spellcheck="false">
+        <div id="palette" aria-label="Color palette"></div>
+        <button id="sample" type="button" aria-pressed="false">Sample color</button>
+        <label for="width">Size</label><input type="range" id="width" min="1" max="64" value="8"><output id="size" for="width">8 px</output>
+        <button id="undo" type="button" disabled>Undo</button>
+        <span id="status" role="status"></span>
+      </section>
+      <div class="canvas-shell"><canvas id="canvas" aria-label="Drawing canvas"></canvas></div>
+    </main>
+    <aside id="references" aria-label="Reference images"></aside>
+  </div>
+</body>
+</html>

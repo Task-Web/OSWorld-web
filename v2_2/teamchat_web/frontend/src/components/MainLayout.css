@@ -1,0 +1,30 @@
+
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+.main-body {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.content-shell {
+  flex: 1;
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}

@@ -1,0 +1,58 @@
+{
+  "concerts": [
+    {
+      "id": "bruno-mars-dec30",
+      "artistId": "bruno-mars",
+      "artistName": "Bruno Mars",
+      "eventName": "Bruno Mars Las Vegas",
+      "category": "pop",
+      "venueId": "dolby-live",
+      "venueName": "Dolby Live",
+      "city": "Las Vegas",
+      "state": "NV",
+      "date": "2025-12-30",
+      "relativeDay": 15,
+      "time": "21:00",
+      "imageUrl": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='240' viewBox='0 0 400 240'%3E%3Crect width='400' height='240' fill='%231E3A8A'/%3E%3Ctext x='200' y='125' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='28' font-weight='700'%3ELIVE CONCERT%3C/text%3E%3C/svg%3E",
+      "featured": true,
+      "rating": 4.7,
+      "nearYou": true
+    },
+    {
+      "id": "bruno-mars-dec31",
+      "artistId": "bruno-mars",
+      "artistName": "Bruno Mars",
+      "eventName": "Bruno Mars Las Vegas",
+      "category": "pop",
+      "venueId": "dolby-live",
+      "venueName": "Dolby Live",
+      "city": "Las Vegas",
+      "state": "NV",
+      "date": "2025-12-31",
+      "relativeDay": 16,
+      "time": "20:00",
+      "imageUrl": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='240' viewBox='0 0 400 240'%3E%3Crect width='400' height='240' fill='%231E3A8A'/%3E%3Ctext x='200' y='125' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='28' font-weight='700'%3ELIVE CONCERT%3C/text%3E%3C/svg%3E",
+      "featured": false,
+      "rating": 4.7,
+      "nearYou": true
+    },
+    {
+      "id": "wizard-of-oz",
+      "artistId": "wizard-of-oz",
+      "artistName": "The Wizard of Oz",
+      "eventName": "The Wizard of Oz at Sphere",
+      "category": "theater",
+      "venueId": "sphere",
+      "venueName": "Sphere",
+      "city": "Las Vegas",
+      "state": "NV",
+      "date": "2025-11-15",
+      "relativeDay": 0,
+      "time": "19:30",
+      "imageUrl": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='240' viewBox='0 0 400 240'%3E%3Crect width='400' height='240' fill='%237C3AED'/%3E%3Ctext x='200' y='125' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='28' font-weight='700'%3EEVENTIX%3C/text%3E%3C/svg%3E",
+      "featured": true,
+      "rating": 4.9,
+      "nearYou": false
+    }
+  ]
+}

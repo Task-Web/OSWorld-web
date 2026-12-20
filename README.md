@@ -1,5 +1,7 @@
 # OSWorld Web
 
+**[OSWorld Web V2.2 →](v2_2/README.md)** · The instructions below cover V2.1.
+
 A collection of self-hosted web applications orchestrated with Docker Compose and routed through a Caddy reverse proxy. Each app runs as an isolated container on port 3000 and is accessible via its own domain (e.g. `careerlink.localhost`). The domain suffix is configurable via the `HOST_SUFFIX` environment variable.
 
 ## Architecture

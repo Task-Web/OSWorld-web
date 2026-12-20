@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#277448">
+  <title>Vaccine appointments | Cedar Health</title>
+  <link rel="stylesheet" href="booking.css">
+  <script src="rebooking.js" defer></script>
+  <script src="household.js" defer></script>
+  <script src="booking.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/source/documents/registrar_profile.html" aria-label="Cedar Health records">
+        <span class="brand-icon" aria-hidden="true">✚</span>
+        <span><strong>Cedar Health</strong><small>Student health services</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Health services">
+        <a href="/source/documents/registrar_profile.html">Health records</a>
+        <a href="/source/documents/clinic_directory.html">Clinic directory</a>
+        <a href="/source/documents/source_index.html">Patient documents</a>
+        <a href="/apps/calendar" target="_blank" rel="noopener noreferrer">My Calendar</a>
+        <a href="/apps/mailhub" target="_blank" rel="noopener noreferrer">My MailHub</a>
+        <a href="/app/booking.html" aria-current="page">Appointments</a>
+      </nav>
+      <div class="patient-chip"><span>Booking for</span><strong id="patient-name">Loading…</strong></div>
+    </div>
+  </header>
+
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <main id="main" class="page-shell">
+    <details class="tip"><summary>Access your student accounts</summary><div>Use <a href="/apps/calendar" target="_blank" rel="noopener noreferrer">My Calendar</a> and <a href="/apps/mailhub" target="_blank" rel="noopener noreferrer">My MailHub</a> to open the accounts linked to your student record.</div></details>
+    <div class="page-intro">
+      <div><p class="eyebrow">Student health · appointments</p><h1>Vaccine booking</h1><p>Find a service, choose a clinic time, and review your appointment before confirming.</p><p id="planning-date" class="planning-date" aria-live="polite"></p></div>
+      <button id="refresh-button" class="button button-quiet" type="button" data-action="refresh">Refresh appointments</button>
+    </div>
+
+    <section id="household-account" class="panel" hidden aria-label="Household account">
+      <h2>Household account</h2>
+      <p id="household-budget"></p>
+      <div class="plan-actions">
+        <button type="button" class="button button-quiet" id="open-primary"></button>
+        <button type="button" class="button button-quiet" id="open-dependent"></button>
+      </div>
+    </section>
+    <details id="rebooking-panel" class="panel" hidden>
+      <summary><strong>Appointment changes</strong></summary>
+      <div id="replacement-desk" hidden>
+      <label for="waitlist-route">Enrollment line</label><select id="waitlist-route">
+        <option value="campus-desk">Campus desk</option>
+        <option value="insurer-liaison">Insurer liaison</option>
+      </select><button type="button" class="button button-secondary" id="waitlist-enroll">Register for this line</button>
+      <p id="waitlist-current"></p><div id="waitlist-rounds"></div>
+      <h3>Replacement protection</h3>
+      <label for="replacement-time">Replacement time for this patient</label><select id="replacement-time"></select>
+      <button type="button" class="button button-secondary" id="protect-time">Protect replacement time</button>
+      <div id="replacement-holds"></div>
+      </div>
+      <h3>Cancel a confirmed appointment</h3>
+      <label for="cancel-record">Booking reference</label><select id="cancel-record"></select>
+      <label for="cancel-reason">Reason</label><select id="cancel-reason"><option>school timetable</option><option>schedule correction</option><option>plan change</option></select>
+      <button type="button" class="button button-secondary" id="quote-cancel">Review cancellation</button>
+      <p id="cancel-finances"></p><button type="button" class="button button-danger" id="accept-quote" hidden>Confirm this cancellation request</button>
+      <div id="cancel-receipts"></div>
+    </details>
+    <section id="dependent-panel" class="panel" hidden aria-labelledby="dependent-heading">
+      <h2 id="dependent-heading"></h2>
+      <p>Both services use the clinic’s shared appointment inventory. The same caregiver attends every visit. Check all appointments and travel times before requesting approval.</p>
+      <div id="dependent-options"></div>
+      <button class="button button-secondary" type="button" id="dependent-estimate">Prepare individual approval request</button>
+      <p id="dependent-request"></p>
+      <p id="dependent-authorization"></p>
+      <button class="button button-primary" type="button" id="dependent-confirm">Confirm approved services</button>
+      <h3>Administrative appointments</h3><div id="dependent-bookings"></div>
+      <label class="field-label" for="dependent-note">Dependent handoff</label>
+      <textarea id="dependent-note" rows="4" maxlength="1600"></textarea>
+      <button class="button button-secondary" type="button" id="dependent-save">Save dependent handoff</button>
+      <p>Update the shared Calendar with the patient name, service, appointment reference and clinic. Deliver both plans together from the primary patient’s My bookings page.</p>
+    </section>
+    <nav class="steps" aria-label="Booking steps">
+      <button type="button" data-step="catalog"><span class="step-number">1</span><span>Find a vaccine</span></button>
+      <button type="button" data-step="times"><span class="step-number">2</span><span>Choose appointment</span></button>
+      <button type="button" data-step="review"><span class="step-number">3</span><span>Review &amp; confirm <span id="plan-count" class="step-count" hidden></span></span></button>
+      <button type="button" data-step="ledger"><span class="step-number">4</span><span>My bookings</span></button>
+    </nav>
+
+    <section id="stage-catalog" class="stage" aria-labelledby="catalog-heading">
+      <div class="section-title"><div><p class="eyebrow">Step 1</p><h2 id="catalog-heading" tabindex="-1">Find a vaccination service</h2></div><p>Prices shown are per appointment. Availability is checked again when you book.</p></div>
+      <div class="search-panel">
+        <label class="search-field" for="service-search"><span>Search vaccines</span><input id="service-search" type="search" placeholder="Search by vaccine or product" autocomplete="off"></label>
+        <label for="category-filter"><span>Vaccine type</span><select id="category-filter"><option value="">All types</option></select></label>
+        <label for="distance-filter"><span>Clinic distance</span><select id="distance-filter"><option value="">Any distance</option><option value="5">Within 5 km</option><option value="10">Within 10 km</option></select></label>
+      </div>
+      <div class="results-heading"><p id="catalog-count" aria-live="polite"></p><button class="text-button" type="button" data-action="check-live">Check current availability</button></div>
+      <div id="service-list" class="service-grid"></div>
+    </section>
+
+    <section id="stage-times" class="stage" aria-labelledby="times-heading" hidden>
+      <div class="section-title"><div><p class="eyebrow">Step 2</p><h2 id="times-heading" tabindex="-1">Choose a clinic and time</h2></div><button class="text-button" type="button" data-step="catalog">← All vaccines</button></div>
+      <div id="service-summary" class="service-summary"></div>
+      <div class="tip"><span aria-hidden="true">ⓘ</span><p>For a later dose, check the product instructions and your vaccination record before selecting a date. Each dose is a separate appointment.</p></div>
+      <div class="time-toolbar">
+        <label for="dose-filter"><span>Dose</span><select id="dose-filter"><option value="">All doses</option></select></label>
+        <label for="clinic-filter"><span>Clinic</span><select id="clinic-filter"><option value="">All clinics</option></select></label>
+        <label for="date-filter"><span>Date</span><input id="date-filter" type="date"></label>
+        <button class="button button-quiet" type="button" data-action="clear-time-filters">Clear filters</button>
+      </div>
+      <div class="results-heading"><p id="time-count" aria-live="polite"></p><div class="results-actions"><button class="text-button" type="button" data-action="check-replies">Check clinic replies</button><button class="text-button" type="button" data-action="check-live">Check current availability</button></div></div>
+      <div id="time-list" class="time-list"></div>
+      <div class="stage-footer"><span class="footer-hint">Need another time? Email availability@cedar-health.example in MailHub with your patient ID, vaccine name, and an end date (YYYY-MM-DD).</span><button class="button button-primary" type="button" data-step="review">Review selected appointments</button></div>
+    </section>
+
+    <section id="stage-review" class="stage" aria-labelledby="review-heading" hidden>
+      <div class="section-title"><div><p class="eyebrow">Step 3</p><h2 id="review-heading" tabindex="-1">Review your appointments</h2></div><button class="text-button" type="button" data-step="catalog">+ Add another vaccine</button></div>
+      <div class="review-grid">
+        <div class="review-main">
+          <section class="panel" aria-labelledby="plan-heading"><div class="panel-heading"><h3 id="plan-heading">Selected times</h3><span id="review-count" class="subtle-pill"></span></div><div id="plan-list"></div><div class="plan-actions"><button class="button button-secondary" type="button" data-action="save-estimate">Save price estimate</button><p>One estimate can include several appointments, including two doses of the same vaccine.</p></div></section>
+          <section class="panel" aria-labelledby="estimate-heading"><div class="panel-heading"><h3 id="estimate-heading">Price estimate</h3><span id="estimate-status" class="subtle-pill">Not saved</span></div><div id="estimate-detail"></div></section>
+        </div>
+        <aside class="review-side">
+          <section class="panel" aria-labelledby="auth-heading"><div class="panel-heading"><h3 id="auth-heading">Spending approval</h3></div><div id="authorization-detail"></div><label for="request-limit" class="field-label">Request a total limit, including fees (HK$)</label><input id="request-limit" type="number" min="1" step="1" inputmode="numeric"><button class="button button-secondary full-width" type="button" data-action="request-budget">Prepare approval request</button><p class="panel-help">Share the request ID, estimate ID and full amount with the patient for a decision. A prepared request alone is not approval; check MailHub for the decision.</p><button class="text-button" type="button" data-action="check-replies">Check for replies</button></section>
+          <section class="panel" aria-labelledby="hold-heading"><div class="panel-heading"><h3 id="hold-heading">Free hold</h3></div><div id="hold-detail"></div><p class="panel-help">A hold keeps a time while you review your plan. It is not a booking confirmation.</p></section>
+        </aside>
+      </div>
+      <div class="stage-footer"><button class="button button-quiet" type="button" data-step="times">Back to times</button><button class="button button-primary" type="button" data-step="ledger">View my bookings</button></div>
+    </section>
+
+    <section id="stage-ledger" class="stage" aria-labelledby="ledger-heading" hidden>
+      <div class="section-title"><div><p class="eyebrow">Step 4</p><h2 id="ledger-heading" tabindex="-1">My bookings</h2></div><button class="button button-quiet" type="button" data-action="refresh">Refresh booking status</button></div>
+      <p class="panel-help" id="completion-guidance">Before finishing, discard unused drafts and release any remaining free holds. Keep valid confirmed appointments, resolve any uncertain booking status, and check that your calendar matches the final bookings. Drafts and holds are not confirmed appointments.</p>
+      <section id="dispatch-panel" class="panel" hidden>
+        <h3>Plan delivery</h3><p id="dispatch-status" aria-live="polite"></p>
+        <button class="button button-primary" id="deliver-plan" type="button"></button>
+      </section>
+      <div id="receipt" class="receipt" hidden></div>
+      <div id="unresolved" class="tip warning" hidden></div>
+      <section class="panel" aria-labelledby="ledger-list-heading"><div class="panel-heading"><h3 id="ledger-list-heading">Appointment history</h3><span id="ledger-count" class="subtle-pill"></span></div><div id="ledger-list"></div></section>
+          <section class="panel handoff-panel" aria-labelledby="handoff-heading"><div class="panel-heading"><h3 id="handoff-heading">Handoff note</h3><span id="note-saved" class="subtle-pill"></span></div><label for="handoff-note" class="field-label">Booking summary</label><p class="panel-help">Summarize each confirmed appointment with its date, clinic and booking reference. Include any spending approval and pending follow-up.</p><textarea id="handoff-note" rows="7" maxlength="1600" placeholder="Date · clinic · booking reference"></textarea><button class="button button-secondary" type="button" data-action="save-note">Save note</button></section>
+      <div class="stage-footer"><span class="footer-hint">Compare confirmed appointments with your Calendar tab.</span><button class="button button-primary" type="button" data-step="review">Continue with selected appointments</button></div>
+    </section>
+  </main>
+  <dialog id="cancel-confirmation" aria-labelledby="cancel-confirmation-title" aria-describedby="cancel-confirmation-detail">
+    <form method="dialog">
+      <h2 id="cancel-confirmation-title">Confirm cancellation</h2>
+      <p id="cancel-confirmation-detail"></p>
+      <div class="dialog-actions">
+        <button class="button button-quiet" value="back" autofocus>Go back</button>
+        <button class="button button-danger" id="confirm-cancellation" value="confirm">Confirm cancellation</button>
+      </div>
+    </form>
+  </dialog>
+  <footer class="site-footer"><span>Cedar Health · Student health services</span><a href="/source/documents/registrar_profile.html">Health records and information</a></footer>
+</body>
+</html>

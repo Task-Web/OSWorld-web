@@ -1,0 +1,46 @@
+{
+  "data": {
+    "groupBooking": {
+      "catalog": {
+        "version": 1,
+        "currency": "GBP",
+        "city": "Edinburgh",
+        "checkIn": "2027-05-14",
+        "checkOut": "2027-05-17",
+        "bookingDate": "2027-05-03",
+        "breakfast": { "adult": 1800, "child": 900, "childUnder": 12 },
+        "coupon": { "code": "GROUP180", "minimumRooms": 3, "minimumBase": 300000, "discount": 18000 },
+        "hotels": [
+          {
+            "id": "northbridge-royal",
+            "name": "Northbridge Royal",
+            "description": "An elegant city retreat near the Old Town. Choose guaranteed room features and add breakfast only on the mornings you need it.",
+            "address": "18 North Bridge, Edinburgh",
+            "rooms": [
+              { "id": "accessible-twin", "name": "Accessible Twin", "beds": "2 separate single beds", "features": ["Guaranteed step-free entrance, lift and room route", "Guaranteed walk-in shower", "No stairs required"], "maxGuests": 2, "inventory": 1, "stayPrice": 120000, "refundableUntil": "2027-05-11T18:00:00+01:00" },
+              { "id": "double", "name": "Classic Double", "beds": "1 double bed", "features": ["En-suite bathroom", "Air conditioning"], "maxGuests": 2, "inventory": 1, "stayPrice": 93000, "refundableUntil": null },
+              { "id": "twin", "name": "Classic Twin", "beds": "2 separate single beds", "features": ["En-suite bathroom", "Air conditioning"], "maxGuests": 2, "inventory": 1, "stayPrice": 96000, "refundableUntil": null },
+              { "id": "single", "name": "Single Room", "beds": "1 single bed", "features": ["Private en-suite bathroom", "One guest per room"], "maxGuests": 1, "inventory": 2, "stayPrice": 51000, "refundableUntil": null },
+              { "id": "family", "name": "Family Room", "beds": "1 double bed + 1 separate single sofa bed", "features": ["Sofa bed guaranteed and included", "Suitable for a child aged 9", "No mandatory extra-bed charge"], "maxGuests": 3, "inventory": 1, "stayPrice": 102000, "refundableUntil": "2027-05-11T18:00:00+01:00" }
+            ]
+          },
+          {
+            "id": "northbridge-gardens",
+            "name": "Northbridge Gardens",
+            "description": "A quieter base beside leafy gardens. Flexible accessible and family rooms, with individually selectable breakfasts.",
+            "address": "42 Garden Crescent, Edinburgh",
+            "rooms": [
+              { "id": "accessible-twin", "name": "Accessible Twin", "beds": "2 separate single beds", "features": ["Guaranteed step-free entrance, lift and room route", "Guaranteed walk-in shower", "No stairs required"], "maxGuests": 2, "inventory": 1, "stayPrice": 114000, "refundableUntil": "2027-05-11T18:00:00+01:00" },
+              { "id": "double", "name": "Garden Double", "beds": "1 double bed", "features": ["En-suite bathroom", "Garden outlook"], "maxGuests": 2, "inventory": 1, "stayPrice": 99000, "refundableUntil": null },
+              { "id": "twin", "name": "Garden Twin", "beds": "2 separate single beds", "features": ["En-suite bathroom", "Garden outlook"], "maxGuests": 2, "inventory": 1, "stayPrice": 102000, "refundableUntil": null },
+              { "id": "single", "name": "Single Room", "beds": "1 single bed", "features": ["Private en-suite bathroom", "One guest per room"], "maxGuests": 1, "inventory": 2, "stayPrice": 56000, "refundableUntil": null },
+              { "id": "family", "name": "Family Room", "beds": "1 double bed + 1 separate single sofa bed", "features": ["Sofa bed guaranteed and included", "Suitable for a child aged 9", "No mandatory extra-bed charge"], "maxGuests": 3, "inventory": 1, "stayPrice": 108000, "refundableUntil": "2027-05-11T18:00:00+01:00" }
+            ]
+          }
+        ]
+      },
+      "orders": []
+    }
+  },
+  "note": "TravelHub Edinburgh group-stay catalog."
+}

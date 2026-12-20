@@ -1,0 +1,12 @@
+services:
+  northstar-backend:
+    build: ./backend
+    environment:
+      NORTHSTAR_OPERATOR_KEY: ${NORTHSTAR_OPERATOR_KEY:?Set an operator key}
+      NORTHSTAR_DATA_DIR: /data
+    volumes:
+      - northstar-data:/data
+  northstar-frontend:
+    build: .
+volumes:
+  northstar-data:

@@ -1,0 +1,114 @@
+
+.all-dms-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+}
+
+.all-dms-header {
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.all-dms-header h2 {
+  margin: 0 0 16px 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.dm-search {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.dm-search:focus {
+  outline: none;
+  border-color: #1264A3;
+}
+
+.dms-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.dm-list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-bottom: 1px solid #f8f8f8;
+}
+
+.dm-list-item:hover {
+  background: #f8f8f8;
+}
+
+.dm-list-avatar-container {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.dm-list-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+}
+
+.dm-list-status-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+.dm-list-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.dm-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.dm-list-name {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1d1c1d;
+}
+
+.dm-list-time {
+  font-size: 12px;
+  color: #616061;
+}
+
+.dm-list-message {
+  font-size: 14px;
+  color: #616061;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dm-list-unread {
+  background: #e01e5a;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}

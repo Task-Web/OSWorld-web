@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yottaminx Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#161a20;color:#fff;font:16px system-ui;height:100vh;display:grid;place-items:center;overflow:hidden}
+canvas{width:min(100vw,177.77778vh);height:auto;outline:0;touch-action:none}
+output{position:fixed;bottom:1em;padding:.5em 1em;background:#222;border-radius:.4em}output:empty{display:none}
+</style>
+<canvas width="1920" height="1080" tabindex="0" aria-label="Interactive Yottaminx Studio desktop"></canvas>
+<output role="status">Connecting to studio…</output>
+<script>
+const screen = document.querySelector('canvas'), ctx = screen.getContext('2d');
+const status = document.querySelector('output');
+let retry, socket, inputReady = false, frameReady = false, lastClick, pendingMove, dragClicks = 1;
+function ready() {
+  status.textContent = frameReady && inputReady ? '' : 'Connecting to studio…';
+}
+function connect() {
+  const url = new URL('input',location.href);
+  url.protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+  socket = new WebSocket(url);
+  socket.onmessage = e => { if (e.data === 'ready') { inputReady = true; ready(); } };
+  socket.onclose = () => { inputReady = false; ready(); retry = setTimeout(connect,1000); };
+}
+window.addEventListener('pagehide', () => {
+  clearTimeout(retry);
+  socket.onclose = null;
+  socket.close();
+  inputReady = false;
+});
+window.addEventListener('pageshow', e => { if (e.persisted) connect(); });
+function send(data) {
+  if (inputReady && socket?.readyState === WebSocket.OPEN) socket.send(JSON.stringify(data));
+}
+async function frame() {
+  try {
+    const reply = await fetch('frame',{cache:'no-store'});
+    if (!reply.ok) throw new Error('Unavailable');
+    const bitmap = await createImageBitmap(await reply.blob());
+    ctx.drawImage(bitmap,0,0); bitmap.close(); frameReady = true;
+  } catch { frameReady = false; }
+  ready(); setTimeout(frame,frameReady ? 120 : 800);
+}
+function point(e) {
+  const box = screen.getBoundingClientRect();
+  return {x:Math.max(0,Math.min(screen.width-1,Math.floor((e.clientX-box.left)*screen.width/box.width))),
+          y:Math.max(0,Math.min(screen.height-1,Math.floor((e.clientY-box.top)*screen.height/box.height)))};
+}
+const buttons = ['left','middle','right'];
+function flushMove() {
+  if (pendingMove) { send(pendingMove); pendingMove = null; }
+}
+screen.onpointerdown = e => {
+  if(e.pointerType==='touch')return;
+  if (!buttons[e.button]) return;
+  e.preventDefault(); screen.focus(); screen.setPointerCapture(e.pointerId); flushMove();
+  const p=point(e), now=performance.now();
+  dragClicks = lastClick && lastClick.button===e.button && now-lastClick.time<450 &&
+      Math.hypot(p.x-lastClick.x,p.y-lastClick.y)<5 ? 2 : 1;
+  lastClick={...p,button:e.button,time:now};
+  send({kind:'down',button:buttons[e.button],clicks:dragClicks,...p});
+};
+screen.onpointermove = e => {
+  if(e.pointerType==='touch')return;
+  if (!pendingMove) requestAnimationFrame(flushMove);
+  pendingMove={kind:'move',...point(e)};
+};
+screen.onpointerup = e => {
+  if(e.pointerType==='touch')return;
+  if (!buttons[e.button]) return;
+  flushMove(); send({kind:'up',button:buttons[e.button],clicks:dragClicks,...point(e)});
+};
+screen.onpointercancel = e => {if(e.pointerType!=='touch')socket.close()};
+const touchPoints = list => Array.from(list).slice(0,2).map(t=>({...point(t),id:t.identifier}));
+for (const type of ['touchstart','touchmove','touchend','touchcancel']) {
+  screen.addEventListener(type,e=>{
+    e.preventDefault(); screen.focus();
+    const points=touchPoints(e.touches);
+    if(type==='touchend' && points.length) {
+      send({kind:'touchMove',points}); return;
+    }
+    const kind={touchstart:'touchStart',touchmove:'touchMove',touchend:'touchEnd',touchcancel:'touchCancel'}[type];
+    send({kind,points:kind==='touchCancel'?[]:points});
+  },{passive:false});
+}
+screen.onwheel = e => {e.preventDefault(); const delta=v=>Math.max(-1000,Math.min(1000,Math.round(v)));
+  send({kind:'wheel',dx:delta(e.deltaX),dy:delta(e.deltaY),...point(e)});};
+screen.oncontextmenu = e => e.preventDefault();
+const special=new Set(['Shift','Alt','Control','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Tab','Enter','Escape','Space','Backspace','Home','PageUp','PageDown']);
+function key(e) {
+  let k=e.key===' ' ? 'Space' : e.key;
+  // Layer shortcuts use physical digit keys even when Shift produces punctuation.
+  if (/^Digit[0-9]$/.test(e.code)) k=e.code.slice(-1);
+  if (/^[A-Z]$/.test(k)) k=k.toLowerCase();
+  if (!special.has(k) && !/^[a-z0-9+=?_\[\]-]$/.test(k)) return;
+  e.preventDefault(); send({kind:e.type,key:k});
+}
+screen.onkeydown=screen.onkeyup=key;
+window.addEventListener('blur',()=>{if(socket?.readyState===WebSocket.OPEN)socket.close()});
+screen.focus(); connect(); frame();
+</script>
+</html>

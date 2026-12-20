@@ -1,0 +1,289 @@
+{
+  "images": {
+    "ads-manager": {
+      "config_id": "sha256:a4aa2a84aa960062962ed280f0cef5526ebea02caa99a3e04813a07d9880c8cf",
+      "digest": "sha256:118a7a0b89a89bd21f54ec136a028ef78fbebc4fbc2b8cc9fd8df0c08945e17e"
+    },
+    "calendar": {
+      "config_id": "sha256:dd7bb07437ceed3f0418c38d280b25dccbe7bfab7b3a736a226279cb29f45a57",
+      "digest": "sha256:e902f07824ef80cb028fc5cb6089884272860dbaebf649070313564596da4eae"
+    },
+    "canvas-studio": {
+      "config_id": "sha256:0d0179fbb35548232915df11bbe9d9eaab2d6b37f90e5c61ec88f499852aa4a7",
+      "digest": "sha256:7e5f0450c9e338aaafa8961ef3a3fced2dcc9f619a8cd659641f4d139b778650"
+    },
+    "concert-marketplaces": {
+      "config_id": "sha256:6b2dcf035c0f842d91bb47e34f6c8ff8e9e9b6949a762c0162f3c1a43ae85923",
+      "digest": "sha256:59d2245ce0b83fb315ad4092ba9de183bc9d717d6da25176c8f416f764289bfe"
+    },
+    "district-news": {
+      "config_id": "sha256:7d9b1e01185aba0c36d22d2bc7fe9c5a164a178b70fd8ce466b909b7dd78928c",
+      "digest": "sha256:810536b60d406a3cbf710f9a93e154b5ce1ea4a7d0fbc23cc7e6984d4281c236"
+    },
+    "eventix_21_021": {
+      "config_id": "sha256:ffc4363e952249a11dd9183f8e6a3f30367b21e8154a1ef6321205866759946e",
+      "digest": "sha256:c42e6e4f9c6d31fd5a36aae10350e6a6caddf3e8178f2f4c11f2fbdd2cef0df3",
+      "source_commit": "27ef0ff011754c15adff08eea5ef5d5c1e2f589b"
+    },
+    "fieldroom-trade": {
+      "config_id": "sha256:59e0645507910ce35345dc135b76af5dd426e7184de5bcbd5b714653dfab5b30",
+      "digest": "sha256:750748b3adb575153eaa962324947c98c9f643c104bcc899609a0b84b54b7ba2"
+    },
+    "folioworks": {
+      "config_id": "sha256:63e189988900d7acc5a8e04aed60a05b5466e1a858810e060851bf36afc6c5e6",
+      "digest": "sha256:6952c746e225a883f80b89e2f93afa4105ebe732fe4b302d4ece105403078b8e"
+    },
+    "frame-review": {
+      "config_id": "sha256:eaada1092a5e65f9dfd2f1eaece3657a05c2e7f54e57685f4d6bd8e51c27cb58",
+      "digest": "sha256:8785c75ef2f5b5d37cc26b53e0df9136de42fa43b10a930b60309fc9a4d12fd4"
+    },
+    "harbor-gateway": {
+      "config_id": "sha256:aac61abc4024c323602ccb9ee38bd68b147601f518626b2a055e06944e01c510",
+      "digest": "sha256:d8c17a862962def15cde69863a3a463f25a2664942eafd7bdbf050e9c3116b83"
+    },
+    "harbor-gitlab": {
+      "config_id": "sha256:fef3e02c1cc7098a01b80afd760bafb6b5abe510119c9b013e5a09bad552c0bd",
+      "digest": "sha256:431aed87a9d16b59039c280b213c89db7c237d7a9bf48b266a2833e24c875f3f"
+    },
+    "instagram": {
+      "config_id": "sha256:909b1ce94154d5422cea32be18ce665ffa2a09ef6f0e4fcf03b91207b4b3d9c9",
+      "digest": "sha256:57d47b2f127973f98b7953341230f2c86dde4ad469f02734096131a37577cbcf"
+    },
+    "insurance": {
+      "config_id": "sha256:a3e43edc8ac4d4c733440729e78d655ff2f9be1c862069fd5fd9e9abd8323b29",
+      "digest": "sha256:e2b2673d67cba72e51f72178b1cc52e1e80154ed41c19bb675c0a5a139e398d3"
+    },
+    "interfacinglinux-21-050": {
+      "config_id": "sha256:f8b637df5a195084543417c34d2178102936b4e49fb5a4139476c18025d3ba8b",
+      "digest": "sha256:e0fbfbdb36a115ae93adaba0c4b3326fffc48bb302b1a0816ef286f31e5ec97b"
+    },
+    "lantern": {
+      "config_id": "sha256:d364d40c1261efc869672f5577fc94ecc48804b2cbc51f5a9302308d4d01dfde",
+      "digest": "sha256:95f49f9ae9863520c701a8b933d9f5bb1ef18db71f7b4d6b447d680e2aeb4fd7"
+    },
+    "libre-wedding-planner-backend": {
+      "config_id": "sha256:476283083d2115078609a52e2189b25c1e436eeffb3f1e4b088e6e73648113ab",
+      "digest": "sha256:dec999e5e3a772c11f1d85c8128da210e39cfd039a715b7a02a52c951c78785c"
+    },
+    "libre-wedding-planner-engine": {
+      "config_id": "sha256:23f9daafd8ba5a25cbc66d01d4c8309ce0713e4ca1ecba919fe571d1cb86fe42",
+      "digest": "sha256:e8366d3917d9678ae98210bd2a19bb75fa9d04c2ea6c21712d17b426c1024089"
+    },
+    "libre-wedding-planner-hkd-frontend": {
+      "config_id": "sha256:31ca1eecf3b8d8b049c17c1df913242fabcdb9cc9f631f2c4171a7c5f72ac725",
+      "digest": "sha256:18e66797ca1e9ed50b11577c755688362f8eeeb531d7f259950f78362444c659"
+    },
+    "mailhub-backend": {
+      "config_id": "sha256:df00b2e0a6eb4e21637010cf14980851a7969b93cd9e5923bd994137effb50c4",
+      "digest": "sha256:00038ace7689d9035a602bc0f39d612df97c692c0d430fac45a75e74cfdc6d2e"
+    },
+    "mailhub-campus": {
+      "config_id": "sha256:7ceb769b7f3fe6faabcad1976d7bb393477e06b3969ae7ee00dcaf7e4fa07d63",
+      "digest": "sha256:4d1c0abe0f5be0d54c8bde3fbac32b8696cef5f27607b007cd5531c3837510a7"
+    },
+    "mailhub-frontend": {
+      "config_id": "sha256:5e456c6509cda743ea3024f33da57c0454bbfbcff80b9a0f8e64fc400469ffae",
+      "digest": "sha256:a5963f97e4a5423a6043816a953519efdfb2b99a0f4c136a9de9be1cf536eeed"
+    },
+    "mailhub_21_102": {
+      "config_id": "sha256:1a2d71f6fb7b76e01ec647c8688ea75c806d93329555321760d82803148b6784",
+      "digest": "sha256:76e11fa4e4317464d2a4f8d65218893d13f36c8c47095b9d373504a31b292c8d"
+    },
+    "meridian": {
+      "config_id": "sha256:b804466251f29c56c6a7e9abd4a9ba14a0f7f630998cd1b5daf9babf8da35270",
+      "digest": "sha256:cc397b69c43aee74a1a4bd4d5b6432110dfb0cf1ba2b609444fb4619be574c6d"
+    },
+    "moodle": {
+      "config_id": "sha256:f37179facc2b2ba0384955524200ad1151234fd4d436adcaf1371640475fac5c",
+      "digest": "sha256:513b77a4059b81515c8735da2beb7f73b67a348ed7fd91f21c7cb24899c9c403"
+    },
+    "moodle-base": {
+      "config_id": "sha256:164c0c4bd6eeaf09c3e687743d64c287527c23f45010e90887e93555c87f3470",
+      "digest": "sha256:6c94eb9ddd50a1257eb8d485af5b85e82ca55809cc9f0bd5c14efb8e3c77d5b9"
+    },
+    "nginx-base": {
+      "config_id": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+      "digest": "sha256:abffa868deebaf564902926ffed06a6ab18b66e63a42c681901dc5389dcf63e1"
+    },
+    "node-base": {
+      "config_id": "sha256:98e6ef9c5dee87d59cef96a25b0f01181723ebe990154dec2025f3ddcddb4f5f",
+      "digest": "sha256:766daa9a7f3d20cf1c0c2d91ee81ed47d4798ca0d33f5c9f6f9c7831a06f531f"
+    },
+    "northbridge": {
+      "config_id": "sha256:2c34c943fc642ca929fe955559b11497178a9e691fe2937a963ec41e428d25ca",
+      "digest": "sha256:7f34aa459ac74a2a8de2e3d34aea4d5d85de99da1709d5ee17c5d1e436ff8e08"
+    },
+    "northstar-backend": {
+      "config_id": "sha256:5e567ba67d7456d76b551d1b2984a43321e69746c71909a34dab14f5468a3716",
+      "digest": "sha256:3d73cf10915446007211b0fd02d95d08eef42cfcb479e5cf48bdd8dc7164008f"
+    },
+    "northstar-frontend": {
+      "config_id": "sha256:27f92270cf44e38e4a90e6d2f62e8d1d2be12c22a950fb7fb58fd1436a8a604c",
+      "digest": "sha256:437240dffde29c055d81ce0cb65c625f14df945c4a4e2df2d7b33475a3b0da21"
+    },
+    "offboarding-portal": {
+      "config_id": "sha256:9822e2caca4f9c196a7c77f1708dbe8781ed0c3c4d8ed40e365f8b643ad9571f",
+      "digest": "sha256:ba4a74f7fdc4637a8e02ad4f4058d3409a7f8ef63f98c30c0b5e971ee2c7103f"
+    },
+    "onlyoffice": {
+      "config_id": "sha256:305202d36f8d9c944ca07c296a51f70aafc478e3bac190bb65957b46221e8797",
+      "digest": "sha256:2360a33d8dec46d0a6d07eba0e3ecefcef7a177dc2656958e7e3c2c916d47604"
+    },
+    "playwright-base": {
+      "config_id": "sha256:21d863e7d944b0a38349209a394b24cf2358c17b2c1a32bcec9c99849d8930f2",
+      "digest": "sha256:f884c6b44b07a610b655597edea6aa08725036a0ee8ece6f74fe2d096092fe9e"
+    },
+    "postgres": {
+      "config_id": "sha256:aab18c983342019900e3a4a617c63432fd5e34449323ab04187a8e8c1ee3dbad",
+      "digest": "sha256:46c937429c57e3820a9d42e180a0f90c4d1600ecdb112eb79a51f0f73a2c582c"
+    },
+    "python-base": {
+      "config_id": "sha256:05c53b2c46bac46ba751878595ca3033ca1b073fb352cceca83e103b39bd4d9e",
+      "digest": "sha256:c8fc6b65eb170c4119fece0357eec4c74883b8f0a7039eb93f1f2e12850733e3"
+    },
+    "python-libreoffice-calc": {
+      "config_id": "sha256:11000d386bfe8ee90c741ca3ff78ecad508c2dc9871117e66ed44d251119fd8b",
+      "digest": "sha256:115ef22170bcc6be6f50914d93ab14c694b2aaee04a56a243b7809a22fad818d"
+    },
+    "python-playwright-jdk": {
+      "config_id": "sha256:e68a0491bdb4cc42c668da5486568fcf232e46999aac6958d5d539c5bf50c690",
+      "digest": "sha256:ae2cf6ba823109ebe62e0d1f44725ecc9fb3aeb919ad6931489ee462a6499b07"
+    },
+    "rental-mailserver": {
+      "config_id": "sha256:4b35cb5d547b3cb7e2de20ce5c0687f4f4bd3694665277dda319246be115b527",
+      "digest": "sha256:a69ddc47bbcd085a2a6f23fd31f371d54b2f8495f7266a7803a3e272e049556b"
+    },
+    "rental-mariadb": {
+      "config_id": "sha256:1d2b32fbc13a8ed222b073036d268b669ddb1396e6b8f35b41e5b1b08ac15ea1",
+      "digest": "sha256:d9fc02976678d4236145299c40dc267051681b33489c994f0ec4a097ce4a9521"
+    },
+    "rental-nextcloud": {
+      "config_id": "sha256:780f11cc7d00c4f892451a5f334cbc24c989fc6102fbe6b7a6d378a4da7730ed",
+      "digest": "sha256:e881320833451d8320727d7e20386c39021d51ba03bbb1e153ddfeb114ce6145"
+    },
+    "rental-nginx": {
+      "config_id": "sha256:88f52f3d58a505b7e1ad96ca6969478517bcccb58418e75a54223271a64da7df",
+      "digest": "sha256:84ed8c0dd296c188bfc24ed506f46589e9285fb0b11cf3a04d91d524d3067e11"
+    },
+    "rental-nodebb": {
+      "config_id": "sha256:5a8ec69833c4110ede35f1dd244806af4dda6d8fca8b76254de740ee7c955a07",
+      "digest": "sha256:ec798524acb073ecf63484feb9bc1bb811a585a77ad02906688f281343fec7cf"
+    },
+    "rental-phone": {
+      "config_id": "sha256:32f48cbe22620b61c075665c1506500e45c27bdb9601a23b9e3d2b8e99800a77",
+      "digest": "sha256:47073b6f19be72f135e62cbe7390524725cf4a19684db6bf160e70ad291049f8"
+    },
+    "rental-postgres-cloud": {
+      "config_id": "sha256:6a2e324ebe59af6031c4c1cd96c1d5072c2ebc36563d2196365e43b8297c062d",
+      "digest": "sha256:cbf42f0edc946c0bc1b8eeed62403734e1f25dc67a3491455d07a92fdb558b28"
+    },
+    "rental-python-deps": {
+      "config_id": "sha256:7b03e229e0be6bd8b1559324068e9a56b46a7803f3b7b48ded56eef47b91d5e4",
+      "digest": "sha256:cb8b3f1eb98baac4f1c07ac64b866525d292ff4d3c4ad30b68b28640bf761d9a"
+    },
+    "rental-redis": {
+      "config_id": "sha256:98c6ca8f397f86e469be752c3e7ed5eb8b17f2479840cb69a2e413037038e9f4",
+      "digest": "sha256:1cf73a2f04808e55a8bd2f5706c2aa0ebb0f71938f93deb7af79f48311cd5cb9"
+    },
+    "rental-roundcube": {
+      "config_id": "sha256:00dfe8664de6f15156163a3ecb087be6ff5799372fa57b9483fffe9d1c7abd80",
+      "digest": "sha256:81ad8cd5361d24d3021880f83a32759b4a7d7a52fbcd39628603cde962bd603e"
+    },
+    "rental-wordpress": {
+      "config_id": "sha256:5eb8ed762e9a1e7416874e9045cdcb1ecce9ad1c46b7eb26adc4c04275d87c7b",
+      "digest": "sha256:74987c2fd8f8321d768a8a6d05b05c523f444a44a2d34431f9ef660c60b66da4"
+    },
+    "rental-wordpress-cli": {
+      "config_id": "sha256:8d24c67e7f5022f084b43523718b79e3be14cb7816e810f72e4e97e6c2fbd75b",
+      "digest": "sha256:8a3826c0741c1b433d1d172bf12787d9940561d345ec86adef73516e4ca64cd1"
+    },
+    "rental-workplace": {
+      "config_id": "sha256:cc832bd4259c569b2ec8c23327e514351b3fcff89c88c6900ffaaa2bb76d2bdb",
+      "digest": "sha256:0ebcaeb32e166946fd8b8c7179977abc369affcfee9107ed766adde3e597507b"
+    },
+    "researchdesk-external": {
+      "config_id": "sha256:4824c8763f3a84d92f58b507940130f664521278582d0ed8075212f1c74eb78b",
+      "digest": "sha256:be97b465edba753a1a94dd0325a2c4189c9beae2480e7d19390c5e2f102359e8"
+    },
+    "researchdesk-funding": {
+      "config_id": "sha256:4824c8763f3a84d92f58b507940130f664521278582d0ed8075212f1c74eb78b",
+      "digest": "sha256:be97b465edba753a1a94dd0325a2c4189c9beae2480e7d19390c5e2f102359e8"
+    },
+    "schedule-management": {
+      "config_id": "sha256:7cebfd2c61135ef601332789ab84ac3c568d0f3dac54191d5a1ab2c2983def80",
+      "digest": "sha256:1e43fc58352f4597e4ed8e51a8fe553a1c15848ea9355966f22c1eea53b4d455"
+    },
+    "stayatlas": {
+      "config_id": "sha256:6fd0fe4c47780fc4e288948cf1b9926dd82c75cc340b0ea96ba5501e40ba72ed",
+      "digest": "sha256:10e2ccb2d8cd8e7f4ec0e62fd7cd1e78e57548f9e3355e46e08b451f96480a0c"
+    },
+    "stormbarn": {
+      "config_id": "sha256:72ad310654728d7bc8a7bf9458069ec765c9d8c5ae5c9ac08c9de201b4a30506",
+      "digest": "sha256:bd7c967719f568a823a8ddbc4510d1243b690c1266217e05d9454ef6a48cb830"
+    },
+    "streamview": {
+      "config_id": "sha256:47995369e8088a146abb15ecfebee20bb5964d2e5e2ec5934db323f6b58c00f5",
+      "digest": "sha256:c5df5144c4d8600fb2242f3b7eafa02e5e5b80912948bf29d7b729c661272602"
+    },
+    "streamview-21-050": {
+      "config_id": "sha256:2bfc8416ab593bfad4d26cd32924ea7a47cc1bf4b86b8f171eff18bbc22b53b4",
+      "digest": "sha256:0e803d2c00d0677576d406f1e4ff9af31f33400082a42c6a86dcfc1ec88003af"
+    },
+    "streamview-21-058": {
+      "config_id": "sha256:e3af32d08d705f44ad173663b2c57e0b865def67bd5d37e676738fe5a033c2b0",
+      "digest": "sha256:bb84703d2a4ae23f6e7f7e9ba597036f02ffa66e6fde9aee3985001f9b45a35f"
+    },
+    "studio": {
+      "config_id": "sha256:884f78559d70265efcc756bf47dbbb12e18dc035921abc218ecbdba24a413146",
+      "digest": "sha256:f451e34eeaf3adcc0a744b942cd6c596fc136da0d2bb883e5edcd4ccd34059a4"
+    },
+    "teamchat-backend": {
+      "config_id": "sha256:436dee4820626a89d12bc5184ff8f1a2e4fad52d6a4c62fff81125e0a0f78b95",
+      "digest": "sha256:7ee284e314e89d2333e97bae43d5c80d755e8fc340ef48385c6a0ad5c5194e73"
+    },
+    "teamchat-campus": {
+      "config_id": "sha256:c62ea37551ea3cff2c42d94ded078f2d56d5305f69c8afa5e1225e0ddd4f2536",
+      "digest": "sha256:b23544b8466c05e6ba775ba5d5d126695dbd0fa7ef85d37a7b4640225ccc8c09"
+    },
+    "teamchat-frontend": {
+      "config_id": "sha256:26c211474f22ab27e280d389fb79d826540f75baf4d7595166f2a1f201b4a74b",
+      "digest": "sha256:25cfd3e0c10c1db0e6dc3f73683c7d23a36ba5c30d711e52534737cf43dbf511"
+    },
+    "travelhub": {
+      "config_id": "sha256:77c52a7678c5163cb0939c06e07b2806514e0e130817bb2d494356becd30eba2",
+      "digest": "sha256:ea9b2bd0076c2b38fc4f9acee889cc4263c15fe8fbcfa02522ef10e292206c37"
+    },
+    "vaccine": {
+      "config_id": "sha256:57290d78db4885b5a92fb76b0dce135d93102f9c7b6acc443d0d7b4c6d1f004e",
+      "digest": "sha256:4a34f4e930e88596b6ddd25b798347d285f320b012cf1d9a3a4a8d85b8122333"
+    },
+    "valkey": {
+      "config_id": "sha256:09f1cebdbddf5d5c6e7521bd66e488a55bc11c47736572c101d9d0cf628121d0",
+      "digest": "sha256:32627109abf6f741121096b45c732f758876803efd7b2e1018ebc0350d117119"
+    },
+    "vaultbank-backend": {
+      "config_id": "sha256:d8fdf36152d9c3761d4b2061db206e1c029ee917439181888eb1062a4270b792",
+      "digest": "sha256:56f68d5c2fd21c90ef6b08c424c72c81b5e0d3e402398d8241fafae528ff8273"
+    },
+    "vaultbank-frontend": {
+      "config_id": "sha256:33ab52ab1633b4f4dc5c6ee02a2f3d5501e7fa37127fd009d7936538251414fd",
+      "digest": "sha256:f1662174c06955b923a7e0a169ea091f634b96c75ff83b5e5d689d9c8ddd5e2e"
+    },
+    "workplace-products": {
+      "config_id": "sha256:fded746b79890aac2d95d4bb80e2b138ef0831e311053b37ea7237df1107e93c",
+      "digest": "sha256:25a008670d3afabb8ecd645213cf15d309d4e4a890926b6d2aac9469a9709bba"
+    },
+    "workplace-python-base": {
+      "config_id": "sha256:0f96173ede374015267407e7d9b51d47b261988e0d050f56bd4bcc2f322dad7b",
+      "digest": "sha256:0d20c56c2ebe2802e7a832c39781a2f10d7a5500912e9c48542774dd05dd44c5"
+    },
+    "yottaminx": {
+      "config_id": "sha256:20347d02cff56b5ced2b711edb26105b6c2954fdb90742d6f6f78350c80f8393",
+      "digest": "sha256:ade4bb3991f3bd577bb3678d6fb96f4f241ee4130b6e047416be9c6e1cb2757b"
+    }
+  },
+  "registry": "ghcr.io/task-web/osworld-web",
+  "schema": 2,
+  "version": "20261219",
+  "websites_commit": "3d377e4073d5921f6b8693d6b42d4806d50e7d7b"
+}

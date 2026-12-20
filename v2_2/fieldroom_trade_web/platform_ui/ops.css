@@ -1,0 +1,47 @@
+/* Customs Gateway: public-service typography and clear, ruled records. */
+body[data-site=customs]{--ink:#0b0c0c;--accent:#1d70b8;--wash:#e8f1f8;--line:#b1b4b6;background:#f3f2f1;color:#0b0c0c}
+body[data-site=customs] .top{background:#0b0c0c;border-bottom:5px solid #1d70b8;height:74px}
+body[data-site=customs] .logo{border-radius:0;background:transparent;color:#fff;border:2px solid #fff}
+body[data-site=customs] .brand strong{font-size:22px;letter-spacing:0}
+body[data-site=customs] .brand small{color:#fff}
+body[data-site=customs] .layout{min-height:calc(100vh - 74px)}
+body[data-site=customs] aside{background:#f3f2f1;border-right:1px solid #b1b4b6}
+body[data-site=customs] aside button,body[data-site=customs] aside a{border-radius:0;color:#1d70b8}
+body[data-site=customs] aside button[aria-current=page]{background:#fff;border-left:4px solid #1d70b8;color:#0b0c0c}
+body[data-site=customs] main{background:#fff;max-width:none}
+body[data-site=customs] .headline{border-bottom:1px solid #b1b4b6;padding-bottom:20px}
+body[data-site=customs] .headline h1{font-size:36px;letter-spacing:0}
+body[data-site=customs] .eyebrow,body[data-site=customs] aside small{letter-spacing:.04em;color:#505a5f}
+body[data-site=customs] button,body[data-site=customs] input,body[data-site=customs] select,body[data-site=customs] dialog{border-radius:0}
+body[data-site=customs] .primary{background:#00703c;border-color:#00703c;box-shadow:0 2px 0 #002d18}
+body[data-site=customs] .table-wrap{border:0;border-radius:0}
+body[data-site=customs] th{background:#f3f2f1;color:#0b0c0c;letter-spacing:0;text-transform:none;font-size:13px}
+body[data-site=customs] th,body[data-site=customs] td{border-bottom:1px solid #b1b4b6;padding:12px 10px}
+body[data-site=customs] .tag{border-radius:0;text-transform:uppercase;letter-spacing:.03em}
+body[data-site=customs] a{text-decoration:underline}
+body[data-site=customs] :is(button,input,select,a):focus-visible{outline:3px solid #ffdd00;outline-offset:0}
+
+/* WorkDesk: compact business-application chrome and operational lists. */
+body[data-site=work]{--ink:#3c3041;--accent:#714b67;--wash:#f1eaf0;--line:#dedee1;background:#f7f7f7;color:#34343b}
+body[data-site=work] .top{height:58px;background:#4b3a49;padding:0 24px;box-shadow:0 1px 4px #0003}
+body[data-site=work] .logo{width:34px;height:34px;border-radius:4px;background:#fff;color:#714b67}
+body[data-site=work] .brand strong{font-size:17px;letter-spacing:0}
+body[data-site=work] .brand small{font-size:11px}
+body[data-site=work] .layout{min-height:calc(100vh - 58px);grid-template-columns:205px minmax(0,1fr)}
+body[data-site=work] aside{background:#fafafa;padding:22px 12px;border-color:#e2e2e2}
+body[data-site=work] aside button,body[data-site=work] aside a{border-radius:3px;padding:9px 11px}
+body[data-site=work] aside button[aria-current=page]{background:#ede5eb;color:#593d53;border-left:3px solid #714b67}
+body[data-site=work] main{padding:26px 30px;max-width:none}
+body[data-site=work] .headline h1{font-size:26px;letter-spacing:-.015em}
+body[data-site=work] .headline p{font-size:13px}
+body[data-site=work] .eyebrow,body[data-site=work] aside small{letter-spacing:.07em;color:#77717a}
+body[data-site=work] .table-wrap{border:1px solid #dedee1;border-radius:3px;box-shadow:0 1px 2px #0000000a}
+body[data-site=work] table{font-size:13px}
+body[data-site=work] th{background:#f5f5f6;color:#5e5a61;text-transform:none;letter-spacing:0;font-size:12px}
+body[data-site=work] th,body[data-site=work] td{padding:10px 12px}
+body[data-site=work] tbody tr:hover{background:#faf7fa}
+body[data-site=work] button,body[data-site=work] input,body[data-site=work] select{border-radius:3px}
+body[data-site=work] .tag{border-radius:3px}
+body[data-site=work] .balance{border-radius:3px;border-left:4px solid #714b67}
+@media(max-width:900px){body[data-site=work] .layout{grid-template-columns:168px minmax(0,1fr)}}
+@media(max-width:640px){body[data-site=work] .layout{display:block}body[data-site=work] main{padding:22px 17px}body[data-site=customs] .headline h1{font-size:28px}}

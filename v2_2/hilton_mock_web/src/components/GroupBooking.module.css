@@ -1,0 +1,261 @@
+.page {
+  color: #152d42;
+  background: #f6f5f1;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 26px 5%;
+  background: white;
+  border-bottom: 1px solid #deded6;
+}
+.brand {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  text-decoration: none;
+  color: #152d42;
+}
+.brand span {
+  display: block;
+  font: 10px Arial;
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+.hero {
+  padding: 64px 6%;
+  background: #153e43;
+  color: #fff;
+}
+.hero span {
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+.hero h1 {
+  font:
+    54px Georgia,
+    serif;
+  margin: 18px 0;
+}
+.hero p {
+  margin: 15px 0;
+  line-height: 1.6;
+}
+.page main {
+  max-width: 1240px;
+  margin: auto;
+  padding: 0 32px 48px;
+}
+.section {
+  padding: 38px 0;
+  border-bottom: 1px solid #d5d9d4;
+}
+.section h2,
+.review h2 {
+  font:
+    30px Georgia,
+    serif;
+  margin-bottom: 20px;
+}
+.page h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 8px 0 14px;
+}
+.page p,
+.page li {
+  line-height: 1.6;
+  font-size: 14px;
+  margin: 9px 0;
+}
+.page ul {
+  padding-left: 18px;
+  list-style: disc;
+}
+.hotels,
+.offers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 22px;
+}
+.hotels button,
+.card {
+  text-align: left;
+  background: white;
+  padding: 24px;
+  border: 1px solid #d5d9d4;
+  border-radius: 5px;
+}
+.hotels button[aria-pressed="true"] {
+  border: 2px solid #2d6b60;
+  background: #eaf2ed;
+}
+.page button {
+  cursor: pointer;
+}
+.card > button,
+.room button,
+.review button,
+.section > button,
+.reviewRow > button {
+  padding: 11px 18px;
+  border: 1px solid #174842;
+  border-radius: 3px;
+  margin-top: 14px;
+}
+.reviewRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+}
+.readyHint {
+  margin: 14px 0 0;
+  font-size: 13px;
+  color: #4b5d69;
+}
+.page .primary {
+  background: #174842;
+  border-color: #174842;
+  color: #ffffff;
+}
+.page .primary:hover:not(:disabled),
+.page .primary:focus-visible:not(:disabled) {
+  background: #1f5c55;
+  border-color: #1f5c55;
+  color: #ffffff;
+}
+.page button:disabled,
+.page button:disabled:hover {
+  opacity: 1;
+  background: #e7ece9;
+  border-color: #b7c4be;
+  color: #3d544f;
+  cursor: not-allowed;
+}
+.page .primary:disabled,
+.page .primary:disabled:hover {
+  opacity: 1;
+  background: #d8e2de;
+  border-color: #a4b7b0;
+  color: #2c4641;
+  cursor: not-allowed;
+}
+.room {
+  margin: 24px 0;
+  padding: 24px;
+  background: white;
+  border: 1px solid #cbd3ce;
+  border-radius: 5px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.editor {
+  border: none;
+  padding: 0;
+  min-width: 0;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.page label {
+  display: block;
+  font-size: 13px;
+  margin: 10px 0;
+}
+.page input:not([type="checkbox"]),
+.page select {
+  display: block;
+  width: 100%;
+  border: 1px solid #8d9c96;
+  border-radius: 3px;
+  background: white;
+  color: #152d42;
+  padding: 11px;
+  margin-top: 8px;
+}
+.page input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-right: 7px;
+}
+.guest {
+  padding: 20px;
+  margin: 24px 0;
+  border: 1px solid #d8dfd9;
+}
+.guest legend {
+  padding: 0 10px;
+  font-weight: 600;
+}
+.breakfast {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  font-size: 14px;
+}
+.page details {
+  margin: 14px 0;
+  font-size: 14px;
+}
+.page summary {
+  cursor: pointer;
+  color: #205f55;
+  padding: 8px 0;
+}
+.review {
+  padding: 30px;
+  background: #e6eee7;
+  border: 1px solid #89a494;
+}
+.review > div {
+  padding: 15px 0;
+  border-bottom: 1px solid #c0cfc2;
+}
+.error,
+.notice {
+  padding: 18px;
+  margin: 20px 0;
+}
+.error {
+  background: #ffeded;
+  color: #8a1b1b;
+}
+.notice {
+  background: #e1f1e5;
+}
+.page footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 12px;
+  background: #e7e8e2;
+}
+@media (max-width: 700px) {
+  .hotels,
+  .offers,
+  .fields {
+    grid-template-columns: 1fr;
+  }
+  .header,
+  .row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .page main {
+    padding: 0 16px;
+  }
+  .hero h1 {
+    font-size: 40px;
+  }
+}

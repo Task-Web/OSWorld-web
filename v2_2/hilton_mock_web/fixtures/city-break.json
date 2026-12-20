@@ -1,0 +1,339 @@
+{
+  "data": {
+    "hotel": {
+      "schemaVersion": 2,
+      "asOf": "2027-04-01T12:00:00Z",
+      "catalog": {
+        "id": "northbridge-edinburgh",
+        "content": {
+          "headline": "A welcoming stay in the heart of Edinburgh",
+          "introduction": "Discover inviting rooms, relaxed dining and thoughtful service at our city-centre hotel. Walk to museums, independent shops and historic sights, then return to a peaceful retreat.",
+          "phone": "+44 1632 960052",
+          "checkIn": "3 pm",
+          "checkOut": "11 am",
+          "benefits": [
+            "Member rates",
+            "Flexible room choices",
+            "Local experiences"
+          ],
+          "diningIntroduction": "From a relaxed breakfast to evening cocktails, find a space for every moment of your stay.",
+          "dining": [
+            {
+              "name": "The Lantern Kitchen",
+              "imageTerm": "breakfast",
+              "hours": "06:30\u201310:30 daily",
+              "description": "A breakfast buffet with cooked dishes and continental options. Included only in rates marked Breakfast Included."
+            },
+            {
+              "name": "Northbridge Lounge",
+              "imageTerm": "bar",
+              "hours": "12:00\u201323:00 daily",
+              "description": "Scottish-inspired dishes, cocktails and conversation in a relaxed setting."
+            }
+          ],
+          "location": "Explore Edinburgh from our Lantern Square address.",
+          "transport": {
+            "Parking": [
+              "Public parking nearby. No on-site parking."
+            ],
+            "Airports": [
+              "Edinburgh airport; no airport shuttle."
+            ],
+            "Nearby": [
+              "Historic city centre",
+              "Museums and galleries"
+            ]
+          },
+          "accessibility": [
+            "Step-free lobby entrance",
+            "Accessible rooms are identified in the room list. Read the features of the specific room before booking."
+          ]
+        },
+        "brand": "Northbridge Hotels",
+        "loyaltyName": "Northbridge Circle",
+        "memberDiscountBps": 500,
+        "exchangeRates": {
+          "GBP": 1,
+          "USD": 1.3,
+          "EUR": 1.17
+        },
+        "name": "Northbridge Grand Edinburgh",
+        "address": "8 Lantern Square, Edinburgh, United Kingdom",
+        "discounts": [
+          {
+            "id": "senior",
+            "label": "Senior rate",
+            "basisPoints": 1200,
+            "requires": "declaration",
+            "code": "",
+            "rateIds": [
+              "flex",
+              "breakfast"
+            ],
+            "terms": "At least one staying guest per discounted room must be aged 80 or older. Eligibility is self-declared; ID is checked at check-in."
+          },
+          {
+            "id": "military",
+            "label": "Government and military rates",
+            "basisPoints": 1500,
+            "requires": "declaration",
+            "code": "",
+            "rateIds": [
+              "flex"
+            ],
+            "terms": "A staying guest in each discounted room must be an active service member or veteran. Self-declaration; supporting ID required at check-in."
+          },
+          {
+            "id": "aaa",
+            "label": "AAA rate",
+            "basisPoints": 700,
+            "requires": "declaration",
+            "code": "",
+            "rateIds": [],
+            "terms": "A staying guest in each room must hold current AAA or CAA membership."
+          },
+          {
+            "id": "spring",
+            "label": "Spring city break",
+            "basisPoints": 1000,
+            "requires": "promotion",
+            "code": "SPRING10",
+            "rateIds": [
+              "advance"
+            ],
+            "terms": "Use SPRING10 on Advance Purchase. Non-refundable. Discounts do not stack."
+          }
+        ],
+        "addons": [
+          {
+            "id": "early",
+            "name": "Early Check-In",
+            "description": "Check in at 12 pm.",
+            "price": 2500,
+            "unit": "stay",
+            "refundable": true
+          },
+          {
+            "id": "service-animal",
+            "name": "Traveling with a service animal",
+            "description": "Notify the hotel; no additional fee.",
+            "price": 0,
+            "unit": "stay",
+            "refundable": true
+          }
+        ],
+        "policies": {
+          "Fees and charges": "All GBP prices include taxes. Optional add-ons are itemized. Display currency conversions are approximate; reservations are billed in GBP.",
+          "Families and kids": "Children count toward room capacity. Connecting rooms are subject to availability.",
+          "Parking": "No on-site parking. Public parking nearby.",
+          "Pets": "No pets. Service animals welcome.",
+          "Smoking": "This is a smoke-free property.",
+          "WiFi": "Complimentary WiFi in guest rooms and public areas."
+        },
+        "images": [
+          {
+            "alt": "Hotel lobby and front desk / reception area",
+            "src": "/hotel-photos/lobby-reception.webp"
+          },
+          {
+            "alt": "King Junior Suite",
+            "src": "/hotel-photos/king-junior-suite.webp"
+          },
+          {
+            "alt": "King Deluxe Room",
+            "src": "/hotel-photos/king-deluxe-room.webp"
+          },
+          {
+            "alt": "Northbridge Lounge hotel bar with warm lighting and booth seating",
+            "src": "/hotel-photos/northbridge-lounge-bar.webp"
+          },
+          {
+            "alt": "The Lantern Kitchen hotel breakfast buffet and sunlit dining area",
+            "src": "/hotel-photos/lantern-kitchen-breakfast.webp"
+          },
+          {
+            "alt": "Executive King Room",
+            "src": "/hotel-photos/executive-king-room.webp"
+          },
+          {
+            "alt": "Hotel lobby concierge desk and fireside lounge",
+            "src": "/hotel-photos/grand-lobby-seating.webp"
+          },
+          {
+            "alt": "King Bedroom",
+            "src": "/hotel-photos/king-bedroom.webp"
+          },
+          {
+            "alt": "Queen Bedroom",
+            "src": "/hotel-photos/queen-bedroom.webp"
+          },
+          {
+            "alt": "Guest Room",
+            "src": "/hotel-photos/double-guest-room.webp"
+          },
+          {
+            "alt": "Two Double Beds Guestroom",
+            "src": "/hotel-photos/two-double-beds-guestroom.webp"
+          },
+          {
+            "alt": "Accessible Double Bedroom",
+            "src": "/hotel-photos/accessible-double-bedroom.webp"
+          },
+          {
+            "alt": "Two Beds Accessible Room",
+            "src": "/hotel-photos/two-beds-accessible-room.webp"
+          },
+          {
+            "alt": "Hotel dining restaurant and cocktail bar with evening table seating",
+            "src": "/hotel-photos/dining-evening-room.webp"
+          },
+          {
+            "alt": "Executive lounge coffee bar and guest workspace",
+            "src": "/hotel-photos/executive-lounge.webp"
+          },
+          {
+            "alt": "Marble guest bathroom with walk-in rain shower",
+            "src": "/hotel-photos/marble-bathroom.webp"
+          },
+          {
+            "alt": "Private hotel meeting lounge and group gathering space",
+            "src": "/hotel-photos/group-meeting-lounge.webp"
+          },
+          {
+            "alt": "Lantern Square arrival courtyard and hotel lobby entrance in Edinburgh",
+            "src": "/hotel-photos/lantern-square-hotel.webp"
+          }
+        ],
+        "amenities": [
+          "Free WiFi",
+          "Non-smoking rooms",
+          "On-site restaurant",
+          "Connecting Rooms",
+          "Digital Key",
+          "Concierge",
+          "Executive lounge",
+          "Cribs",
+          "Room service",
+          "Meeting rooms",
+          "Pets not allowed"
+        ],
+        "rooms": [
+          {
+            "id": "city-king",
+            "name": "City King Room",
+            "category": "Guest Rooms",
+            "sleeps": 2,
+            "price": 10000,
+            "calendar": {
+              "2027-05-14": {
+                "price": 10000,
+                "inventory": 2
+              },
+              "2027-05-15": {
+                "price": 12000,
+                "inventory": 2
+              },
+              "2027-05-16": {
+                "price": 14000,
+                "inventory": 2
+              }
+            },
+            "image": {
+              "alt": "King Bedroom",
+              "src": "/hotel-photos/king-bedroom.webp"
+            },
+            "features": [
+              "Workspace"
+            ],
+            "description": "Relax in a spacious guest room with comfortable bedding, a work area and complimentary WiFi. Explore the room features below before choosing your stay."
+          },
+          {
+            "id": "family-suite",
+            "name": "Family Studio Suite",
+            "category": "Suites",
+            "sleeps": 4,
+            "price": 18000,
+            "calendar": {
+              "2027-05-14": {
+                "price": 18000,
+                "inventory": 2
+              },
+              "2027-05-15": {
+                "price": 20000,
+                "inventory": 2
+              },
+              "2027-05-16": {
+                "price": 22000,
+                "inventory": 2
+              }
+            },
+            "image": {
+              "alt": "King Junior Suite",
+              "src": "/hotel-photos/king-junior-suite.webp"
+            },
+            "features": [
+              "Workspace",
+              "Lounge access",
+              "Mini refrigerator"
+            ],
+            "description": "Relax in a spacious guest room with comfortable bedding, a work area and complimentary WiFi. Explore the room features below before choosing your stay."
+          }
+        ],
+        "rates": [
+          {
+            "id": "flex",
+            "name": "Flexible Rate",
+            "factor": 1,
+            "breakfast": false,
+            "refundable": true,
+            "cancellationPenalty": "first-night",
+            "noticeDays": 1
+          },
+          {
+            "id": "advance",
+            "name": "Advance Purchase",
+            "factor": 0.9,
+            "breakfast": false,
+            "refundable": false,
+            "cancellationPenalty": "full",
+            "noticeDays": 0
+          },
+          {
+            "id": "breakfast",
+            "name": "Breakfast Included",
+            "factor": 1.15,
+            "breakfast": true,
+            "refundable": true,
+            "cancellationPenalty": "first-night",
+            "noticeDays": 1
+          }
+        ]
+      },
+      "session": {
+        "arrival": "2027-05-14",
+        "departure": "2027-05-17",
+        "occupancy": [
+          {
+            "adults": 2,
+            "children": 0
+          }
+        ],
+        "special": [],
+        "promotion": "",
+        "groupCode": "",
+        "corporateCode": "",
+        "currency": "GBP",
+        "selections": [],
+        "addons": [],
+        "comments": "",
+        "guest": {},
+        "page": "home",
+        "filters": [],
+        "member": false,
+        "cookieConsent": true
+      },
+      "bookings": []
+    }
+  },
+  "note": "Northbridge Hotels Edinburgh city-break catalog"
+}

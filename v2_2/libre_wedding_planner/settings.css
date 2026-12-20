@@ -1,0 +1,9 @@
+/* The four settings cards include a calendar with an intrinsic minimum width. */
+.p-4:has(> [class~="md:w2/9"]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  align-items: start;
+}
+.p-4:has(> [class~="md:w2/9"]) > * {
+  min-width: 0;
+}

@@ -1,0 +1,148 @@
+.workspace-rail {
+  width: 96px;
+  background: linear-gradient(180deg, #3f0e40 0%, #2f0b31 100%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 10px 8px;
+  gap: 10px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.rail-workspace {
+  width: 100%;
+  height: 60px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0;
+  border: none;
+  padding: 2px 2px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.rail-workspace img {
+  width: 34px;
+  height: 34px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.rail-workspace-name {
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+  width: 100%;
+}
+
+.rail-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  align-items: stretch;
+}
+
+.rail-item {
+  width: 100%;
+  height: 64px;
+  border-radius: 14px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 6px;
+  transition: all 0.15s ease;
+  padding: 8px 10px;
+  text-align: center;
+}
+
+.rail-label {
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.rail-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.rail-item.active {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.rail-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.rail-user {
+  width: 100%;
+  height: 52px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 6px;
+  background: transparent;
+  color: #fff;
+  padding: 6px 10px;
+}
+
+.rail-user:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.rail-user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.rail-user img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rail-status {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 2px solid #3f0e40;
+}
+
+.rail-user-name {
+  font-weight: 600;
+  font-size: 12px;
+  text-align: center;
+  display: none;
+}

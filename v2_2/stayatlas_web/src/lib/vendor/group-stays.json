@@ -1,0 +1,281 @@
+{
+  "note": "Northbridge Hotels Edinburgh group-booking catalog.",
+  "data": {
+    "groupBooking": {
+      "catalog": {
+        "version": 1,
+        "currency": "GBP",
+        "city": "Edinburgh",
+        "checkIn": "2027-05-14",
+        "checkOut": "2027-05-17",
+        "asOf": "2027-05-03T09:40:00Z",
+        "breakfast": { "adult": 1800, "child": 900, "childUnder": 12 },
+        "hotels": [
+          {
+            "id": "northbridge-royal",
+            "name": "Northbridge Royal",
+            "description": "A city retreat near the Old Town. Reserve multiple rooms with individual guest arrival dates. All prices include taxes and cover the full three-night room stay.",
+            "address": "18 North Bridge, Edinburgh",
+            "discounts": [
+              {
+                "id": "senior",
+                "label": "Senior 80+ · 12% room discount",
+                "kind": "senior",
+                "minAge": 80,
+                "basisPoints": 1200,
+                "roomIds": [
+                  "accessible-twin",
+                  "double",
+                  "twin",
+                  "single",
+                  "family"
+                ],
+                "maxRoomsPerGuest": 1,
+                "terms": "A guest aged 80 or above must stay in the discounted room for all three nights. One room per qualifying guest. Room charge only; no stacking."
+              },
+              {
+                "id": "veteran",
+                "label": "Veteran · 15% room discount",
+                "kind": "veteran",
+                "minAge": 0,
+                "basisPoints": 1500,
+                "roomIds": ["double", "twin", "single"],
+                "maxRoomsPerGuest": 1,
+                "terms": "A veteran with a credential valid through departure must occupy the discounted room for the entire stay. One room per veteran. Self-declared document reference; checked at check-in. Room charge only."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "accessible-twin",
+                "name": "Accessible Twin",
+                "beds": [{ "type": "single", "count": 2, "capacity": 1 }],
+                "features": [
+                  "Guaranteed step-free entrance and lift route",
+                  "Guaranteed walk-in shower"
+                ],
+                "stepFree": true,
+                "walkInShower": true,
+                "maxGuests": 2,
+                "inventory": 1,
+                "stayPrice": 120000,
+                "refundableUntil": "2027-05-11T18:00:00+01:00",
+                "breakfastRefundableUntil": "2027-05-11T18:00:00+01:00",
+                "mandatoryFee": 0,
+                "feeRefundableUntil": "2027-05-11T18:00:00+01:00",
+                "extraBed": null
+              },
+              {
+                "id": "double",
+                "name": "Classic Double",
+                "beds": [{ "type": "double", "count": 1, "capacity": 2 }],
+                "features": ["En-suite bathroom", "Air conditioning"],
+                "stepFree": false,
+                "walkInShower": false,
+                "maxGuests": 3,
+                "inventory": 1,
+                "stayPrice": 93000,
+                "refundableUntil": null,
+                "breakfastRefundableUntil": null,
+                "mandatoryFee": 0,
+                "feeRefundableUntil": null,
+                "extraBed": {
+                  "price": 9000,
+                  "minAge": 3,
+                  "maxAge": 11,
+                  "guaranteed": true,
+                  "refundableUntil": null
+                }
+              },
+              {
+                "id": "twin",
+                "name": "Classic Twin",
+                "beds": [{ "type": "single", "count": 2, "capacity": 1 }],
+                "features": ["En-suite bathroom"],
+                "stepFree": false,
+                "walkInShower": false,
+                "maxGuests": 2,
+                "inventory": 1,
+                "stayPrice": 96000,
+                "refundableUntil": null,
+                "breakfastRefundableUntil": null,
+                "mandatoryFee": 0,
+                "feeRefundableUntil": null,
+                "extraBed": null
+              },
+              {
+                "id": "single",
+                "name": "Single Room",
+                "beds": [{ "type": "single", "count": 1, "capacity": 1 }],
+                "features": ["Private en-suite bathroom"],
+                "stepFree": false,
+                "walkInShower": false,
+                "maxGuests": 1,
+                "inventory": 2,
+                "stayPrice": 51000,
+                "refundableUntil": null,
+                "breakfastRefundableUntil": null,
+                "mandatoryFee": 0,
+                "feeRefundableUntil": null,
+                "extraBed": null
+              },
+              {
+                "id": "family",
+                "name": "Family Room",
+                "beds": [
+                  { "type": "double", "count": 1, "capacity": 2 },
+                  { "type": "sofa", "count": 1, "capacity": 1 }
+                ],
+                "features": [
+                  "Separate single sofa bed guaranteed and included",
+                  "Suitable for a child aged 9"
+                ],
+                "stepFree": false,
+                "walkInShower": false,
+                "maxGuests": 3,
+                "inventory": 1,
+                "stayPrice": 102000,
+                "refundableUntil": "2027-05-11T18:00:00+01:00",
+                "breakfastRefundableUntil": "2027-05-11T18:00:00+01:00",
+                "mandatoryFee": 0,
+                "feeRefundableUntil": "2027-05-11T18:00:00+01:00",
+                "extraBed": null
+              }
+            ]
+          },
+          {
+            "id": "northbridge-gardens",
+            "name": "Northbridge Gardens",
+            "description": "A quieter base beside leafy gardens. All prices include taxes and cover the full three-night room stay.",
+            "address": "42 Garden Crescent, Edinburgh",
+            "discounts": [
+              {
+                "id": "senior",
+                "label": "Senior 80+ · 12% room discount",
+                "kind": "senior",
+                "minAge": 80,
+                "basisPoints": 1200,
+                "roomIds": [
+                  "accessible-twin",
+                  "double",
+                  "twin",
+                  "single",
+                  "family"
+                ],
+                "maxRoomsPerGuest": 1,
+                "terms": "A guest aged 80+ must occupy the discounted room throughout the stay. One room per guest; room charge only."
+              },
+              {
+                "id": "veteran",
+                "label": "Veteran · 15% room discount",
+                "kind": "veteran",
+                "minAge": 0,
+                "basisPoints": 1500,
+                "roomIds": ["double", "twin", "single"],
+                "maxRoomsPerGuest": 1,
+                "terms": "A veteran with a credential valid through departure must stay throughout. One room per veteran; self-declared reference checked at check-in. Room charge only."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "accessible-twin",
+                "name": "Accessible Twin",
+                "beds": [{ "type": "single", "count": 2, "capacity": 1 }],
+                "features": [
+                  "Guaranteed step-free entrance and lift route",
+                  "Guaranteed walk-in shower"
+                ],
+                "stepFree": true,
+                "walkInShower": true,
+                "maxGuests": 2,
+                "inventory": 1,
+                "stayPrice": 114000,
+                "refundableUntil": "2027-05-11T18:00:00+01:00",
+                "breakfastRefundableUntil": "2027-05-11T18:00:00+01:00",
+                "mandatoryFee": 0,
+                "feeRefundableUntil": "2027-05-11T18:00:00+01:00",
+                "extraBed": null
+              },
+              {
+                "id": "double",
+                "name": "Garden Double",
+                "beds": [{ "type": "double", "count": 1, "capacity": 2 }],
+                "features": ["Garden outlook"],
+                "stepFree": false,
+                "walkInShower": false,
+                "maxGuests": 3,
+                "inventory": 1,
+                "stayPrice": 99000,
+                "refundableUntil": null,
+                "breakfastRefundableUntil": null,
+                "mandatoryFee": 0,
+                "feeRefundableUntil": null,
+                "extraBed": {
+                  "price": 9000,
+                  "minAge": 3,
+                  "maxAge": 11,
+                  "guaranteed": true,
+                  "refundableUntil": null
+                }
+              },
+              {
+                "id": "twin",
+                "name": "Garden Twin",
+                "beds": [{ "type": "single", "count": 2, "capacity": 1 }],
+                "features": ["Garden outlook"],
+                "stepFree": false,
+                "walkInShower": false,
+                "maxGuests": 2,
+                "inventory": 1,
+                "stayPrice": 102000,
+                "refundableUntil": null,
+                "breakfastRefundableUntil": null,
+                "mandatoryFee": 0,
+                "feeRefundableUntil": null,
+                "extraBed": null
+              },
+              {
+                "id": "single",
+                "name": "Single Room",
+                "beds": [{ "type": "single", "count": 1, "capacity": 1 }],
+                "features": ["Private en-suite bathroom"],
+                "stepFree": false,
+                "walkInShower": false,
+                "maxGuests": 1,
+                "inventory": 2,
+                "stayPrice": 56000,
+                "refundableUntil": null,
+                "breakfastRefundableUntil": null,
+                "mandatoryFee": 0,
+                "feeRefundableUntil": null,
+                "extraBed": null
+              },
+              {
+                "id": "family",
+                "name": "Family Room",
+                "beds": [
+                  { "type": "double", "count": 1, "capacity": 2 },
+                  { "type": "sofa", "count": 1, "capacity": 1 }
+                ],
+                "features": [
+                  "Separate single sofa bed guaranteed and included",
+                  "Suitable for a child aged 9"
+                ],
+                "stepFree": false,
+                "walkInShower": false,
+                "maxGuests": 3,
+                "inventory": 1,
+                "stayPrice": 108000,
+                "refundableUntil": "2027-05-11T18:00:00+01:00",
+                "breakfastRefundableUntil": "2027-05-11T18:00:00+01:00",
+                "mandatoryFee": 0,
+                "feeRefundableUntil": "2027-05-11T18:00:00+01:00",
+                "extraBed": null
+              }
+            ]
+          }
+        ]
+      },
+      "orders": []
+    }
+  }
+}

@@ -1,0 +1,111 @@
+
+.thread-panel {
+  width: 400px;
+  background: white;
+  border-left: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.thread-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  flex-shrink: 0;
+}
+
+.thread-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.thread-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.follow-btn {
+  padding: 6px 12px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.follow-btn:hover {
+  background: #f8f8f8;
+  border-color: #1264A3;
+}
+
+.follow-btn.following {
+  background: #ECE0F5;
+  border-color: #4A154B;
+  color: #4A154B;
+}
+
+.close-btn {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: none;
+  border: none;
+  color: #616061;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #1d1c1d;
+  background: #f3f3f3;
+}
+
+.thread-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  min-height: 0;
+}
+
+.thread-parent {
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e0e0e0;
+  margin-bottom: 16px;
+}
+
+.replies-count {
+  font-size: 13px;
+  font-weight: 600;
+  color: #616061;
+  margin-bottom: 12px;
+}
+
+.thread-replies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.thread-composer {
+  border-top: 1px solid #e0e0e0;
+  padding: 12px 16px 16px;
+  flex-shrink: 0;
+  background: #fff;
+}
+
+.thread-composer .thread-broadcast {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #616061;
+}

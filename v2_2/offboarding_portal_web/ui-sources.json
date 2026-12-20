@@ -1,0 +1,80 @@
+{
+  "schema": "task2102-ui-reuse-1",
+  "entries": [
+    {
+      "site": "google-drive",
+      "repository": "https://github.com/mkhalidh/Google_Drive",
+      "commit": "cf787fe60b5546933dba88e00cd3d8093e5c986a",
+      "license": "MIT (Google Drive declaration in README; standalone file absent)",
+      "source_files": {
+        "src/css/Header.css": "f2a53274f7e72a0f0eeabf5b936db761a703002eb11bda23a0b2b1f77f7d3f3f",
+        "src/css/sidebar.css": "507a912b83f00ada60dcf392cec3659b0332be37f4550a583e970d3f1236fd2a",
+        "src/css/data.css": "ec52c0d62977e671740529b293bc86758a43dec33a1e5aebbc5310d691a3c2a7",
+        "src/Header.jsx": "0037abfccc225a28c6b5bffe3adcd136260237a2ef6ed82e9db037a150cae177",
+        "src/Sidebar.jsx": "d043549fe89f96651ec73d447f23d499f1e8662c12bf362b78c4c6a7ee72a8db",
+        "src/App.jsx": "2d9074fecbb64eca51a2b4e492872fcd1cf5d55867bd5b5146915cae31fcbe69"
+      },
+      "reuse": "Copied CSS, adapted header/sidebar/file-row markup and DriveLogo polygons; backend/auth/storage replaced with synthetic task services."
+    },
+    {
+      "site": "onedrive",
+      "repository": "https://github.com/spencerwooo/onedrive-vercel-index",
+      "commit": "bc82aff86de69e1e717b94b600f8ccaba6c57369",
+      "license": "MIT (bundled upstream license)",
+      "source_files": {
+        "src/utils/getFileIcon.ts": "efe62789d517cafdcad5a6534227724dbadb89904beb41a7af0b45ba582f58c7",
+        "src/components/FileListing.tsx": "a2f0ecbe8d4796ec7edf9586480df0e3900448373f60c3c7eb83ec684fa2c836",
+        "src/components/Breadcrumb.tsx": "10d3f37bbd64fc7f40d863639a8e325282d99ab4ab5bad9ed8a0180ea665cb49"
+      },
+      "reuse": "Adapted extension parsing, partial/all selection and breadcrumb path logic; Microsoft 365 shell implemented for task. This is not a full deployment of the upstream index."
+    },
+    {
+      "site": "university",
+      "repository": "https://github.com/jaydipmodasiya/university_portal",
+      "commit": "8a511c2c2ebce113b8bfba98ff0b049bace34606",
+      "license": "MIT (bundled upstream license)",
+      "source_files": {
+        "assets/css/main.css": "439adeee153311afd25bc4e364961fb45f825e78a5963229fcb68a6a14ffc00b",
+        "index.php": "63e59d1c6faf4908e4684bcdfd2964940c4658c269ab1b105bbac6a15d21a210",
+        "assets/images/bs.jpg": "78807d4a5dc51988c4b0d1b91ab8bcff5b16ef34c2910fb42258ff132183f23e"
+      },
+      "reuse": "Copied campus photograph and theme CSS; adapted institutional navigation/hero/cards to staff departure modules."
+    }
+  ],
+  "official_reference": "https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro",
+  "education": "Independently implemented Perplexity-style local simulation. Login/verification flow inspired by official help. Task sponsorship and expiry are synthetic, not real vendor terms.",
+  "vendored_files": {
+    "university.css": "439adeee153311afd25bc4e364961fb45f825e78a5963229fcb68a6a14ffc00b",
+    "onedrive-list.js": "7190a9d3c50b78306a3a7ea0db206f4bc5f3e8caf45343bc5ad30cc6692a1239",
+    "google-drive.css": "1926514405c877610029b380da08e94be178ac1f9cafef3a80ee1d2b00f1842d",
+    "campus.jpg": "78807d4a5dc51988c4b0d1b91ab8bcff5b16ef34c2910fb42258ff132183f23e",
+    "licenses/google-drive-MIT.txt": "ba91cc0ebb70521456ddd127667fa7a6adde64c9777885acefeb66d894b8dbed",
+    "licenses/onedrive-MIT.txt": "0a917fa9f2460a61cc21cc9bb4f0f25ffff4759b91510442aba5e0d74a56389d",
+    "licenses/university-MIT.txt": "002c2696d92b5c8cf956c11072baa58eaf9f6ade995c031ea635c6a1ee342ad1",
+    "fonts/poppins-2.woff2": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149",
+    "fonts/googlesans-0.woff2": "3f43e613a4176decfb0ab2e4cf68bfcfbebe9eee1a3de080c4115426258fa32f",
+    "fonts/fonts.css": "8e7ea85a50b6eb3fd20ab5009f40daa681d1e32852d34595a78902438c08b0d6",
+    "fonts/poppins-3.woff2": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526",
+    "fonts/roboto-0.woff2": "1404ca348bd75ef836f4dd8b6f2cc719458642d1237c368296b2fc652dca47dc",
+    "fonts/sourceserif4-0.woff2": "382475f38242c52d42a3e5ff8dc69b5d73f10d0d21e4550b5fe232984688779a",
+    "fonts/selawk.ttf": "e9d98518d8ac2817782a9a382430463a2e0793ea68350b695bb727d9a830ee1c",
+    "fonts/selawksb.ttf": "0a9e9d0549a10f24bef9b3a29e06fe6e0b5c21e7a784c503b048a307841a7783",
+    "fonts/sourceserif4-OFL.txt": "5f94c3fd3a23131a417ab5a0c8452de57e70c3cfb9f604d88241f7065ebf9fd9",
+    "fonts/ibmplexsans-OFL.txt": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+    "fonts/ibmplexsans-0.woff2": "e2291e842cf5af167122a22881a740c7f2dda7716f1e8cd76680264f4a859470",
+    "fonts/poppins-OFL.txt": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+    "fonts/selawik-OFL.txt": "77b7c2506d4efb22e09c8ccf10159f4956eab3ef7c007fef95de136bcf45300c",
+    "fonts/inter-0.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+    "fonts/roboto-OFL.txt": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+    "fonts/selawkb.ttf": "f0db5e174a90e0956ad7d2844bdca1d5e6da92ec65b2c04e57ba9b180668c904",
+    "fonts/poppins-1.woff2": "cd36de204aca2d5fa263a731f7c20009b5e3d754ba1f1e03c33e93a48f3e7446",
+    "fonts/inter-OFL.txt": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+    "fonts/googlesans-OFL.txt": "2b75ef20f13d83a7514aee452c4782c20cdc9ff2dee17600f44d37a06d4fb958",
+    "fonts/poppins-0.woff2": "7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f"
+  },
+  "typography": {
+    "manifest": "static/vendor/fonts/SOURCES.md",
+    "notices": "web/vendor/fonts/*-OFL.txt",
+    "perplexity": "Inter and Source Serif 4 open alternatives; no claim of exact proprietary font reproduction"
+  }
+}

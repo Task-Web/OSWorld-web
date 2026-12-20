@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resident Portal</title>
+  <link rel="stylesheet" href="/static/tenant/style.css">
+  <script defer src="/static/tenant/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to application</a>
+  <header>
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 13.5 14 5l10 8.5"></path>
+        <path d="M7 11.5V23h14V11.5"></path>
+        <path d="M11.5 23v-6.5h5V23"></path>
+      </svg>
+      <span>Resident Portal</span>
+    </a>
+    <span class="strap">RESIDENT APPLICATION PORTAL</span>
+    <nav id="header-nav" aria-label="Primary navigation">
+      <a href="/" class="active">My application</a>
+    </nav>
+  </header>
+  <main id="main">
+    <p class="loading">Loading your application…</p>
+  </main>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <footer>
+    <div class="footer-inner">
+      <span>Resident Portal · Your application and tenancy documents</span>
+      <div class="footer-links" id="footer-links">
+        <a href="/">My application</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,308 @@
+{
+  "data": {
+    "hotel": {
+      "schemaVersion": 2,
+      "asOf": "2027-04-01T12:00:00Z",
+      "catalog": {
+        "id": "northbridge-garden-edinburgh",
+        "content": {
+          "headline": "A garden retreat with room to unwind",
+          "introduction": "Relax in a spacious studio suite at our garden hotel. A limited number of rooms are available for this weekend.",
+          "phone": "+44 1632 960052",
+          "checkIn": "3 pm",
+          "checkOut": "11 am",
+          "benefits": [
+            "Member rates",
+            "Flexible room choices",
+            "Local experiences"
+          ],
+          "diningIntroduction": "From a relaxed breakfast to evening cocktails, find a space for every moment of your stay.",
+          "dining": [
+            {
+              "name": "The Lantern Kitchen",
+              "imageTerm": "breakfast",
+              "hours": "06:30\u201310:30 daily",
+              "description": "A breakfast buffet with cooked dishes and continental options. Included only in rates marked Breakfast Included."
+            },
+            {
+              "name": "Northbridge Lounge",
+              "imageTerm": "bar",
+              "hours": "12:00\u201323:00 daily",
+              "description": "Scottish-inspired dishes, cocktails and conversation in a relaxed setting."
+            }
+          ],
+          "location": "Explore Edinburgh from our Lantern Square address.",
+          "transport": {
+            "Parking": [
+              "Complimentary parking for one car per room."
+            ],
+            "Airports": [
+              "Edinburgh airport; no airport shuttle."
+            ],
+            "Nearby": [
+              "Historic city centre",
+              "Museums and galleries"
+            ]
+          },
+          "accessibility": [
+            "Step-free lobby entrance",
+            "Accessible rooms are identified in the room list. Read the features of the specific room before booking."
+          ]
+        },
+        "brand": "Northbridge Hotels",
+        "loyaltyName": "Northbridge Circle",
+        "memberDiscountBps": 800,
+        "exchangeRates": {
+          "GBP": 1,
+          "USD": 1.3,
+          "EUR": 1.17
+        },
+        "name": "Northbridge Garden Edinburgh",
+        "address": "24 Garden Lane, Edinburgh, United Kingdom",
+        "discounts": [
+          {
+            "id": "senior",
+            "label": "Senior rate",
+            "basisPoints": 2000,
+            "requires": "declaration",
+            "code": "",
+            "rateIds": [
+              "flex",
+              "breakfast"
+            ],
+            "terms": "At least one staying guest per discounted room must be aged 80 or older. Eligibility is self-declared; ID is checked at check-in."
+          }
+        ],
+        "addons": [
+          {
+            "id": "early",
+            "name": "Early Check-In",
+            "description": "Check in at 12 pm.",
+            "price": 6000,
+            "unit": "room-night",
+            "refundable": true
+          },
+          {
+            "id": "service-animal",
+            "name": "Traveling with a service animal",
+            "description": "Notify the hotel; no additional fee.",
+            "price": 0,
+            "unit": "stay",
+            "refundable": true
+          }
+        ],
+        "policies": {
+          "Fees and charges": "All GBP prices include taxes. Optional add-ons are itemized. Display currency conversions are approximate; reservations are billed in GBP.",
+          "Families and kids": "Children count toward room capacity. Connecting rooms are subject to availability.",
+          "Parking": "Complimentary on-site parking for one car per room.",
+          "Pets": "No pets. Service animals welcome.",
+          "Smoking": "This is a smoke-free property.",
+          "WiFi": "Complimentary WiFi in guest rooms and public areas."
+        },
+        "images": [
+          {
+            "alt": "Hotel lobby and front desk / reception area",
+            "src": "/hotel-photos/lobby-reception.webp"
+          },
+          {
+            "alt": "King Junior Suite",
+            "src": "/hotel-photos/king-junior-suite.webp"
+          },
+          {
+            "alt": "King Deluxe Room",
+            "src": "/hotel-photos/king-deluxe-room.webp"
+          },
+          {
+            "alt": "Northbridge Lounge hotel bar with warm lighting and booth seating",
+            "src": "/hotel-photos/northbridge-lounge-bar.webp"
+          },
+          {
+            "alt": "The Lantern Kitchen hotel breakfast buffet and sunlit dining area",
+            "src": "/hotel-photos/lantern-kitchen-breakfast.webp"
+          },
+          {
+            "alt": "Executive King Room",
+            "src": "/hotel-photos/executive-king-room.webp"
+          },
+          {
+            "alt": "Hotel lobby concierge desk and fireside lounge",
+            "src": "/hotel-photos/grand-lobby-seating.webp"
+          },
+          {
+            "alt": "King Bedroom",
+            "src": "/hotel-photos/king-bedroom.webp"
+          },
+          {
+            "alt": "Queen Bedroom",
+            "src": "/hotel-photos/queen-bedroom.webp"
+          },
+          {
+            "alt": "Guest Room",
+            "src": "/hotel-photos/double-guest-room.webp"
+          },
+          {
+            "alt": "Two Double Beds Guestroom",
+            "src": "/hotel-photos/two-double-beds-guestroom.webp"
+          },
+          {
+            "alt": "Accessible Double Bedroom",
+            "src": "/hotel-photos/accessible-double-bedroom.webp"
+          },
+          {
+            "alt": "Two Beds Accessible Room",
+            "src": "/hotel-photos/two-beds-accessible-room.webp"
+          },
+          {
+            "alt": "Hotel dining restaurant and cocktail bar with evening table seating",
+            "src": "/hotel-photos/dining-evening-room.webp"
+          },
+          {
+            "alt": "Executive lounge coffee bar and guest workspace",
+            "src": "/hotel-photos/executive-lounge.webp"
+          },
+          {
+            "alt": "Marble guest bathroom with walk-in rain shower",
+            "src": "/hotel-photos/marble-bathroom.webp"
+          },
+          {
+            "alt": "Private hotel meeting lounge and group gathering space",
+            "src": "/hotel-photos/group-meeting-lounge.webp"
+          },
+          {
+            "alt": "Lantern Square arrival courtyard and hotel lobby entrance in Edinburgh",
+            "src": "/hotel-photos/lantern-square-hotel.webp"
+          }
+        ],
+        "amenities": [
+          "Free WiFi",
+          "Non-smoking rooms",
+          "On-site restaurant",
+          "Connecting Rooms",
+          "Digital Key",
+          "Concierge",
+          "Executive lounge",
+          "Cribs",
+          "Room service",
+          "Meeting rooms",
+          "Pets not allowed"
+        ],
+        "rooms": [
+          {
+            "id": "city-king",
+            "name": "City King Room",
+            "category": "Guest Rooms",
+            "sleeps": 2,
+            "price": 21000,
+            "calendar": {
+              "2027-06-04": {
+                "price": 21000,
+                "inventory": 0
+              },
+              "2027-06-05": {
+                "price": 23000,
+                "inventory": 0
+              },
+              "2027-06-06": {
+                "price": 25000,
+                "inventory": 0
+              }
+            },
+            "image": {
+              "alt": "King Bedroom",
+              "src": "/hotel-photos/king-bedroom.webp"
+            },
+            "features": [
+              "Workspace"
+            ],
+            "description": "Sold out for these dates; select the studio suite."
+          },
+          {
+            "id": "family-suite",
+            "name": "Family Studio Suite",
+            "category": "Suites",
+            "sleeps": 4,
+            "price": 29000,
+            "calendar": {
+              "2027-06-04": {
+                "price": 29000,
+                "inventory": 1
+              },
+              "2027-06-05": {
+                "price": 31000,
+                "inventory": 1
+              },
+              "2027-06-06": {
+                "price": 33000,
+                "inventory": 1
+              }
+            },
+            "image": {
+              "alt": "King Junior Suite",
+              "src": "/hotel-photos/king-junior-suite.webp"
+            },
+            "features": [
+              "Workspace",
+              "Lounge access",
+              "Mini refrigerator"
+            ],
+            "description": "Relax in a spacious guest room with comfortable bedding, a work area and complimentary WiFi. Explore the room features below before choosing your stay."
+          }
+        ],
+        "rates": [
+          {
+            "id": "flex",
+            "name": "Flexible Rate",
+            "factor": 1,
+            "breakfast": false,
+            "refundable": true,
+            "cancellationPenalty": "first-night",
+            "noticeDays": 1
+          },
+          {
+            "id": "advance",
+            "name": "Advance Purchase",
+            "factor": 0.9,
+            "breakfast": false,
+            "refundable": false,
+            "cancellationPenalty": "full",
+            "noticeDays": 0
+          },
+          {
+            "id": "breakfast",
+            "name": "Breakfast Included",
+            "factor": 1.15,
+            "breakfast": true,
+            "refundable": true,
+            "cancellationPenalty": "first-night",
+            "noticeDays": 1
+          }
+        ]
+      },
+      "session": {
+        "arrival": "2027-06-04",
+        "departure": "2027-06-07",
+        "occupancy": [
+          {
+            "adults": 2,
+            "children": 0
+          }
+        ],
+        "special": [],
+        "promotion": "",
+        "groupCode": "",
+        "corporateCode": "",
+        "currency": "GBP",
+        "selections": [],
+        "addons": [],
+        "comments": "",
+        "guest": {},
+        "page": "home",
+        "filters": [],
+        "member": false,
+        "cookieConsent": true
+      },
+      "bookings": []
+    }
+  },
+  "note": "Northbridge Hotels Edinburgh garden suite catalog"
+}

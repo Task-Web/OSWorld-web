@@ -1,0 +1,19 @@
+# Unified Python dependencies for task_2_086 (moodle + teacher mailhub + teacher teamchat + runtime/web)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+pydantic-settings>=2.4.0
+python-dotenv>=1.0.1
+httpx>=0.27.0,<1.0
+mcp>=1.24.0,<2.0.0
+lxml>=6.0,<7
+Pillow>=11,<14
+python-pptx
+openpyxl
+numpy
+pymupdf
+pypdf
+requests
+opencv-python-headless
+beautifulsoup4
+scipy

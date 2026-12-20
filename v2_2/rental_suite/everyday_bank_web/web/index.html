@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Everyday Bank · Internet Banking</title>
+  <link rel="stylesheet" href="/static/bank/style.css">
+  <script defer src="/static/bank/app.js"></script>
+</head>
+<body>
+  <aside>
+    <a class="brand" href="/banking/accounts">
+      <span class="bank-mark" aria-hidden="true">EB</span>
+      <span class="brand-name">Everyday Bank</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="/banking/accounts">
+        <svg class="nav-ico" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2.5" y="4.5" width="15" height="11" rx="2"></rect>
+          <path d="M2.5 8.5h15"></path>
+          <path d="M6 12.25h3"></path>
+        </svg>
+        <span>Accounts</span>
+      </a>
+      <a href="/banking/move_money/pay_anyone">
+        <svg class="nav-ico" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 7h11.5"></path>
+          <path d="M12 3.5L15.5 7 12 10.5"></path>
+          <path d="M16 13H4.5"></path>
+          <path d="M8 9.5L4.5 13 8 16.5"></path>
+        </svg>
+        <span>Move Money</span>
+      </a>
+      <a href="/banking/activity">
+        <svg class="nav-ico" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 5.5h12"></path>
+          <path d="M4 10h12"></path>
+          <path d="M4 14.5h8"></path>
+        </svg>
+        <span>Activity</span>
+      </a>
+    </nav>
+    <div class="aside-foot">
+      <div class="aside-user">
+        <span class="aside-avatar" id="aside-avatar" aria-hidden="true">AM</span>
+        <div class="aside-meta">
+          <div class="aside-name" id="aside-name">Alex Morgan</div>
+          <small>Osko / PayID Enabled · AUD</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <main id="main">
+    <p class="loading">Loading accounts…</p>
+  </main>
+  <dialog id="interrupted" aria-label="Payment interrupted">
+    <div class="dlg-head">Payment interrupted</div>
+    <p>We didn't receive instant settlement confirmation before the connection timed out. Your account balance or pending activity may already reflect this transfer — please check <strong>Activity</strong> before submitting again.</p>
+    <button type="button" id="dismiss">OK</button>
+  </dialog>
+</body>
+</html>

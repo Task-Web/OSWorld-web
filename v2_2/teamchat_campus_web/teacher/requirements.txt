@@ -1,0 +1,3 @@
+-r ../backend/requirements.txt
+lxml>=6.0,<7
+Pillow>=11,<14
