@@ -1,4 +1,4 @@
-ARG WORKPLACE_PYTHON_BASE_IMAGE=ghcr.io/xlang-ai/osworld-web/workplace-python-base@sha256:0d20c56c2ebe2802e7a832c39781a2f10d7a5500912e9c48542774dd05dd44c5
+ARG WORKPLACE_PYTHON_BASE_IMAGE=ghcr.io/task-web/osworld-web/workplace-python-base@sha256:0d20c56c2ebe2802e7a832c39781a2f10d7a5500912e9c48542774dd05dd44c5
 FROM ${WORKPLACE_PYTHON_BASE_IMAGE}
 
 WORKDIR /app

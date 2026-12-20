@@ -1,4 +1,4 @@
-ARG NGINX_BASE_IMAGE=ghcr.io/xlang-ai/osworld-web/nginx-base@sha256:abffa868deebaf564902926ffed06a6ab18b66e63a42c681901dc5389dcf63e1
+ARG NGINX_BASE_IMAGE=ghcr.io/task-web/osworld-web/nginx-base@sha256:abffa868deebaf564902926ffed06a6ab18b66e63a42c681901dc5389dcf63e1
 
 FROM ${NGINX_BASE_IMAGE}
 COPY nginx.conf /etc/nginx/conf.d/default.conf

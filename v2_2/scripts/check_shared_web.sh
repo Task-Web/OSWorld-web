@@ -3,6 +3,8 @@
 set -euo pipefail
 version=${1:?pass the date tag}
 [[ $version =~ ^[0-9]{8}$ ]]
+registry=$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1]))["registry"])' \
+  "$(dirname "$0")/../docs/releases/$version.json")
 net="shared-web-$$"
 containers=()
 cleanup() {
@@ -12,7 +14,7 @@ cleanup() {
 docker network create --internal "$net" >/dev/null
 trap cleanup EXIT
 for name in teamchat-backend mailhub-backend vaultbank-backend teamchat-frontend mailhub-frontend vaultbank-frontend calendar; do
-  image="ghcr.io/xlang-ai/osworld-web/$name:$version"
+  image="$registry/$name:$version"
   docker pull --quiet --platform linux/amd64 "$image"
   docker run -d --pull never --name "$net-$name" --network "$net" --network-alias "$name" \
     -e TEAMCHAT_INTEGRATION_KEY=smoke -e MAILHUB_OPERATOR_KEY=smoke -e BANK_OPERATOR_KEY=smoke \

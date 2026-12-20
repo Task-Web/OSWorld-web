@@ -1,4 +1,4 @@
-FROM ghcr.io/xlang-ai/osworld-web/playwright-base@sha256:f884c6b44b07a610b655597edea6aa08725036a0ee8ece6f74fe2d096092fe9e
+FROM ghcr.io/task-web/osworld-web/playwright-base@sha256:f884c6b44b07a610b655597edea6aa08725036a0ee8ece6f74fe2d096092fe9e
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends openjdk-17-jdk-headless && rm -rf /var/lib/apt/lists/*
 RUN uv pip install --system --no-cache --break-system-packages \
     numpy==1.26.4 scipy==1.16.1 shapely==2.1.1 pymupdf==1.26.4 requests==2.31.0 \

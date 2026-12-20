@@ -32,7 +32,7 @@ python3 scripts/build_web.py --inputs "$INPUTS" rental-workplace
 
 | Machine with package access | How the companion gets images |
 | --- | --- |
-| Companion | Log in and run `pull` on the companion. |
+| Companion | Run `pull` on the companion. |
 | Controller | Enable the Harness relay. The companion downloads missing dated images. |
 | Separate download host | Run `export` there, then `import` on the offline companion. |
 
@@ -52,7 +52,7 @@ flags for a subset. Only dated release manifests (schema 2) are supported.
 
 The selected manifest supplies both the organization and the date.
 For example, the bundled `20261219` manifest resolves `meridian` to
-`ghcr.io/xlang-ai/osworld-web/meridian:20261219`. Logging in only
+`ghcr.io/task-web/osworld-web/meridian:20261219`. Logging in only
 authenticates the pull. To pull from another organization, pass its
 generated manifest explicitly:
 
@@ -65,10 +65,9 @@ For task-based selection, use the [OSWorld-V2 runner CLI](publish-ghcr.md#4-chec
 ## Pull on a connected machine
 
 For private packages, sign in with an account that has package read access.
-Skip login for public packages.
+The bundled 20261219 release supports anonymous pulls.
 
 ```bash
-docker login ghcr.io
 python3 scripts/web_images.py pull --image meridian --image nginx-base
 ```
 
@@ -129,7 +128,7 @@ without a registry login.
 
 | Symptom | What to check |
 | --- | --- |
-| A preview pull is denied | Check package read access or [build locally](../README.md#build-locally). |
+| A private mirror denies a pull | Check package read access or [build locally](../README.md#build-locally). |
 | A build input is missing | Check dataset approval and the active Python environment. With `--inputs`, provide every required archive. |
 | The release file already exists | Choose an unused date. The publisher will not overwrite an existing manifest. |
 | An upload stops partway through | Retry with the same date, inputs and build cache. Matching tags are reused. Investigate conflicting tags before publishing again. |

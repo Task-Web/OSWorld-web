@@ -1,4 +1,4 @@
-ARG PYTHON_BASE_IMAGE=ghcr.io/xlang-ai/osworld-web/python-base@sha256:c8fc6b65eb170c4119fece0357eec4c74883b8f0a7039eb93f1f2e12850733e3
+ARG PYTHON_BASE_IMAGE=ghcr.io/task-web/osworld-web/python-base@sha256:c8fc6b65eb170c4119fece0357eec4c74883b8f0a7039eb93f1f2e12850733e3
 FROM ${PYTHON_BASE_IMAGE} AS catalogue-media
 ARG STORMBARN_MEDIA_BASE_URL
 WORKDIR /build

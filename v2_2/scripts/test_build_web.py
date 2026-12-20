@@ -101,7 +101,7 @@ class BuildWebTests(unittest.TestCase):
 
     def test_complete_plan_no_docker_or_git(self):
         with patch("sys.stdout", new_callable=io.StringIO) as out, patch.object(
-            sys, "argv", ["build_web.py", "--all", "--dry-run", "--push-ghcr", "xlang-ai",
+            sys, "argv", ["build_web.py", "--all", "--dry-run", "--push-ghcr", "task-web",
                           "--tag", "20270115"]
         ), patch.object(web.subprocess, "run") as run:
             web.main()
@@ -110,7 +110,7 @@ class BuildWebTests(unittest.TestCase):
             json.loads(web.dated_release.manifest_path("20261219").read_text())["images"]
         ) | {"eventix_21_021"}
         pushes = [line for line in out.getvalue().splitlines() if line.startswith("Push ")]
-        self.assertCountEqual(pushes, [f"Push ghcr.io/xlang-ai/osworld-web/{n}:20270115"
+        self.assertCountEqual(pushes, [f"Push ghcr.io/task-web/osworld-web/{n}:20270115"
                                       for n in expected])
         self.assertIn("Build osworld-web-local/libre-wedding-planner-frontend:", out.getvalue())
 
@@ -129,7 +129,7 @@ class BuildWebTests(unittest.TestCase):
             self.assertTrue(all(c[:3] == ["docker", "buildx", "build"] or c[0] == sys.executable
                                 for c in commands))
             publish.assert_not_called()
-            self.invoke(*args, "--push-ghcr", "xlang-ai", "--source-commit", "b" * 40)
+            self.invoke(*args, "--push-ghcr", "task-web", "--source-commit", "b" * 40)
             publish.assert_called_once()
             self.assertEqual(len(publish.call_args.args[0]), 70)
             self.assertEqual(publish.call_args.args[-2:], ("20270115", "b" * 40))

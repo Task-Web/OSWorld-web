@@ -3,7 +3,7 @@
 Reusable, offline-ready headless capability runtime combining Python 3.12,
 LibreOffice Calc (`soffice --headless`), and an ASGI HTTP stack.
 
-- **GHCR image**: `ghcr.io/xlang-ai/osworld-web/python-libreoffice-calc:20261219`
+- **GHCR image**: `ghcr.io/task-web/osworld-web/python-libreoffice-calc:20261219`
 - **Base image**: locked `osworld-web/python-base` L0 image (`base/base-images.lock.json`)
 - **Platform**: single-architecture `linux/amd64`
 
@@ -54,7 +54,7 @@ docker run --rm --network=none \
   -v /path/to/pkg:/app/my_pkg:ro \
   -v /path/to/data:/data \
   -e PORT=8000 \
-  ghcr.io/xlang-ai/osworld-web/python-libreoffice-calc:20261219 \
+  ghcr.io/task-web/osworld-web/python-libreoffice-calc:20261219 \
   uvicorn my_pkg.app:create_app --factory --host 0.0.0.0 --port 8000
 ```
 

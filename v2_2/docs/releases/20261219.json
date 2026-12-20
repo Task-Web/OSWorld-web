@@ -282,7 +282,7 @@
       "digest": "sha256:ade4bb3991f3bd577bb3678d6fb96f4f241ee4130b6e047416be9c6e1cb2757b"
     }
   },
-  "registry": "ghcr.io/xlang-ai/osworld-web",
+  "registry": "ghcr.io/task-web/osworld-web",
   "schema": 2,
   "version": "20261219",
   "websites_commit": "3d377e4073d5921f6b8693d6b42d4806d50e7d7b"

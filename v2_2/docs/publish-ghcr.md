@@ -10,7 +10,7 @@ the runner in the second.
 | Where | File | Purpose |
 | --- | --- | --- |
 | OSWorld-web | `v2_2/docs/releases/20270115.json` | The publisher generates this manifest. It tells the download and verification tools where to find each image and which digests to expect. |
-| OSWorld-V2 | [`runner/web_release.json`](https://github.com/xlang-ai/OSWorld-V2/blob/dd22699b1d42d09f4269371550e0efb13f079c63/runner/web_release.json) | You set the global registry and version here. The V2.2 runner and Host Artifact Relay read this file. |
+| OSWorld-V2 | [`runner/web_release.json`](https://github.com/xlang-ai/OSWorld-V2/blob/77861b3fcec6538505d873e900ae02f2d3de6fb5/runner/web_release.json) | You set the global registry and version here. The V2.2 runner and Host Artifact Relay read this file. |
 
 If someone else has published the images, get their release manifest and
 start at [step 2](#2-verify-the-release).
@@ -73,7 +73,7 @@ These instructions target the staged runner in
 If your checkout lacks the configuration file, use a revision containing
 the V2.2 runner.
 
-Edit [`runner/web_release.json`](https://github.com/xlang-ai/OSWorld-V2/blob/dd22699b1d42d09f4269371550e0efb13f079c63/runner/web_release.json).
+Edit [`runner/web_release.json`](https://github.com/xlang-ai/OSWorld-V2/blob/77861b3fcec6538505d873e900ae02f2d3de6fb5/runner/web_release.json).
 Copy just the two top-level fields `registry` and `version` from the
 verified release manifest. For this example the complete file is:
 
@@ -109,11 +109,11 @@ If the CLI asks for `--image` or `--all`, you are still in OSWorld-web.
 
 If the Host Artifact Relay runs from another checkout, update its copy
 of `runner/web_release.json` too. Restart the relay using your existing
-controller settings and the [V2.2 runner quick start](https://github.com/xlang-ai/OSWorld-V2/blob/dd22699b1d42d09f4269371550e0efb13f079c63/docs/QUICKSTART_V2_2.md).
+controller settings and the [V2.2 runner quick start](https://github.com/xlang-ai/OSWorld-V2/blob/77861b3fcec6538505d873e900ae02f2d3de6fb5/docs/QUICKSTART_V2_2.md).
 
 | GHCR access | Relay options in PR #518 |
 | --- | --- |
-| Public | Use `--oci_auth_mode ghcr`. Omit the GHCR username and token file, including any values supplied through environment variables. |
+| Public | Use `--oci_auth_mode none`. Omit the GHCR username and token file, including any values supplied through environment variables. |
 | Private | Use `--oci_auth_mode ghcr --oci_ghcr_user USER --oci_ghcr_token_file PATH`. Keep the token file on the controller and use an account with package read access. |
 
 In GHCR mode, `--oci_upstream_url` sets a backup for missing images.

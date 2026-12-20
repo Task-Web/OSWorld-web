@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "registry": "ghcr.io/xlang-ai",
+  "registry": "ghcr.io/task-web",
   "images": [
     {
       "name": "python-base",
       "repository": "osworld-web/python-base",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:c8fc6b65eb170c4119fece0357eec4c74883b8f0a7039eb93f1f2e12850733e3",
       "config_id": "sha256:05c53b2c46bac46ba751878595ca3033ca1b073fb352cceca83e103b39bd4d9e",
       "platform": "linux/amd64",
@@ -26,7 +26,7 @@
     {
       "name": "node-base",
       "repository": "osworld-web/node-base",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:766daa9a7f3d20cf1c0c2d91ee81ed47d4798ca0d33f5c9f6f9c7831a06f531f",
       "config_id": "sha256:98e6ef9c5dee87d59cef96a25b0f01181723ebe990154dec2025f3ddcddb4f5f",
       "platform": "linux/amd64",
@@ -47,7 +47,7 @@
     {
       "name": "nginx-base",
       "repository": "osworld-web/nginx-base",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:abffa868deebaf564902926ffed06a6ab18b66e63a42c681901dc5389dcf63e1",
       "config_id": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
       "platform": "linux/amd64",
@@ -72,7 +72,7 @@
     {
       "name": "postgres",
       "repository": "osworld-web/postgres",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:46c937429c57e3820a9d42e180a0f90c4d1600ecdb112eb79a51f0f73a2c582c",
       "config_id": "sha256:aab18c983342019900e3a4a617c63432fd5e34449323ab04187a8e8c1ee3dbad",
       "platform": "linux/amd64",
@@ -100,7 +100,7 @@
     {
       "name": "onlyoffice",
       "repository": "osworld-web/onlyoffice",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:2360a33d8dec46d0a6d07eba0e3ecefcef7a177dc2656958e7e3c2c916d47604",
       "config_id": "sha256:305202d36f8d9c944ca07c296a51f70aafc478e3bac190bb65957b46221e8797",
       "platform": "linux/amd64",
@@ -126,7 +126,7 @@
     {
       "name": "moodle-base",
       "repository": "osworld-web/moodle-base",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:6c94eb9ddd50a1257eb8d485af5b85e82ca55809cc9f0bd5c14efb8e3c77d5b9",
       "config_id": "sha256:164c0c4bd6eeaf09c3e687743d64c287527c23f45010e90887e93555c87f3470",
       "platform": "linux/amd64",
@@ -152,7 +152,7 @@
     {
       "name": "workplace-python-base",
       "repository": "osworld-web/workplace-python-base",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:0d20c56c2ebe2802e7a832c39781a2f10d7a5500912e9c48542774dd05dd44c5",
       "config_id": "sha256:0f96173ede374015267407e7d9b51d47b261988e0d050f56bd4bcc2f322dad7b",
       "platform": "linux/amd64",
@@ -178,7 +178,7 @@
     {
       "name": "playwright-base",
       "repository": "osworld-web/playwright-base",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:f884c6b44b07a610b655597edea6aa08725036a0ee8ece6f74fe2d096092fe9e",
       "config_id": "sha256:21d863e7d944b0a38349209a394b24cf2358c17b2c1a32bcec9c99849d8930f2",
       "platform": "linux/amd64",
@@ -203,7 +203,7 @@
     {
       "name": "caddy",
       "repository": "osworld-web/caddy",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:1b14ebac9a1be955d0002f1cef0e2623d29018be55b2f090d65cb79b5dc1d8ec",
       "config_id": "sha256:aac61abc4024c323602ccb9ee38bd68b147601f518626b2a055e06944e01c510",
       "platform": "linux/amd64",
@@ -225,7 +225,7 @@
     {
       "name": "libre-wedding-planner-frontend",
       "repository": "osworld-web/libre-wedding-planner-frontend",
-      "tag": "v1",
+      "tag": "20261219",
       "digest": "sha256:cc43fc8473ecd4316fdd76f289cdd85135387355bf7b437048e2df5871b2c446",
       "config_id": "sha256:481cd45c4a2d1c7f25f729305a9cc229e58bc168029f934631d18771f8a2ce2d",
       "platform": "linux/amd64",

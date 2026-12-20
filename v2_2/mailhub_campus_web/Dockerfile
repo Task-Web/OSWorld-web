@@ -1,7 +1,7 @@
 # Standalone Campus MailHub (teacher frontend + backend + teacher extension).
 # Built on locked L0 node-base (frontend build) and moodle-base (runtime).
-ARG NODE_BASE_IMAGE=ghcr.io/xlang-ai/osworld-web/node-base@sha256:766daa9a7f3d20cf1c0c2d91ee81ed47d4798ca0d33f5c9f6f9c7831a06f531f
-ARG MOODLE_BASE_IMAGE=ghcr.io/xlang-ai/osworld-web/moodle-base@sha256:6c94eb9ddd50a1257eb8d485af5b85e82ca55809cc9f0bd5c14efb8e3c77d5b9
+ARG NODE_BASE_IMAGE=ghcr.io/task-web/osworld-web/node-base@sha256:766daa9a7f3d20cf1c0c2d91ee81ed47d4798ca0d33f5c9f6f9c7831a06f531f
+ARG MOODLE_BASE_IMAGE=ghcr.io/task-web/osworld-web/moodle-base@sha256:6c94eb9ddd50a1257eb8d485af5b85e82ca55809cc9f0bd5c14efb8e3c77d5b9
 
 FROM ${NODE_BASE_IMAGE} AS frontend
 WORKDIR /src

@@ -1,5 +1,5 @@
-ARG NODE_BASE_IMAGE=ghcr.io/xlang-ai/osworld-web/node-base@sha256:766daa9a7f3d20cf1c0c2d91ee81ed47d4798ca0d33f5c9f6f9c7831a06f531f
-ARG NGINX_BASE_IMAGE=ghcr.io/xlang-ai/osworld-web/nginx-base@sha256:abffa868deebaf564902926ffed06a6ab18b66e63a42c681901dc5389dcf63e1
+ARG NODE_BASE_IMAGE=ghcr.io/task-web/osworld-web/node-base@sha256:766daa9a7f3d20cf1c0c2d91ee81ed47d4798ca0d33f5c9f6f9c7831a06f531f
+ARG NGINX_BASE_IMAGE=ghcr.io/task-web/osworld-web/nginx-base@sha256:abffa868deebaf564902926ffed06a6ab18b66e63a42c681901dc5389dcf63e1
 
 FROM ${NODE_BASE_IMAGE} AS build
 WORKDIR /app

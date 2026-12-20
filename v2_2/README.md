@@ -1,22 +1,36 @@
 # OSWorld Web V2.2
 
-Build individual website components or publish the full set of Docker images
-to your own GitHub Container Registry (GHCR). The OSWorld runner starts the
-services and supplies each task's data and routing.
+## Pull a website image
 
-## Build locally
+All 70 Linux amd64 images in the [20261219 release](docs/releases/20261219.json)
+are public. Pull a component without a GitHub account or Hugging Face token.
 
-Use Linux amd64, Python 3.12+ and Docker Engine with Buildx. From the
-repository root, build a sample component without signing in:
+```bash
+docker pull ghcr.io/task-web/osworld-web/meridian:20261219
+```
+
+The OSWorld runner starts the services and supplies task data and routing.
+To list the release and download multiple components from the repository root:
 
 ```bash
 cd v2_2
+python3 scripts/web_images.py list --all
+python3 scripts/web_images.py pull --image meridian --image nginx-base
+```
+
+See the [image reference](docs/web-images.md) for offline transfer, mirrors
+and verification. Run the remaining commands from `v2_2/`.
+
+## Build locally
+
+Use Linux amd64, Python 3.12+ and Docker Engine with Buildx. Build a sample component without signing in:
+
+```bash
 python3 scripts/build_web.py ads-manager
 ```
 
 The image is now available locally as `osworld-web-local/ads-manager:dev`.
 Run `python3 scripts/build_web.py --list` to find other component names.
-Run all remaining commands from `v2_2/`.
 
 ## Build all images
 
@@ -62,15 +76,3 @@ This command prepares all 70 images, uploads them to
 Check redistribution rights before sharing images. Anyone who can pull an
 image can extract its files, including gated data. The script leaves package
 visibility unchanged.
-
-## Use prebuilt images
-
-The [20261219 preview](docs/releases/20261219.json) requires package read
-access. You can list its images without signing in:
-
-```bash
-python3 scripts/web_images.py list --all --version 20261219
-```
-
-See the [image reference](docs/web-images.md) for build inputs, downloads,
-offline transfer, registry mirrors, verification and troubleshooting.

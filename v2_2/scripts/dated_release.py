@@ -8,7 +8,7 @@ import re
 import subprocess
 import tempfile
 
-REGISTRY = "ghcr.io/xlang-ai/osworld-web"
+REGISTRY = "ghcr.io/task-web/osworld-web"
 NAME = re.compile(r"[a-z0-9][a-z0-9._-]*")
 SHA = re.compile(r"sha256:[a-f0-9]{64}")
 
